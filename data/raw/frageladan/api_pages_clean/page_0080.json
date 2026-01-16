@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 80,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 23064,
+      "published_question": "Hur böjs ordet plenum?",
+      "published_answer": "Plenum \nböjs \nett plenum\n, \nplenumet\n, \nflera plenum\n, \nplenumen\n."
+    },
+    {
+      "id": 22575,
+      "published_question": "Hur böjer man boule i bestämd form?",
+      "published_answer": "Boule\n i bestämd form blir \nboulen\n."
+    },
+    {
+      "id": 22560,
+      "published_question": "Hur böjer man schampo?",
+      "published_answer": "Det heter \nett schampo\n, \nschampot\n, \nflera schampon\n, \nschampona\n."
+    },
+    {
+      "id": 21261,
+      "published_question": "Heter det två Oscar eller två Oscars, eller möjligen två oscar?",
+      "published_answer": "Det heter två \nOscar\n och det bör skrivas med stor begynnelsebokstav, eftersom det är namnet på ett bestämt pris."
+    },
+    {
+      "id": 21024,
+      "published_question": "Heter det gör ren motorn eller gör rent motorn?",
+      "published_answer": "Både \ngör ren motorn \noch \ngör rent motorn \nfungerar. Det beror på att med den här ordföljden, där \nren\n står före objektet \nmotorn\n, kan \nren \nbetraktas antingen som adjektiv eller adverb. \n\n \n Adjektiv böjs efter objektet, alltså substantivet \nmotorn\n: \ngör ren motorn\n. Det blir alltså också \ngör rent aggregatet\n, \ngör rena remmarna\n. \n\n Adverb bestämmer verbet, alltså \nren \noch böjs inte alls: \ngör rent motorn\n, \ngör rent aggregatet\n, \ngör rent remmarna\n.\n\nGör rent \nhar också blivit något av ett fast uttryck.\n\nMen med en alternativ ordföljd, där \nren \nplaceras efter objektet, kan \nren\n enbart fungera som adjektiv och måste då böjas efter objektet: \ngör motorn ren\n, \ngör aggregatet rent\n, \ngör remmarna rena\n."
+    },
+    {
+      "id": 17160,
+      "published_question": "Hur böjs och används alias?",
+      "published_answer": "Alias \nböjs \nett alias\n, \naliaset\n, \nflera alias\n, \naliasen\n.\n\nAlias används huvudsakligen i betydelsen som kallas, även kallad: \"Nisse, alias Malmös mysigaste hund, har en ny favoritlek\".\n\nI andra betydelser kan det vara lämpligt att förtydliga vad man menar: användarnamn, rollnamn, kortadress (i webbadress) osv."
+    },
+    {
+      "id": 28686,
+      "published_question": "Skriver man XII eller XII:e militärkåren i en översättning från amerikansk engelska?",
+      "published_answer": "Man skriver \nXII:e\n militärkåren. Bättre är dock förstås att skriva \nTolfte militärkåren \neller \n12:e militärkåren\n. Det finns inget krav på att romerska siffror ska användas av det skälet att engelskan gör det."
+    },
+    {
+      "id": 27558,
+      "published_question": "Ska man skriva html eller HTML?",
+      "published_answer": "Skriv \nhtml \nmed gemener. Mycket etablerade förkortningar som inte är egennamn bör skrivas med små bokstäver."
+    },
+    {
+      "id": 22155,
+      "published_question": "Hur förkortas eller liknande?",
+      "published_answer": "Eller liknande\n förkortas \ne.l.\n\nFörkortningen \ne.l.\n är en avbrytningsförkortning, och det är bra att visa läsaren att orden är avbrutna genom att sätta ut punkter."
+    },
+    {
+      "id": 21429,
+      "published_question": "Vilka namn använder man när man bokstaverar på svenska?",
+      "published_answer": "I det traditionella svenska bokstaveringsalfabetet används tvåstaviga mansnamn:\n\nAdam \n\nBertil \n\nCesar \n\nDavid \n\nErik \n\nFilip (ersätts ibland av Fredrik, eftersom stavningen Philip har blivit vanlig.)\n\nGustav \n\nHelge \n\nIvar \n\nJohan \n\nKalle \n\nLudvig \n\nMartin \n\nNiklas \n\nOlof \n\nPetter \n\nQvintus \n\nRudolf \n\nSigurd \n\nTore \n\nUrban \n\nViktor \n\nWilhelm \n\nXerxes \n\nYngve \n\nZäta \n\nÅke \n\nÄrlig \n\nÖsten"
+    },
+    {
+      "id": 25053,
+      "published_question": "Varifrån kommer ordet bamba?",
+      "published_answer": "Ordet \nbamba\n är en kortform av \nbarnbespisning\n, d.v.s. det som numera kallas \nskolbespisning\n eller \nskolmatsal\n. Ordet är känt sedan 1957 och används framför allt i Göteborgstrakten."
+    },
+    {
+      "id": 23328,
+      "published_question": "Har namn på älvar, floder och åar n-genus eller t-genus?",
+      "published_answer": "Älvar och floder (liksom sjöar) har normalt n-genus. Det är helt naturligt om namnet slutar på \nå\n, \nälv\n, \nflod\n: \nden rena Stångån\n; \nKlarälven är vacker\n; \nden mäktiga Mississippifloden\n. \n\nMen även annars används n-genus, förmodligen för att man tänker sig \nflod \ne.d. som efterled: \nden mäktiga Mississippi\n, \nMississippi är mäktig\n."
+    },
+    {
+      "id": 29967,
+      "published_question": "Varför heter det malmöit?",
+      "published_answer": "Det vanliga är att bilda personbeteckning till ett ortnamn med avledningsändelsen -\nare: stockholmare, göteborgare\n. Går inte det får det bli en sammansättning med \n-\nbo\n: \n Halmstadsbo, Långselebo.\n\nIbland finns alternativformer: \nvästeråsare\n eller \nVästeråsbo\n, \ndjursholmare\n eller \nDjursholmsbo.\n\nNågra få ortnamn har fått beteckningar som är bildade med ändelsen \n-it: kalmarit, malmöit\n. Det är en ändelse som annars förekommer i ord med latinskt ursprung. Det är antagligen studentslang som ligger bakom dessa benämningar. Sannolikt har även \nlundensare \noch \nbodensare \npåverkats av främmande ordbildningar som \nkanadensare\n."
+    },
+    {
+      "id": 25998,
+      "published_question": "Skrivs Gud med stor eller liten bokstav?",
+      "published_answer": "Det beror på hur det används.\n\nNär \ngud \nanvänds som ett vanligt substantiv för att beteckna ett övernaturligt väsen skrivs det med litet \ng\n: \"I tragedin förs en människa till undergång genom att gudarna bestraffar hennes övermod.\"\n\nNär \nGud \nanvänds som ett namn på den kristne guden skrivs det däremot med stor bokstav. I Moseböckerna presenterar han sig med namn flera gånger: \"Vet att jag är Gud, jag och ingen annan.\"(5 Mos 32:39);\n\nI fasta uttryck skriver man däremot med liten bokstav: \ngudskelov\n, \nherregud \noch \nför guds skull\n."
+    },
+    {
+      "id": 21684,
+      "published_question": "Ska man skriva tape om ljudband och tejp om klisterremsa?",
+      "published_answer": "Nej, det skrivs \ntejp\n oavsett betydelse."
+    },
+    {
+      "id": 22200,
+      "published_question": "Vad betyder gm? Är det en förkortning?",
+      "published_answer": "Ja, \ngm \när en sammandragsförkortning av \ngenom\n."
+    },
+    {
+      "id": 23727,
+      "published_question": "Vad betyder uttrycket på kommande?",
+      "published_answer": "Uttrycket \npå kommande \när finlandssvenska. Det betyder 'på väg, aktuell(t), planeras m.m.' Uttrycket kommer sannolikt av finska \nolla tulossa\n, vilket ordagrant betyder 'i kommande'."
+    },
+    {
+      "id": 26019,
+      "published_question": "Varför kallas vindarna sunnan, nordan, östan och västan?",
+      "published_answer": "Ändelsen \n-an \neller \n-ana\n är en gammal adverbändelse, som betydde 'ifrån'. \nSunnan \nbetyder alltså 'söderifrån', nordan 'norrifrån' o.s.v.\n\nSamma ändelse finns i \nfjärran\n 'långt bort ifrån', \ninnan\n 'inifrån' och \novan \n'uppifrån'."
+    },
+    {
+      "id": 28098,
+      "published_question": "Vad heter phishing på svenska?",
+      "published_answer": "Det heter \nnätfiske\n.\n\nDet är en form av bedrägeri som innebär att någon skickar ut e-brev som ser ut att komma från en bank. Mottagaren ombeds gå in på en webbplats där man ska uppge lösenord m.m. Allt i syfte att länsa mottagarens konto.\n\n Läs mera på Svenska datatermgruppens webbplats."
+    },
+    {
+      "id": 20739,
+      "published_question": "Kan man skriva morron och lessen i stället för morgon och ledsen?",
+      "published_answer": "Formerna \nmorron\n och \nlessen\n är vardagliga former, som återspeglar hur dessa ords normala skriftformer \nmorgon\n respektive \nledsen\n ofta men inte alltid uttalas. Det gäller speciellt \nmorgon\n, som allt oftare uttalas bokstavsrätt. \n\nI skrift är det bäst att använda formerna \nmorgon\n och \nledsen\n."
+    }
+  ]
+}

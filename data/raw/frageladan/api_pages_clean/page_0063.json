@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 63,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 27246,
+      "published_question": "Hur böjs poster?",
+      "published_answer": "Poster \nböjs \npostern\n, \npostrar\n, \npostrarna\n.\n\nPoster \nböjs alltså enligt mönstret \nåker\n, och så böjs många andra engelska lånord på \n-er\n: \nadapter\n, \nlaser\n och \nskanner\n. Läs mer om \n lånord och deras böjningsformer här."
+    },
+    {
+      "id": 22497,
+      "published_question": "Varför skriver vi icke med ck i svenskan, när de i danskan skriver ikke med kk?",
+      "published_answer": "Skrivningen \nck\n i stället för \nkk\n delar vi med bl.a. engelskan och tyskan, medan man i t.ex. nutida danska, nederländska och norska skriver \nkk\n. \n\nI fornsvenskan, t.ex. i de gamla landskapslagarna, skrev man liksom i övriga nordiska språk \nkk\n. När boktryckarkonsten från Tyskland nådde de nordiska länderna övertogs tyskans bruk av \nck\n i alla nordiska språk. Men sedan återgick alla utom svenskan till \nkk\n, och därför skriver vi nu \nicke\n och \ntrycka\n, medan danskan skriver \nikke\n och \ntrykke\n."
+    },
+    {
+      "id": 21138,
+      "published_question": "Hur används ordet logistik?",
+      "published_answer": "Logistik \nhar funnits i svenskan sedan 1800-talet dels i betydelsen ’matematisk metod’, dels i betydelsen ’beräkning av tid och rum vid förflyttningar av militär trupp’. Efter engelsk förebild används det sedan flera decennier också om transport- och distributionsteknik inom företag. Men sedan ett par år betecknar \nlogistiken \nallt oftare vardagens planering och organisering: \"få ihop logistiken med hämtning och lämning på dagis\"; \"logistiken kring familjen och hemmet är mest mitt jobb\"."
+    },
+    {
+      "id": 29520,
+      "published_question": "Hur böjer man ordet scarf?",
+      "published_answer": "Scarf\n böjs \nscarfen\n, flera \nscarfar\n, \nscarfarna\n. Läs mer om \n lånord och deras böjningsformer här. \n\nScarf \när inlånat från engelskan, och det uttalas som i engelskan, /ska:f/. Ordet har förmodligen samma upphov som \nskärp\n, som kommer av fra. \nécharpe\n."
+    },
+    {
+      "id": 28515,
+      "published_question": "Hur böjs blazer?",
+      "published_answer": "Blazer\n böjs \nblazern, flera blazrar, blazrarna\n. Läs mer om \n lånord och deras böjningsformer här. \n\nBlazer\n är ett lån från engelskan och betyder ’udda kavaj’. Ordet \nblazer\n är bildat till det engelska verbet \nblaze\n som betyder ’lysa, flamma’. De första blazrarna var vinröda, och alltså mycket iögonenfallande, \"skrikiga\".\n\nBlazer\n uttalas ['blä:ser] eller ['bleiser]."
+    },
+    {
+      "id": 21003,
+      "published_question": "Hur böjs inlånade engelska ord som slutar på -ie, t.ex. zombie och smoothie?",
+      "published_answer": "De böjs \nzombie\n, \nzombien\n, \nzombier\n, \nzombierna\n och \nsmoothie\n, \nsmoothien\n, \nsmoothier\n, \nsmoothierna\n, efter samma mönster som \nhippie\n och \ngroupie\n.\n\n Läs mer om \n lånord och deras böjningsformer här."
+    },
+    {
+      "id": 29592,
+      "published_question": "Vad betyder itinerarium och hur böjs ordet?",
+      "published_answer": "Itinerarium \när ett latinskt lånord som betyder 'vägbeskrivning' eller 'resebeskrivning'. Det böjs \nett itinerarium\n, \nitinerariet\n, \nflera itinerarier\n, \nitinerarierna\n. Böjningen är alltså densamma som för andra latinska lånord på -um som \ngymnasium\n, \nseminarium\n, \nmuseum\n, \nstipendium\n. Läs mer om \n lånord och deras böjningsformer här."
+    },
+    {
+      "id": 21285,
+      "published_question": "Hur stavas det – consensus eller konsensus? Hur böjs det? Varifrån kommer ordet?",
+      "published_answer": "I svenskan stavas ordet med \nk-\n, alltså \nkonsensus\n, liksom de flesta andra ord med samma förstavelse: \nkondens\n, \nkonkret\n, \nkonstruktion\n, \nkontakt\n. Men en kortare och ännu bättre anpassad form är \nkonsens\n, och så hette det tidigare när ordet första gången lånades in i svenskan. \n\nKonsensus\n har n-genus. Det heter alltså \nkonsensusen\n, \ningen konsensus\n. Läs mer om \n lånord och deras böjningsformer här. \n\nOrdet kommer från latin och betyder ’samstämmighet’. Detta lånord var länge bortglömt i svenskan, men så lånades det in på nytt via engelskan, där det stavas \nconsensus\n. Därför blir många osäkra på stavningen.\n\nIbland stöter man på en stavning med \nc\n i andra stavelsen. \nKonsensus\n är dock sammansatt med det latinska ordet \nsensus \n’känsla, sinne; förstånd’ och inte \ncensus \n’värdering; folkräkning’. Så ordet stavas med \ns\n i andra stavelsen."
+    },
+    {
+      "id": 30402,
+      "published_question": "Ska lånord kursiveras i löptext?",
+      "published_answer": "I löptext kan man markera helt nya eller tillfälligt använda ord från ett annat språk, så kallade citatord, om man tror att de är obekanta för läsaren. Det är en ren läsarservice, ett sätt att markera att texten innehåller ett nytt och för läsaren förmodligen okänt ord. Man använder då citattecken eller kursiv, men i regel bara första gången ordet förekommer i en text: \"BP lade ut bilder på internet med en \nspillcam\n, en kamera som tog bilder av oljeläckan i Mexikanska bukten.\""
+    },
+    {
+      "id": 27912,
+      "published_question": "Hur stavas och böjs bekymmer?",
+      "published_answer": "Bekymmer \nböjs och stavas \nbekymret\n, flera \nbekymmer\n, \nbekymren\n.\n\nVerbet till bekymmer är \nbekymra sig\n, som böjs \nbekymrar sig, bekymrade sig, har bekymrat sig\n. Den person som bekymrar sig är \nbekymrad\n.\n\nOm man inte behöver bekymra sig är man \nbekymmerslös\n. Man kan också vara \nbekymmersfri \n eller \nbekymmerfri\n, med eller utan \n foge-s\n."
+    },
+    {
+      "id": 27234,
+      "published_question": "Heter det luftreningssprej eller luftreningsprej ?",
+      "published_answer": "Vi \n rekommenderar \n \nluftreningssprej\n.\n\nLuftreningssprej \n med foge-s följer \n mönstret för sammansättningar med dubbelt förled, som du kan läsa om här\n."
+    },
+    {
+      "id": 25872,
+      "published_question": "Heter det flortunn eller florstunn?",
+      "published_answer": "Det kan heta på båda sätten.\n\nMönstret för ord med \nflor-\n som förled är att de ibland har \nfoge-s\n, ibland inte. Det finns \nflorsduk \noch \nflorslätt\n, men \nflortyg \noch \nflorsocker\n. När det gäller \nflortunn \noch \nflorstunn \nanvänds båda formerna parallellt och är ungefär lika vanliga, så det finns inget skäl att rekommendera den ena före den andra."
+    },
+    {
+      "id": 25374,
+      "published_question": "Varför ska det vara medlemskap utan foge-s när det heter medlemsavgift med foge-s?",
+      "published_answer": "Det beror på att \nmedlemskap\n är en avledning med ändelsen -\nskap\n, medan \nmedlemsavgift\n är en sammansättning av två ord. I avledningar sätter man inte in \n foge-s\n, medan sammansättningar med \nmedlem\n- får ett \n foge-s\n mellan ordleden: \nmedlemsavgift, medlemsförteckning, medlemssiffra."
+    },
+    {
+      "id": 22632,
+      "published_question": "Heter det ultraljudprovning eller ultraljudsprovning ?",
+      "published_answer": "Vi rekommenderar foge-s i \nultraljudsprovning\n, liksom i andra sammansättningar med \nultraljud-\n- som \nultraljudsundersökning\n och \nultraljudsgivare\n.\n\n Rekommendationen bygger på de generella mönstren för foge-s i sammansättningar, som du kan \n\n läsa mer om här."
+    },
+    {
+      "id": 25581,
+      "published_question": "Heter det ”Jag anmäler mig som sökande till rubricerade tjänst” eller ”Jag anmäler mig som sökande till rubricerad tjänst”?",
+      "published_answer": "Rubricerad tjänst\n betyder ’den tjänst som omnämns i rubriken’, och om man följde vanliga språkmönster skulle det bli \nden rubricerade tjänsten\n. Jämför \nden välbetalda tjänsten\n, \nden skrivna texten\n. \n\nMen i formellt skriftspråk använder man ibland denna konstruktion, som är en hybridform för fraser i bestämd form: ingen bestämd artikel + adjektivet i bestämd form + substantivet i obestämd form: \nrubricerade tjänst\n. Det förekommer också man i stället skriver hela frasen i obestämd form: \nrubricerad tjänst\n. \n\nDetta är alltså ett speciellt stildrag för mycket formellt språk, och andra ord som uppför sig på samma sätt är t.ex. \nbifogad \noch \novannämnd\n."
+    },
+    {
+      "id": 25611,
+      "published_question": "Vad kommer uttrycket Mädchen für alles ifrån?",
+      "published_answer": "Mädchen für alles \n betyder ordagrant ’flicka för allt’ och brukar översättas med ’ensamjungfru’ i tysk-svenska lexikon. \nVi har ingen exakt datering av uttrycket.\n \n\nDet finns också en överförd användning ’någon som får göra allt, som alltid förväntas ställa upp, alltiallo, hjälpgumma’, både i tyskan och svenskan. Hur gammal den är också svårt att säga."
+    },
+    {
+      "id": 25083,
+      "published_question": "Den som får en gratifikation – är det en gratifikand eller gratifikant?",
+      "published_answer": "Det finns oss veterligen ingen beteckning för en person som får en gratifikation. Men i valet mellan dessa två alternativ väljer vi \ngratifikand\n, om man nu tycker att man måste ha en beteckning. \n\nÄndelsen \n-and \nbetecknar någon som ”utsätts” för något, jämför \nexaminand, konfirmand\n. \n\nÄndelsen \n-ant \nbetecknar den som gör något aktivt, jämför \nfabrikant, musikant\n. \n\nOm man nu inför \ngratifikand \nom den som får en gratifikation, så avråder vi från att kalla den som ger en gratifikation för \ngratifikant\n, eftersom det skulle vara knepigt för folk att hålla isär två så likalydande ord som. Observera t.ex. att den som examinerar en \nexaminand \nkallas \nexaminator\n."
+    },
+    {
+      "id": 25791,
+      "published_question": "Varifrån kommer ordet stålbad?",
+      "published_answer": "Ordet \nstålbad \nhar vi lånat från tyska \nStahlbad\n, som finns belagt sedan 1700-talet. I svenskan finns det noterat sedan 1800-talet. Det finns enligt Svenska Akademiens ordbok tre betydelser: 1) ett bad med järnsalter eller kurort där sådana bad erbjuds. 2) metallindustriterm: smält flytande stål 3) överförd, bildlig betydelse: svårighet, svår period som någon måste gå igenom eller utsätts för. (Som exempel anges latinstudier och krig.) \n\nI svenskan är det betydelse 3 som används i dag. I tyskan tycks det i dag bara användas i betydelse 1. Många förknippar \nstålbad\n, speciellt i uttrycket \nett härdande stålbad \n, med nazismen. Och kanske är det därför som man i dagens tyska inte använder det i bildlig mening."
+    },
+    {
+      "id": 23082,
+      "published_question": "När ska det ska vara jäm- och när ska det vara jämn- i sammansättningar?",
+      "published_answer": "1) Om efterledet börjar på vokal eller på \nm\n, ska det alltid vara \njämn-: jämnårig, jämnhög, jämnmod\n.\n\n2) Det ska också vara \njämn\n- om förledet klart anknyter till adjektivet \njämn\n, t.ex. \njämnslipa, jämnflytande\n.\n\n3) Det ska annars vara vara \njäm\n-, t.ex. om det är fråga om betydelsen ’som är i höjd med eller invid något’, t.ex. \njämsides, jämföra, jämlike, jämställa\n.\n\nMan kan alltså göra skillnad på \njämnbred\n om en planka som är lika bred i hela sin längd och \njämbred\n om en planka som är lika bred som en annan (plankorna är jämbreda).\n \n\nSå här står det i Svenska Akademiens ordlista: ”Det finns en klar tendens i språkbruket att utnyttja den mer genomskinliga formen \njämn-\n. Enklast är att använda \njämn-\n genomgående utom i följande ord: \njämbredd\n, \njämbördig\n, \njämföra>, \njämförelse\n, \njämlik\n, \njämsides\n, \njämställa\n, \njämställd\n, \njämställdhet\n, \njämvikt\n och \njämväl\n.\""
+    },
+    {
+      "id": 30792,
+      "published_question": "Hur skrivs och böjs mooc på svenska?",
+      "published_answer": "Vi \n rekommenderar \n \nen mooc, flera moocar, de där moocarna\n. Man kan också lägga till ett böjbart efterled \nmooc-kurs\n, eller använda den svenska motsvarigheten \nöppna nätkurser\n. \nÖppna webbkurser\n förekommer också.\n\n \nMOOC\n är den engelska förkortningen av \nmassive open online course\n. Uttrycket används om öppna och fria nätkurser på universitet och högskolor."
+    }
+  ]
+}

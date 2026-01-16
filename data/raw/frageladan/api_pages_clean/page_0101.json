@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 101,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 28689,
+      "published_question": "Finns det någon svensk översättning för tag clouds?",
+      "published_answer": "Den vanligaste svenska motsvarigheten är \ntaggmoln\n. Ett annat alternativ är \netikettmoln\n. Båda går bra.\n\nEn tagg är ett märkord eller etikett som beskriver innehållet i t.ex. ett blogginlägg så att det lättare går att söka på. Ett taggmoln består av en samling märkord som visas i olika storlekar beroende på hur eftersökta de är. Därigenom kan man få en uppfattning om olika ämnens aktualitet."
+    },
+    {
+      "id": 29373,
+      "published_question": "Varför heter sjukdomen röda hund och inte röd hund eller röda hundar?",
+      "published_answer": "Tidigare kallades sjukdomen \nröda hunden\n. Den namnformen är bildad enligt samma mönster som \nRöda korset \noch \nRöda nejlikan\n. Det tidigaste belägget på den formen i Svenska Akademiens ordbok är från 1786 och lyder: ”Ibland vanliga åkommor ... räknas den så kallade röda hunden”. I Uggleupplagan av Nordisk Familjebok från 1916 benämns sjukdomen fortfarande \nröda hunden\n, men efter det är \nröda hund\n den vanliga benämningen. \n\nDet som inträffat när \nröda hunden \nhar blivit \nröda hund \när att adjektivet har behållit sin böjda form medan substantivet förlorat sin. Det här bortfallet av artikeln \n-\nen \n är typiskt i vissa fasta fraser där substantivet slutar på \n-\nnd\n som i \nhund\n. Förklaringen är att \nhund \nofta uttalas /hunn/. Slutartikeln \n-\nen \n har sedan assimilerats, d.v.s. smält samman med grundformen. Ett annat exempel är \nGröna Lund\n, namnet på ett nöjesfält i Stockholm.\n\nAtt det heter \nröda hund \nberor på att \nhund \när ett gammalt ord för utslag."
+    },
+    {
+      "id": 29196,
+      "published_question": "Vad är skillnaden mellan orsaka och förorsaka?",
+      "published_answer": "Båda orden, som kommer från lågtyskan, har funnits i svenskan i många hundra år utan att man gjort större skillnad på dem. De kan båda betyda 'vara orsak till, ge upphov till, vålla'. De konstrueras också på liknande sätt: \norsaka/förorsaka (någon) något\n. \nOrdet \norsaka \när dock långt vanligare, och vill man tydligt understryka att det rör sig om ett orsakssamband i naturvetenskaplig mening så bör man använda det. \nOrsaka \nhar också fördelen att vara kortare."
+    },
+    {
+      "id": 28935,
+      "published_question": "Hur böjs stryka?",
+      "published_answer": "Stryka\n böjs \nstryker\n, \nströk\n, \nhar strukit\n. Vidare finns participformerna \nstruken\n, \nstruket\n, \nstrukna\n som i exemplen ”struken häst”, ”struket avsnitt” och ”strukna rader”."
+    },
+    {
+      "id": 27141,
+      "published_question": "Stavas abonnemang så? Och hur avstavas det?",
+      "published_answer": "Abonnemang \nstavas så, med ett \nb\n och två \nn\n. Samma gäller orden \nabonnent\n och \nabonnera\n.\n\nAbonnemang \n kan avstavas på följande ställen: \na-bon-ne-mang\n."
+    },
+    {
+      "id": 25875,
+      "published_question": "Hur avstavas kastrull?",
+      "published_answer": "Kastrull \navstavas \nka-\nstrull\n. \n\nEftersom \nkastrull\n har betoning på andra stavelsen gäller en tilläggsregel till enkonsonantsprincipen, som innebär att den betonade stavelsen ska inledas med så många konsonanter som kan inleda ett ord. Eftersom konsonanterna \nstr-\n kan inleda ord förs de alla till den betonade stavelsen."
+    },
+    {
+      "id": 25641,
+      "published_question": "Hur avstavar man varandra?",
+      "published_answer": "Varandra\n avstavas bäst i själva sammansättningsfogen: \nvar-andra\n. Det kan också avstavas längre mot slutet enligt enkonsonantsprincipen: \nvarand-ra \n."
+    },
+    {
+      "id": 25644,
+      "published_question": "Hur avstavas ganska?",
+      "published_answer": "Ganska \navstavas \ngans-ka\n.\n\nFör \nganska \ngår det bara att använda enkonsonantsprincipen, eftersom det inte finns någon ordledsgräns i ordet."
+    },
+    {
+      "id": 25650,
+      "published_question": "Hur avstavas mindre?",
+      "published_answer": "Mindre \navstavas \nmind-re\n."
+    },
+    {
+      "id": 26208,
+      "published_question": "Jag undrar hur man avstavar ordet chaufför på bästa sätt så långt fram i ordet som möjligt",
+      "published_answer": "Helt korrekt är \nchauf-för\n. \n\nHelt otänkbart är \nchau-fför.\n Det senare ledet får inte börja på \nff,\n så börjar inga svenska ord. \n\nTvå vokaler som utgör diftong (som \nau \nhär) bör inte delas. Därför är \ncha-ufför \ninte bra."
+    },
+    {
+      "id": 25704,
+      "published_question": "Hur avstavas principer?",
+      "published_answer": "Principer \nkan avstavas \n\na) \nprin-ciper \n\nb) \nprinci-per\n\neller\n\n c) \nprincip-er\n\nI fall a och b tillämpar man enkonsonantsregeln. Då förs en konsonant till nästa stavelse. I fall c tillämpar man ordledsprincipen. Då avstavas ordet mellan ordstammen och böjningsändelsen."
+    },
+    {
+      "id": 12408,
+      "published_question": "En konsert med levande ljus, hur gör man en sammansättning av det?",
+      "published_answer": "Skriv \nlevande ljus-konsert\n."
+    },
+    {
+      "id": 26001,
+      "published_question": "Hur avstavas koordination?",
+      "published_answer": "Koordination \nkan avstavas på följande ställen: \nko-or-di-na-tion\n."
+    },
+    {
+      "id": 25749,
+      "published_question": "Hur avstavas avsättning?",
+      "published_answer": "Avsättning \navstavas:\n\nav-sättning\n\neller\n\navsätt-ning\n."
+    },
+    {
+      "id": 29370,
+      "published_question": "Kan man säga vinna mot någon? Eller heter det vinna över någon?",
+      "published_answer": "Man kan säga både \nvinna mot någon\n och \nvinna över någon\n."
+    },
+    {
+      "id": 29361,
+      "published_question": "Heter frukten grape eller grapefrukt?",
+      "published_answer": "Den allmänna benämningen på frukten är \ngrapefrukt\n. Formen \ngrape\n är en talspråklig kortform. Den är vanlig i finlandssvenskan. Den brukar inte tas med i ordböcker. \n\nOrdet \ngrapefrukt\n är ett lån från engelskans \ngrapefruit\n, som är bildat av orden \ngrape\n ’klase’ och \nfruit \n ’frukt’. Frukten heter så därför att den växer i klasar."
+    },
+    {
+      "id": 29379,
+      "published_question": "Kan man säga ”Resultatet blev bättre än befarat”? Heter det inte ”Resultatet blev bättre än förväntat”?",
+      "published_answer": "Visst kan man skriva \nbättre än befarat\n. Genom att använda \nbefara \nuttrycker man att man själv eller någon annan har hyst farhågor för att resultatet skulle bli dåligt. \n\nNaturligtvis vore även ”Resultatet var bättre än förväntat” en korrekt och rimlig formulering. Med denna anger man närmast att man hade trott eller förutsett att resultatet skulle bli bra men att det faktiskt blev ännu bättre än så."
+    },
+    {
+      "id": 29169,
+      "published_question": "Kan man skriva änna som i göteborgskans han blev änna blyg?",
+      "published_answer": "Ordet \nänna \nanvänds i talspråket i stora delar av sydvästra Sverige. Det motsvarar \nliksom\n i talspråket i andra delar av landet. I skrift kan \nänna \nbara användas när man vill återge tal. \nHistoriskt är \nänna\n en variant av \nända\n."
+    },
+    {
+      "id": 29319,
+      "published_question": "Kan man bilda intervallisk till intervall?",
+      "published_answer": "Ja. Ordet \nintervallisk \när en rimlig bildning, även om det inte har hamnat i ordböckerna. På nätet kan man hitta flera belägg för det."
+    },
+    {
+      "id": 29232,
+      "published_question": "Hur avstavar man Sundsvall?",
+      "published_answer": "Det avstavas \nSunds-vall\n. Det är en sammansättning med \nSund \noch \nvall\n. Foge-s:et tillhör förleden."
+    }
+  ]
+}

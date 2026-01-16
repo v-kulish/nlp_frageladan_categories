@@ -1,0 +1,171 @@
+{
+  "frequently_asked_questions": [
+    {
+      "changed_date": "2005-09-02T02:00:00+02:00",
+      "id": 26358,
+      "information_set": 3,
+      "published_answer": "Skriv <I>streckkod</I>.\r\n\r\n<p>Bindestreck i sammansättningar ska man bara använda om ordbilden blir konstig eller svårläst.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Skriver man streck-kod eller streckkod?"
+    },
+    {
+      "changed_date": "2005-08-26T02:00:00+02:00",
+      "id": 26295,
+      "information_set": 3,
+      "published_answer": "Från början är agenda ett latinskt ord, som betyder ’det som bör göras’. Så lånades det in i svenskan under medeltiden i betydelsen ’gudstjänstordning, kyrkohandbok’.\r\n\r\n<p>Under 1800-talet kom agenda in i svenskan igen, i betydelsen ’resejournal, anteckningsbok’, och i dag används det i betydelsen ’dagordning, minneslista&#146;, liksom i den överförda betydelsen &#146;handlingsprogram’.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Varifrån kommer agenda och vad är den ursprungliga betydelsen?"
+    },
+    {
+      "changed_date": "2005-08-26T02:00:00+02:00",
+      "id": 26298,
+      "information_set": 3,
+      "published_answer": "Det kan heta på båda sätten, men det finns en betydelseskillnad.\r\n\r\n<p><I>Slutligt </I>i <I>parternas mellanhavanden är slutligt reglerade</I> innebär att regleringen är slutgiltig. Processen är alltså helt avslutad och kan inte återupptas.\r\n\r\n<p><I>Slutligen </I>i <I>parternas mellanhavanden är slutligen reglerade</I> betyder ungefär ’till slut’. Innebörden är att processen äntligen nått sitt slut.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Heter det parternas mellanhavanden är slutligt reglerade eller parternas mellanhavanden är slutligen reglerade?"
+    },
+    {
+      "changed_date": "2005-08-26T02:00:00+02:00",
+      "id": 26304,
+      "information_set": 3,
+      "published_answer": "Skriv <I>trippelhelix</I>.\r\n\r\n<P><I>Trippelhelix </I>kallas en samverkansform mellan näringsliv, offentlig sektor och universitet eller högskolor. <I>Trippel-</I> betyder &#146;trefaldig&#146; och <nobr><I>-helix </I></nobr>är antik grekiska för ’spiral’. Tanken är alltså att tre parters samarbete ska skapa en positiv spiral.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Hur ska man skriva triple helix på svenska?"
+    },
+    {
+      "changed_date": "2005-08-26T02:00:00+02:00",
+      "id": 20952,
+      "information_set": 3,
+      "published_answer": "Båda böjningarna är fullt möjliga och fullt rimliga. \r\n\r\n<P>Från början är <I>prestanda </I>en pluralform till singularen <I>prestandum</I>. Liksom en mängd liknande ord med latinskt ursprung har <I>prestanda </I>alltmer utvecklats till en kollektiv beteckning, och nu oftare kommit att uppfattas som singular. Jämför med <I>rekvisita</I>, <I>kontenta</I>, <I>spirituosa</I>, <I>narkotika</I> och <I>kosmetika</I>.",
+      "published_date": "2003-03-27T01:00:00+01:00",
+      "published_question": "Ska man skriva hög prestanda eller höga prestanda?"
+    },
+    {
+      "changed_date": "2005-08-19T02:00:00+02:00",
+      "id": 26247,
+      "information_set": 3,
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det <I>ett mos</I> och <I>moset</I>, men i södra Sverige är det vanligt att man säger <I>en mos </I>och <I>mosen</I>.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Heter det moset eller mosen?"
+    },
+    {
+      "changed_date": "2005-08-19T02:00:00+02:00",
+      "id": 26253,
+      "information_set": 3,
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det <I>ett streck </I>och <I>strecket</I>, men i södra Sverige säger man ofta <I>en streck </I>och <I>strecken</I>.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Heter det strecken eller strecket?"
+    },
+    {
+      "changed_date": "2005-08-19T02:00:00+02:00",
+      "id": 26256,
+      "information_set": 3,
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det  <I>en tvål</I>, <I>tvålen</I>, men i södra Sverige säger man ofta <I>ett tvål, tvålet</I>.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Heter det tvålen eller tvålet?"
+    },
+    {
+      "changed_date": "2005-08-19T02:00:00+02:00",
+      "id": 26259,
+      "information_set": 3,
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det <I>ett gäng</I>, men i Västsverige, särskilt i Göteborgstrakten, säger man ofta <I>en gäng</I>.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Heter det ett gäng eller en gäng?"
+    },
+    {
+      "changed_date": "2005-08-19T02:00:00+02:00",
+      "id": 26268,
+      "information_set": 3,
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det <I>spiken</I>, men i Sydsverige säger man ofta <I>spiket</I>.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Heter det spiken eller spiket?"
+    },
+    {
+      "changed_date": "2005-08-19T02:00:00+02:00",
+      "id": 26274,
+      "information_set": 3,
+      "published_answer": "På finlandssvenska säger många i Österbotten <I>ett kanin</I>, men i Sverige förekommer bara <I>en kanin</I>. Det är också den enda form som tas upp i ordböckerna.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Kan man säga ett kanin?"
+    },
+    {
+      "changed_date": "2005-08-19T02:00:00+02:00",
+      "id": 26286,
+      "information_set": 3,
+      "published_answer": "Vi anser att <I>tre gisslan </I>bör accepteras.\r\n\r\n<p>Det är ganska vanligt att man använder kollektivord även för medlemmar ur kollektivet: I <I>\"25-åringen är inte känd av polisen sedan tidigare\"</I> är betydelsen av <I>polisen </I>kollektiv, men i <I>\"Vi har sett dem förut, den självsvåldige polisen och hans unge medhjälpare, en akademisk typ\"</I>  är den individuell. Samma skillnad finns mellan <I>\"Organiserade parkeringsplatser är inhägnade med vakt i porten.\" </I>och <I>\"Då böjer sig Knopfler fram över scenkanten och slår en vakt i huvudet med en handduk.\"</I>\r\n\r\n<p>Ett kollektivord som <I>gisslan </I>borde kunna användas på samma sätt som <I>polis </I>och <I>vakt</I>.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Kan man säga tre gisslan har släppts? Borde det inte vara tre personer ur gisslan?"
+    },
+    {
+      "changed_date": "2005-08-17T02:00:00+02:00",
+      "id": 26157,
+      "information_set": 3,
+      "published_answer": "Avledningar till ord med accent, som <I>europé, esséer, hebréer, idé, </I>skrivs utan accent: <I>europeisk, esseisk, hebreisk, ideell.</I> Detta kan ju tyckas märkligt, men så är det.     \r\n<p>Och <I>essé </I>och <I>esseisk </I>skrivs med två <I>s,</I>   eftersom grundorder <I>esséer </I>har det.",
+      "published_date": "2005-08-17T02:00:00+02:00",
+      "published_question": "Adjektivet till folkslaget esséer (folk tillhörande en speciell tro i Palestina under Jesu tid) blir det esséisk eller esseisk? Eller skrivs det med ett s?"
+    },
+    {
+      "changed_date": "2005-08-17T02:00:00+02:00",
+      "id": 26193,
+      "information_set": 3,
+      "published_answer": "Numera finns det inget ord <I>mesyr </I>i svenskan, men det fanns det tidigare. Det betydde &#146mått och steg, åtgärd&#146, och är lånat från franskans <I>mesure</I>.    Det är bara i sammansättningen <I>halvmesyr </I>som ordet lever kvar i dag.",
+      "published_date": "2005-08-17T02:00:00+02:00",
+      "published_question": "Varifrån kommer ordet halvmesyr? Ordet mesyr finns ju inte, så  vad är då en halv sådan?"
+    },
+    {
+      "changed_date": "2005-08-17T02:00:00+02:00",
+      "id": 26226,
+      "information_set": 3,
+      "published_answer": "De som inte hör till familjen kan ses som främmande. Därför kan personer som bjuds hem som gäster kallas <I>främmande</I>, hur välkända de än är. Det heter på motsvarande sätt i de andra nordiska språken.    <p>Ordet <I>gäst </I>motsvarar det latinska ordet <I>hostis</I>, och det i sin tur betydde både främmande och fiende. Alla som inte hörde till familjen eller släkten kunde vara potentiella fiender.",
+      "published_date": "2005-08-17T02:00:00+02:00",
+      "published_question": "Varför säger vi att vi ska ha främmande då vi menar gäster som vi väl  känner?"
+    },
+    {
+      "changed_date": "2005-08-10T02:00:00+02:00",
+      "id": 26175,
+      "information_set": 3,
+      "published_answer": "Ursprunget till <I>kinesa </I>i betydelsen ’sova över, tillfälligt och utan att betala’ är oklart, men det finns två förslag.\r\n\r\n<p>En del menar att det kommer från studentslang, där det skulle vara bildat till <I>kines</I>. Betydelsen skulle då komma av att européerna uppfattade kinesernas sovplatser som provisoriska. Enligt en annan förklaring skulle det komma från romani, som har ord som <I>kino </I> eller <I>khino </I>’trött’, <I>khinna </I>’utmattad’ och <I>khingervava-</I> ’vila, rasta’.",
+      "published_date": "2005-08-11T02:00:00+02:00",
+      "published_question": "Varifrån kommer uttrycket kinesa?"
+    },
+    {
+      "changed_date": "2005-08-10T02:00:00+02:00",
+      "id": 26178,
+      "information_set": 3,
+      "published_answer": "<I>Till havs </I>och <I>till bords </I>är spår av fornsvenskans kasussystem.  \r\n\r\n<p>I fornsvenskan fanns fyra kasus, och prepositioner som styrde dem, precis som i dagens tyska. <I>Till </I>styrde genitiv, vilket innebar att alla substantiv böjdes i genitiv efter <I>till</I>. <I>S</I>:et är alltså ett genitiv-<I>s</I>. Några uttryck har sedan stelnat i genitivform, så att det än i dag heter <I>till havs</I>, <I>till bords</I>, <I>till sängs</I>, <I>till sjöss</I> och <I>till väders</I>.",
+      "published_date": "2005-08-11T02:00:00+02:00",
+      "published_question": "Varför heter det till havs och till bords med s på slutet?"
+    },
+    {
+      "changed_date": "2005-08-10T02:00:00+02:00",
+      "id": 26181,
+      "information_set": 3,
+      "published_answer": "Det kan heta på båda sätten, och därför böjs <I>parasoll </I>också olika.\r\n\r\n<p>Om man väljer <I>ett parasoll </I>böjs det: <I>parasollet, flera parasoll, de där parasollen</I>.\r\n\r\n<p>Om man väljer <I>en parasoll </I>böjs det: <I>parasollen, flera parasoller, de där parasollerna</I>.",
+      "published_date": "2005-08-11T02:00:00+02:00",
+      "published_question": "Heter det en parasolleller ett parasoll?"
+    },
+    {
+      "changed_date": "2005-08-10T02:00:00+02:00",
+      "id": 26184,
+      "information_set": 3,
+      "published_answer": "Det kan heta på båda sätten, och böjs olika beroende på om man behandlar det som ett <I>t</I>- eller <I>n</I>-ord. Men betydelsen är densamma.\r\n\r\n<p><I>Ett etage </I>böjs <I>etaget</I>, <I>flera etage</I>, <I>de där etagen</I>.\r\n\r\n<p><I>En etage </I>böjs <I>etagen</I>, <I>flera etager</I>, <I>de där etagerna</I>.",
+      "published_date": "2005-08-11T02:00:00+02:00",
+      "published_question": "Heter det ett etage eller en etage?"
+    },
+    {
+      "changed_date": "2005-08-10T02:00:00+02:00",
+      "id": 26187,
+      "information_set": 3,
+      "published_answer": "I standardsvenskan heter det <I>ett paket</I>, och det är den enda form som står i ordböckerna. Men i södra och västra Sverige säger man ofta <I>en paket</I>.",
+      "published_date": "2005-08-11T02:00:00+02:00",
+      "published_question": "Heter det ett paket eller en paket?"
+    }
+  ],
+  "information_set_id": 3,
+  "page": 117,
+  "page_size": 20,
+  "returned_faq_count": 20,
+  "search_string": null,
+  "total_faq_count": 2604,
+  "total_page_count": 131
+}

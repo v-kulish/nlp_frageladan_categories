@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 71,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 30756,
+      "published_question": "Vad betyder vinstvarning?",
+      "published_answer": "Vinstvarning \nbetyder ’varning för låg eller utebliven vinst’ och är tämligen etablerat. Ordet skiljer sig från andra sammansättningar med \n–varning\n. \nFrostvarning \nbetyder ’varning för frost’, \nlavinvarning \nbetyder ’varning för lavin’ och \nhalkvarning \n’varning för halka’. Hade \nvinstvarning \nföljt mönstret hade det betytt ’varning för vinst’. Eftersom det inte utifrån kunskap om språket går att räkna ut vad \nvinstvarning \nbetyder finns det skäl att vara försiktig om ordet används i kommunikation med någon som inte är expert."
+    },
+    {
+      "id": 30747,
+      "published_question": "Vad betyder ordet epicentrum, och hur används det?",
+      "published_answer": "Epicentrum \nbetyder ’ovanför centrum’, av grekiskans \nepi \n’i; på’ och latinets \ncentrum \n’mittpunkt’. \nEpicentrum \ntillhör fackspråket för geologi. Det anger den plats på jord- eller havsytan som ligger rakt ovanför ett jordskalv eller en jordbävning, som ju inträffar i jordens innandöme. \nEpicentrum \nanvänds ibland även överfört på andra typer av katastrofer, till exempel för nedslagsplatsen för en meteorit eller komet. \n\nI allmänspråket har \nepicentrum \nockså kommit att användas i överförd betydelse. Ibland används \nepicentrum \nsom en synonym till \ncentrum\n; i sådana fall kan man lika väl använda \ncentrum\n. Men ofta pekar den metaforiska användningen inte bara ut en mittpunkt, utan man vill dessutom förmedla att det går ut en rörelse från mittpunkten, att något är utgångspunkten för en idé eller verksamhet. Man tänker sig då att det finns en likhet med jordskalv i spridningssättet. Sådana exempel kan vara ”den svenska popens epicentrum”, ”epicentrum av europeisk politik”. Andra gånger utnyttjar metaforen våra uppfattningar om jordskalv för att frammana bilder av kaos och oreda, som i ”debattens epicentrum”."
+    },
+    {
+      "id": 15696,
+      "published_question": "Hur kan man använda romerska siffror?",
+      "published_answer": "Romerska siffror är bokstäver, som alltså ska tolkas som tal. De används alltid i ordningstal för regenter och påvar, men förekommer också t.ex. på urtavlor, i sidnumrering i bilagor eller i separata inledningar. Romerska siffror kan vara svårtolkade, en romersk tvåa exempelvis kan tolkas som elva. \n\nI = 1\n\nII = 2 \n\nIII = 3 \n\nIV = 4\n\nV = 5\n\nVI = 6\n\nVII = 7\n\nVIII = 8\n\nIX = 9\n\nX = 10\n\nXI= 11\n\nXX = 20\n\nXXI = 21\n\nXXX = 30\n\nXL = 40\n\nL = 50\n\nLX = 60\n\nXC = 90\n\nC = 100\n\nCC = 200\n\nCD = 400\n\nD = 500\n\nDC = 600\n\nM = 1000\n\nMM = 2000"
+    },
+    {
+      "id": 21402,
+      "published_question": "Ska det vara komma eller punkt i decimaltal?",
+      "published_answer": "I svenskan använder vi \nkomma\n som decimaltecken. Vi skriver alltså \n10,85\n och läser ut det \ntio komma åttiofem\n. Decimaltecken kallas \ndecimalkomma\n på svenska. \n\nI engelskan använder man \npunkt\n. Där skriver man \n10.85\n, vilket utläses \nten point eightyfive\n."
+    },
+    {
+      "id": 24933,
+      "published_question": "Om ordet pH-värde eller andra måttbeteckningar står först i en mening, ska bokstaven p då vara stor eller liten?",
+      "published_answer": "Förkortningar för måttbeteckningar som skrivs med genomgående små bokstäver eller som inleds med liten bokstav och dessutom innehåller en stor bokstav (\ndB\n, \nmV\n, \nkHz\n, \npH\n) behåller sitt skrivsätt när de inleder en mening. \n\nExempel\n\npH-värdet uppmättes till 7,2.\n\nmm är SI-systemets förkortning för millimeter och cm är förkortningen för centimeter.\n\nAv tydlighetsskäl bör man dock undvika att inleda en mening med förkortning som kräver liten begynnelsebokstav. Man kan i stället försöka skriva om meningen.\n\nExempel\n\nDet uppmätta pH-värdet var 7,2.\n\nI SI-systemet är mm förkortning för millimeter."
+    },
+    {
+      "id": 23631,
+      "published_question": "Stor eller liten bokstav: ramadan eller Ramadan? Hur uttalas det?",
+      "published_answer": "Benämningen på den muslimska fastehögtiden skrivs liksom andra högtider med liten bokstav, alltså \nramadan\n. Ordet uttalas med betoning på sista stavelsen.\n\nDet är ett arabiskt ord bildat till ett ord som betyder ’vara varm’."
+    },
+    {
+      "id": 30216,
+      "published_question": "Skriver man keso med stor eller liten bokstav?",
+      "published_answer": "När man specifikt syftar på varumärket \nKeso\n, använder man stor begynnelsebokstav. När man syftar på osttypen i allmänhet, använder man liten. \nPå svenska går det också bra att kalla osttypen för \ngrynost\n.\n\nMejeriet som äger varumärket vill inte att man använder \nkeso\n om några andra produkter än deras. Men benämningen \nkeso\n för osttypen har stått upptagen i de stora svenska ordböckerna sedan flera decennier tillbaka."
+    },
+    {
+      "id": 25563,
+      "published_question": "Vad är skillnaden mellan att ge källhänvisningar i Oxfordsystemet och Harvardsystemet?",
+      "published_answer": "I \nOxfordsystemet \nanvänder man fotnoter. Man placerar en upphöjd siffra efter det man vill ange källan till, och skriver sedan källhänvisningen med samma siffra längst ned på sidan eller längst bak i kapitlet eller boken. \n\nI \nHarvardsystemet \nsätter man källan inom parentes, och anger författarens efternamn, utgivningsår och eventuellt sidnummer så här: (Andersson 2002 s.102). Kolon mellan årtal och sidsiffra förekommer också: (Andersson 2002:102). \n\nDet är vanligt med argument om att det ena systemet är mer svårläst än det andra. Men båda systemen har sina för- och nackdelar: I Oxfordsystemet bryter fotnotssiffran av mycket lite i meningen. Men vill man läsa fotnoten måste blicken lämna raden och flyttas längst ner på sidan eller längst bak i boken. I Harvardsystemet tar själva hänvisningen mer utrymme i meningen, och kan uppfattas som störande. I gengäld får man mycket information om källhänvisningen utan att behöva flytta ögat från raden. \n\nVilket man föredrar är snarast en fråga om vilket system man är van vid. Ofta avgörs skribentens val av att institutioner, förlag och redaktioner valt ett visst system."
+    },
+    {
+      "id": 23040,
+      "published_question": "Hur böjer man fiber i plural?",
+      "published_answer": "Fiber \ni plural skrivs både \nfibrer \noch \nfiber\n. Vilket skribenten väljer beror till stor del på betydelsen. \n\nFör det första kan \nfiber \nvara en ämnesbeteckning, jämför \nmjöl\n, \nmjölk\n, \nplast\n. När det är en ämnesbeteckning kan man inte ha plural, eftersom ämnet inte går att räkna. Man skriver då exempelvis \nskivan är gjord av glasfiber\n. \n\nFör det andra kan \nfiber \nvara en beteckning för var och en av de fina, trådlika beståndsdelarna som utgör det material som kallas \nfiber\n. Sådana trådar eller partiklar kan räknas om man har ett tillräckligt bra mikroskop och då kan det vara motiverat att använda den individualiserande pluralen \nfibrer\n, t.ex. \npolisen hittade några fibrer från den misstänktes jacka\n. \n\nÄven i fråga om \nkostfiber \nvore det möjligt att ha pluralen \nfibrer\n, men det tycks vara så att de som skriver om företeelsen är betydligt mer benägna att använda pluralen \nkostfiber \nän \nkostfibrer\n."
+    },
+    {
+      "id": 23004,
+      "published_question": "Är det någon skillnad i användning av och och samt?",
+      "published_answer": "Ja, \noch\n är det vanligaste i allmänspråket \nSamt\n förekommer vanligen inte i talspråk, utan hör hemma i skriftspråket, där det används i stället för \noch\n när ett \noch\n redan använts eller när det skulle bli otydligt med \noch\n. \n\nI ett exempel som \nnordöstra Götaland samt Gotland\n är \nsamt\n tydligare än \noch\n, eftersom det utesluter tolkningen 'nordöstra Götaland och nordöstra Gotland'. \n\nMan kan också ge ett uttryck tydligare struktur genom \nsamt\n: \nStolarna, bordet och soffan samt diskmaskinen ska bytas ut\n. Eftersom de första tre substantiven betecknar objekt som är av annat slag än diskmaskinen, är grupperingen motiverad. \n\nEtt sista exempel på när \nsamt\n bör användas är följande mening: \nHjärtats rum är högra och vänstra kammaren samt högra och vänstra förmaket\n. Där är det dels en fråga om gruppering, dels en fråga om stilistisk variation."
+    },
+    {
+      "id": 30147,
+      "published_question": "Heter det i så motto eller i så måtto?",
+      "published_answer": "Det heter \ni så måtto\n, vilket betyder ’i det avseendet’, ’på det sättet’. \nMåtto\n är en gammal dativform av \nmåtta\n i betydelsen ’sätt’ (jfr no. \nmåte\n, da. \nmåde\n). \nAtt den felaktiga formen \ni så motto\n är ungefär lika vanlig i dagens texter beror sannolikt på att \nmåtto\n är ett främmande ord för dagens svenskar, vilket \nmotto\n (’valspråk’) inte är. \nMotto\n är ett italienskt lånord, besläktat med franskans \nmot\n, ’ord’."
+    },
+    {
+      "id": 30723,
+      "published_question": "Bör vi skriva den kände författaren eller den kända författaren när det är en kvinna?",
+      "published_answer": "Skriv \nden kända författaren\n. \n\nSedan mycket länge har -a använts för kvinnor. Det händer – och har sedan länge hänt – att kvinnor ibland får -e, särskilt vid substantiv som betecknar yrken och i formella sammanhang, men det ses av många som att det bryter från mönstret. \n\nLäs mer om a- och e-form här."
+    },
+    {
+      "id": 30720,
+      "published_question": "Bör vi skriva den kände författaren eller den kända författaren när det är en man?",
+      "published_answer": "Både \nkände \noch \nkända \ngår bra. Ju formellare text, desto vanligare är -e.\n\nSedan många hundra år har det funnits variation mellan -e och -a för män i svenskan, och båda formerna har betraktats som korrekta. Tendensen att hellre använda -e i formella sammanhang är också mycket gammal. \n\nLäs mer om a- och e-form här."
+    },
+    {
+      "id": 26475,
+      "published_question": "Är det korrekt för en man att titulera sig sjukskötare när han egentligen är legitimerad sjuksköterska?",
+      "published_answer": "Den officiella titeln är \nlegitimerad sjuksköterska\n. Men det står varje legitimerad sjuksköterska fritt att omtala sig själv som \nsjukskötare\n. Detta går helt i linje med att man gått ifrån titlar som \nlärarinna, barnsköterska\n. Många gör också det. \n\nI Danmark och Norge, samt i svenskspråkiga Finland, har titeln ändrats till \nlegitimerad sjukskötare\n."
+    },
+    {
+      "id": 30732,
+      "published_question": "Hur används och/eller?",
+      "published_answer": "Uttrycket \noch/eller \nanvänds vid utrymmesbrist på blanketter och liknande för att ange alternativen ’a eller b eller båda’: Eva och/eller Pelle kommer = \nEva eller Pelle kommer, eller så kommer båda\n. \nOch/eller \ngår bra att använda när alternativen är entydiga att tolka för läsaren. Men ofta räcker det att man i stället för \noch/eller \n bara använder \neller \neller bara \noch\n.\n \n\nUttryck med \noch/eller \nkan dock bli svårtolkade. \nAnvänd bark och/eller flis \nskulle till exempel kunna tolkas som både ’både bark och flis eller bara flis (men inte bara bark)’ och ’bark eller flis eller både bark och flis’.\n\nHar man utrymmet, eller om det finns minsta risk för tolkningsproblem, bör man därför formulera alternativen mer utförligt i stället: \nAnvänd bark eller flis, alternativt en blandning av bark och flis\n."
+    },
+    {
+      "id": 27075,
+      "published_question": "Kan man markera anföring med tankstreck?",
+      "published_answer": "Ja, det är mycket vanligt i såväl tidningar som böcker. Det är ungefär lika långt som två bindestreck, och man börjar på ny rad med indrag och nytt tankstreck för varje ny replik. Man använder då inga citattecken. Så här kan det se ut: \n– Kommer du med? \n– Nej, jag måste först avsluta det här jobbet. Gå i förväg, så kommer jag så fort jag är klar. \nI den användningen kallas tankstrecket också \npratminus\n, \nreplikstreck\n, \ntalminus\n, \ntalstreck \neller \nanföringsstreck\n."
+    },
+    {
+      "id": 25377,
+      "published_question": "Hur används raka citattecken i en svensk typografisk tradition?",
+      "published_answer": "I svenska texter förekommer det jämte typografiska citattecken (”) och gåsögon (») en tredje typ, s.k. raka citattecken (\"). \nRaka citattecken används helst inte i tryck, eftersom deras form inte anses harmoniera med typsnitt som är typiska för tryck. \nI vissa datorprogram är raka citattecken det förinställda alternativet. Detta brukar man kunna ändra på i programinställningen. I andra sammanhang, t.ex. i en del e-postprogram, finns bara raka citattecken tillgängliga."
+    },
+    {
+      "id": 23562,
+      "published_question": "Sätter man punkt före eller efter citattecken?",
+      "published_answer": "1. När citatet utgör en egen mening placeras citattecknet efter punkt (frågetecken, utropstecken):\n\n”Det vore bra om vi hann med nästa buss.”\n\n 2.När citatet \ninte\n utgör en egen mening placeras citattecknet före:\n\nDet är riktigt som han skriver ”att det i dag inte finns någon förordning som ålägger högskolorna att trycka avhandlingar”.\n\nSe vidare \nSvenska skrivregler\n."
+    },
+    {
+      "id": 23223,
+      "published_question": "Hur markerar man att man utelämnar något i ett citat?",
+      "published_answer": "Utelämning inuti citat markeras med tre punkter för kortare avbrott, framför allt inuti en mening, och med tre tankstreck för längre avbrott i texten. \n\nNär man behöver förtydliga för läsaren att markeringen inte tillhör originaltexten, kan de tre punkterna och strecken sättas inom hakparenteser [...] [– – –] \n\n \nExempel 1:\nI bilagan till budgetpropositionen har statsrådet uttryckligen sagt att \"förändringar av skolan ... måste förankras hos dem som har det dagliga ansvaret för verksamheten\".\n\n Exempel 2:\n\nUtdrag ur protokoll fört vid sammanträde i tomtföreningens styrelse, den 14 januari 1998.\n \n – – – \n\nPunkt 4\nDet beslöts att föreningens namn hädanefter tecknas av ordföranden och kassören."
+    },
+    {
+      "id": 22788,
+      "published_question": "Heter det hushåller eller hushållar?",
+      "published_answer": "Hushålla \nkan böjas svagt, alltså \nhushållar\n, \nhushållade\n, \nhushållat\n, eller starkt \nhushåller\n, \nhushöll\n, \nhushållit\n. \n \n\nDen svaga böjningen är den som traditionellt ansetts vara korrekt, och det är den enda som finns i ordböckerna. Sedan 1990-talet har emellertid stark böjning kommit att användas parallellt med svag böjning. I formell text är svag presensform ungefär lika vanlig som stark, medan de andra böjningsformerna nästan uteslutande är svaga. I informella texttyper är stark böjning det vanligaste valet i alla böjningsformer. \n \n\nVariationen kan förklaras med att bildningen av verbet \nhushålla \nkan uppfattas på två olika sätt. Å ena sidan kan \nhushålla \nuppfattas som en bildning till substantivet \nhushåll\n. En sådan tolkning leder till att ordet böjs svagt, dvs. \nhushållar\n, \nhushållade\n, \nhushållat\n. Den tolkningen görs av historiska ordböcker. Å andra sidan kan \nhushålla \nuppfattas som en sammansättning av \nhus \noch verbet \nhålla\n. Det alternativet talar för att ordet böjs starkt som det enkla verbet hålla, dvs. \nhushåller\n, \nhushöll\n, \nhushållit\n."
+    }
+  ]
+}

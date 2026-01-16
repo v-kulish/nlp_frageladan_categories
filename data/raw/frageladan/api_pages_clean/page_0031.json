@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 31,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 21000,
+      "published_question": "I vilket tempus bör man skriva protokoll? Nutid eller dåtid?",
+      "published_answer": "Det är rimligast att skriva protokoll i tempus för förfluten tid när man redogör för vad som hände på ett möte. Samma sak gäller verksamhetsberättelser. Skriv alltså \nStyrelsen beslutade att ...\n\nEn del vill skriva i presens (\nStyrelsen beslutar att ...\n) när de anger vad som hände. Men det kan misstolkas, eftersom presens har olika funktioner. Det används ofta för syftning på framtiden eller som en beskrivning av vad som gäller. En mening som \nArbetsgruppen lägger fram ett förslag\n är tvetydig. Lades det fram vid mötet eller kommer det senare? En mening som \nStyrelsen beslutar om arbetsuppgifterna\n är också tvetydig. Beslutade man om uppgifterna på mötet, eller ska man besluta om dem någon gång i framtiden, eller är det en beskrivning om vem som får besluta om uppgifterna?\n\nSå vårt råd är att använda tempus för förfluten tid i protokoll och verksamhetsberättelser."
+    },
+    {
+      "id": 20994,
+      "published_question": "Är det korrekt att börja en mening med och eller men?",
+      "published_answer": "Det går bra att inleda en mening med \noch \neller \nmen\n. En mening kan börja med \nmen \nnär den står i motsättning till hela den föregående meningen, inte bara en del av den. Ofta kan det vara bättre att inleda meningen med \nmen\n än att uttrycka motsättningen med ett \ndock \neller \nemellertid\n, eftersom dessa ord kan uppfattas som alltför formella i vissa sammanhang. Det går alltså bra att skriva till exempel:\n\nExperter har intygat att han fått hörselskadan genom att i alla år ha arbetat som musiklärare med fiolelever. \nMen\n försäkringskassans läkare vägrar att acceptera hörselskadan som arbetsskada.\n\nPå motsvarande sätt kan man börja en mening med \noch \nnär den innebär ett tillägg till informationen i föregående mening eller meningar. Särskilt när meningen är sista ledet i en uppräkning eller uttrycker ett slags sammanfattning, så kan ett inledande \noch \nge särskilt eftertryck:\n\nKontoret har hållit stängt på fredagar. Förfrågningar från allmänheten ligger obesvarade sedan förra året. Ingen ny information har lagts ut på webbplatsen sedan februari. \nOch\n det är ändå bara de missförhållanden som gäller ansiktet utåt.\n\nMen meningsinledande \nmen \noch \noch \nbör användas sparsamt. En text med flera meningsinledande \noch \neller \nmen \ndirekt efter varandra kan ge ett pratigt intryck.\nLäs även: \nÄr det korrekt att börja en mening med \nför\n? Alltså exempelvis ”För jag längtar efter att träffa er”."
+    },
+    {
+      "id": 20754,
+      "published_question": "Är uttrycket barn och unga vedertaget? Och var sätter man genitiv-s, blir det barns och ungas eller barn och ungas?",
+      "published_answer": "Frasen\n barn och unga\n har blivit etablerad. Den här substantivanvändningen av \nunga\n brukar sällan anges i ordböcker, och tidigare var det vanligare att skriva \nbarn och ungdomar\n. Men \nbarn och unga\n är ett behändigt uttryckssätt och en parallell till hur vi använder \näldre\n eller \ngamla\n.\n\nAlla barn och unga har rätt till en trygg uppväxt.\n\nNär man böjer \nbarn och unga\n i genitiv \nrekommenderar\n vi att man sätter genitiv-s på båda orden i formell skrift:\n\nDet är viktigt att främja barns och ungas hälsa.\n\nLäs även: \n\nVar sätter man genitiv-s om två personer äger en sak gemensamt? Heter det \nKalles och Pers bok\n eller \nKalle och Pers bok\n?\n\nKan man använda \nunga\n om ungdomar, och kan man i så fall använda \nden unge\n om en ung person?"
+    },
+    {
+      "id": 27645,
+      "published_question": "Heter det Sturups flygplats och Landvetters flygplats? Är det inte Malmös flygplats respektive Göteborgs flygplats?",
+      "published_answer": "Det heter \nSturups flygplats \noch \nLandvetters flygplats\n oavsett vilken ort som ”äger” dem.\n\nNamntypen är: ortnamn + beskrivande ord. Ortnamnet ska stå i genitiv och ha genitiv-s, såvida det inte slutar på vokal. (Det spelar ingen roll om det inte fanns någon ort Sturup innan flygplatsen byggdes.) Kortformerna blir bara \nSturup\n och \nLandvetter.\n\nVisst kunde flygplatserna kallas \nMalmös flygplats Sturup \nrespektive \nGöteborgs flygplats Landvetter. \nMen det uppfattas nog mera som en beskrivning än som ett namn."
+    },
+    {
+      "id": 26622,
+      "published_question": "Heter det e-postlåda med en gigabyte utrymme eller en gigabytes utrymme?",
+      "published_answer": "Det ska vara \nen gigabytes utrymme \nefter mönster av \nfem kilos övervikt\n. Sådana här uttryck kan skrivas om till \nett utrymme på/om en gigabyte \nrespektive \nen övervikt på fem kilo\n.\n\nDet här kallas deskriptivt genitivattribut. När måttord följs av ett ämnesord som \nmjölk\n så sätts inte detta i genitiv. Man kan heller inte skriva om det på samma sätt som ovan (*\nen mjölk på en liter\n).\n\nLäs även: \nHeter det \nfem procent påslag\n eller \nfem procent\ns\n påslag\n?"
+    },
+    {
+      "id": 26433,
+      "published_question": "Hur böjs vaccin?",
+      "published_answer": "I singular \nrekommenderar\n vi böjningen \nett vaccin, det där vaccinet.\n I plural finns två olika alternativ: \nflera vacciner\n eller \nflera vaccin\n. Antingen blir det i plural då allt\nså flera vacciner\n och\n de där vaccinerna\n, eller \nflera vaccin\n och \nde där vaccinen\n. Båda alternativen är vanliga i bruket och båda är korrekta.\n\nLäs även:\n \nHeter det \nvaccination\n eller \nvaccinering\n?"
+    },
+    {
+      "id": 24435,
+      "published_question": "När ska man använda s i sammansättningar med kärnkraft, vindkraft och vattenkraft?",
+      "published_answer": "En huvudregel är att det ska vara ett \nfoge-s i sammansättningar\n som i sig inleds med ett sammansatt förled, som \nkärn+kraft\n eller \nvind+kraft\n. Foge-\ns\n:et kommer alltså mellan det andra och det tredje ledet. Därför heter det \nkärnkraftsindustri, vindkraftspark, vattenkraftsproduktion\n och så vidare.\n\nDet finns dock undantag från huvudregeln: när det andra och tredje ledet utgör en mycket stark sammansättning använder man inte något foge-s. Det gäller exempelvis för sammansättningar som slutar på \nkraftverk\n: \nkärnkraftverk, vindkraftverk, vattenkraftverk\n, som alla är olika slags kraftverk.\n\nPå samma sätt används inget foge-s i \nkallbadhus\n, som är ett slags badhus, eller \nelflygplan\n, som är ett slags flygplan. En del treledade sammansättningar av denna typ kan dock variera; exempelvis är \nbarnbokhandel\n den vanligaste formen, men \nbarnbokshandel\n är inte alls ovanlig.\n\nLäs även:\n \nNär ska det vara ett \ns\n i en sammansättning?"
+    },
+    {
+      "id": 23052,
+      "published_question": "Hur stavas det, marginal eller mariginal?",
+      "published_answer": "Stavningen \nmarginal \när riktig.\n\nStavningen \nmariginal\n beror på en hopblandning av orden \noriginal \noch \nmarginal\n. De kan synas uppbyggda på samma sätt, och i svenskt uttal har de onekligen samma struktur eftersom det första \ni\n:et i \noriginal \nnormalt inte hörs. Men de båda orden härrör från latinska ord som inte är uppbyggda så, utan det ena har ett \ni \nföre \ng\n, det andra inte."
+    },
+    {
+      "id": 22935,
+      "published_question": "Ska man skriva mellansverige med liten begynnelsebokstav eller Mellansverige med stor?",
+      "published_answer": "Vi \nrekommenderar\n \nMellansverige\n, av två skäl. Dels är \nMellansverige \natt betrakta som ett namn och skrivs därför med stor begynnelsebokstav. Dels \n rekommenderas\n stor bokstav för alla sammansättningar där ett namn ingår oavsett om namnet kommer som första led, som i \nSverigefödd\n, eller sist, som i \nMellansverige\n.\n\nLäs även:\n \nHur vet man om ett ord ska skrivas med stor eller liten bokstav?"
+    },
+    {
+      "id": 22842,
+      "published_question": "Hur böjer man gangster i plural?",
+      "published_answer": "Vi \nrekommenderar\n pluralformen \ngangstrar\n, i bestämd form\n  gangstrarna\n. Då undviker man problemet med bestämd form plural om man använder pluralformen med -\ns\n (\nde där gangsterserna\n?).\n\nLäs även:\nHur böjer man lånord i svenska?\nHur ser Språkrådet på s-plural?"
+    },
+    {
+      "id": 22674,
+      "published_question": "Hur skrivs mindmap? Ska det vara ett eller två ord, och hur böjs det?",
+      "published_answer": "Mindmap\n skrivs i ett ord och böjs \nmindmappen, mindmappar, mindmapparna.\n Man kan också använda \ntankekarta\n. \nNamnet på metoden att föra minnesanteckningar i form av nyckelord som man binder samman med streck kallas \nmindmapping."
+    },
+    {
+      "id": 22638,
+      "published_question": "Hur böjer man racket?",
+      "published_answer": "Vi \nrekommenderar\n n-genus: \nen racket\n, \nden där racketen, flera racketar, de där racketarna\n. Det är också så det böjs enligt Svenska Akademiens ordlista.\n\nI bruket är dock t-genus också mycket vanligt: \nett racket, det där racketet, flera racket, de där racketen\n. \nRacket\n hör därmed till de substantiv som har så kallat \nvacklande genus\n.\n\nÄven den vardagliga kortformen \nrack\n är utbredd och böjs \nett rack, flera rack, det där racket\n.\n\nLäs även:\n \nKan ett substantiv ha både n- och t-genus?"
+    },
+    {
+      "id": 21951,
+      "published_question": "Vilken stavning är rätt – symptom eller symtom?",
+      "published_answer": "Båda stavningarna är korrekta, och det gäller för alla sammansättningar och avledningar: \nsymptomatisk\n och \nsymtomatisk\n, \nsymptomfri \noch \nsymtomfri\n.\n\nFormen med \np \ngår tillbaka på det grekiska ursprungsordet \nsymptoma\n. Men eftersom ordet ofta uttalats utan \np\n, uppstod på 1800-talet en stavningsvariant utan \np\n. De båda formerna har använts parallellt sedan dess."
+    },
+    {
+      "id": 21600,
+      "published_question": "Hur böjer man designer i plural?",
+      "published_answer": "Vi \n rekommenderar\n \ndesigner\n, \ndesignern\n, \nflera designer\n, \nde där designerna\n.\n\nVi rekommenderar ofta en svensk pluralform för engelska lånord för att underlätta användningen i formellare texter. Ord på \n-er\n får om möjligt plural på \n-ar\n. Då försvinner grundformens \ne\n, som i t.ex. \nserver, servern, servrar, servrarna\n. Jämför med \nåker\n, \nåkern\n, \nåkrar\n, \nåkrarna\n. Det mönstret är etablerat i andra lånord som \nrevolvrar, reportrar\n och \ncontainrar\n.\n\nOm en sådan böjning inte fungerar på grund av uttalet eller stavningen, kan oböjd pluralform användas, såsom i \nmusiker, musikern\n, \nflera musiker\n, \nde där musikerna \neller \ncopywriter, copywritern\n, \nflera copywriter, de där copywriterna\n. Den böjningen rekommenderar vi även för ord som \ndesigner\n och \npartner\n.\n\nEn annan, tänkbar lösning på böjningsproblemen kan vara att i stället använda \nformgivare\n.\n\nLäs även:\nHur böjer man lånord i svenska?\nHur ser Språkrådet på s-plural?"
+    },
+    {
+      "id": 21312,
+      "published_question": "Hur kompareras få?",
+      "published_answer": "Få\n kompareras \nfå, färre, färst\n. Jämför med \nilla, värre, värst\n och \nstor, större, störst\n.\n\nFormen \nfärst\n används inte så ofta, men fyller en lucka i språket när man vill uttrycka superlativ.\n\nDen som hellre vill, kan använda omskrivningar som \nlägst antal, det minsta antalet\n och liknande.\n\nLäs även:\n\nHur komparerar man ett adjektiv?\n\nKan man skriva \nDet var min mest galnaste stund\n? Det räcker väl med antingen \nmest galna\n eller \ngalnaste\n?"
+    },
+    {
+      "id": 21084,
+      "published_question": "Ska man ha turism- eller turist- som förled i sammansättningar?",
+      "published_answer": "Både \nturist-\n och \nturism-\n förekommer som förled. I vissa fall är de utbytbara, men \nturism-\n har generellt mer med utbildning inom turistnäring att göra och sådant som anknyter till det. \nTurist-\n är också ett vanligare förled.\n\nEtt sätt att testa vilket förled som passar bäst i en sammansättning är att lösa upp den så att förleden blir en prepositionsfras eller som sats: \"verksamhet för turist(er)\" och \"verksamhet som är för turister\" är ju formuleringar som fungerar bra; då fungerar också \nturistverksamhet\n."
+    },
+    {
+      "id": 20946,
+      "published_question": "Heter det ifylles, ifylls eller fylls i?",
+      "published_answer": "Formen med \n-e-\n uppfattas i dag som ålderdomlig och stel. Vår \nrekommenderation\n är att skriva \nfylls i\n eller \nifylls\n.\n\nI vissa speciella fall är former med -e normalformer, som när \nköpes \noch \nsäljes\n används som rubriker i radannonser."
+    },
+    {
+      "id": 20718,
+      "published_question": "Vilken stavning rekommenderar ni: akademien eller akademin?",
+      "published_answer": "Vi \nrekommenderar\n akademin \nsom bestämd form av \nen\n \nakademi\n i modern svenska. Men formen \nakademien \n lever kvar i namn på äldre akademier som \nSvenska Akademien, \noch då rekommenderar vi att man skriver de namnen så."
+    },
+    {
+      "id": 19647,
+      "published_question": "Heter det förnyelsebar eller förnybar? Anställningsbar eller anställbar? Hur bildar man adjektiv med efterledet -bar?",
+      "published_answer": "Vi \nrekommenderar\n \nförnybar\n respektive \nanställningsbar\n. I \nförnybar\n har efterledet -\nbar\n lagts till verbet \nförny\n(\na\n), i \nanställningsbar\n har efterledet -\nbar\n lagts till substantivet \nanställning\n.\n\nDet är vanligare att adjektiv med efterledet -\nbar\n bildas genom att ändelsen läggs till ett verb på samma vis som \nförnybar\n: \njusterbar\n, \nätbar\n, \nladdbar\n, \nsökbar\n, \nkontrollerbar\n med flera.\n\nDet förekommer också att adjektiv bildas genom att efterledet -\nbar\n läggs till ett substantiv på samma vis som \nanställningsbar\n: \nanpassningsbar\n (hellre än \nanpass\n-\nbar\n), \nutvinningsbar\n (hellre än \nutvinn\n-\nbar\n).\n\nLäs även:\n\nVad är ett adjektiv?\n\nHur komparerar man ett adjektiv?"
+    },
+    {
+      "id": 12618,
+      "published_question": "Vad blir genitiv av Jesus?",
+      "published_answer": "I allmänt hållna texter skriver man vanligen \nJesus moder, Jesus död på korset\n.\n\nI facktexter använder man däremot ofta den gamla grekiska genitivformen \nJesu\n i fasta uttryck som \nJesu moder, Jesu död på korset.\n I mer tillfälliga fraser blir det \nJesus\n, t.ex. \nJesus inställning till kvinnan\n."
+    }
+  ]
+}

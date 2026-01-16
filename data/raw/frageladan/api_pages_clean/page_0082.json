@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 82,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 26811,
+      "published_question": "Är det någon skillnad mellan icke och inte?",
+      "published_answer": "De betyder samma sak, men det finns en stilskillnad. \nIcke \nhar ofta ett formellare, lite ålderdomligt stilvärde, medan \ninte\n är mer neutralt och kan användas i vilken text som helst. \n\nIcke \när dock det enda av orden som används i sammansättningar, för att negera en egenskap: \nicke-kommersiell\n,\n icke-spridningsavtal\n, \nicke-ekonomer\n."
+    },
+    {
+      "id": 12567,
+      "published_question": "När kan man använda genitivformen musei?",
+      "published_answer": "Musei\n är en latinsk genitiv av \nmuseum\n. Den används som förled i sammansättningar, t.ex. \nmuseiföremål\n. Dessutom förekommer det i etablerade fasta fraser som \nMalmö Musei Vänner\n."
+    },
+    {
+      "id": 22635,
+      "published_question": "Vad är det för skillnad på att sätta något i fokus och att sätta fokus på något?",
+      "published_answer": "Att sätta något i fokus\n betyder 'sätta något främst', medan \natt sätta fokus på något \nbetyder 'uppmärksamma något'."
+    },
+    {
+      "id": 25746,
+      "published_question": "Kan allteftersom särskrivas?",
+      "published_answer": "Ja, \nallt eftersom \när accepterat, och lika vanligt som \nallteftersom\n."
+    },
+    {
+      "id": 30174,
+      "published_question": "Heter det enbarnssystem eller ettbarnssystem?",
+      "published_answer": "Det heter \nenbarnssystem\n liksom det heter \nenäggstvilling\n. Det kan verka konstigt, eftersom det heter \nett barn\n och \nett ägg\n. Man brukar dock använda \nen\n- som förled i sammansättningar oberoende av om det som kommer efter är ett n- eller t-ord.\n\nEndast ett fåtal sammansättningar med t-ord får \nett\n- som förled. Det gäller t.ex. ord som \når\n och \nöre\n. Det heter alltså \nettsårsåldern\n och \nettöreskola\n."
+    },
+    {
+      "id": 21345,
+      "published_question": "Skriver man valutanamn med stor eller liten begynnelsebokstav i löptext? Blir det alltså euro eller Euro, yen eller Yen?",
+      "published_answer": "Man skriver \neuro \noch \nyen\n, precis som man skriver \ndollar\n, \nkronor\n, \npund \nosv."
+    },
+    {
+      "id": 29823,
+      "published_question": "Bör man skriva både och eller både ock?",
+      "published_answer": "Det ska vara \nbåde och\n. Det är samma konstruktionstyp som man ser i t.ex. \nbåde \nblå \noch \nröd\n. \n\nFormen \nock\n är inte samma sak som \noch\n, utan en ålderdomlig form med samma innebörd som \nockså\n."
+    },
+    {
+      "id": 22170,
+      "published_question": "Vad står förkortningen f. för?",
+      "published_answer": "Förkortningen \nf.\n kan stå för flera olika ord, men sammanhanget brukar visa vilken av följande utläsningar som är rimligast: \n\n1. \nfödd\n\n2. \nföre\n\n3. \nförre\n, \nförra\n\n4. \nföljande sida\n\n5. latin \nforma\n (i botaniska sammanhang);\n\n6. \nfemininum\n."
+    },
+    {
+      "id": 29094,
+      "published_question": "Skriver man \"en ökning från året innan\" eller \"året före\"?",
+      "published_answer": "Båda formuleringarna går bra. Som efterställd bestämning till ett substantiv i en tidsangivelse kan man använda \ninnan \nlika väl som \nföre \nutan någon som helst skillnad: \nåret innan\n eller \nföre\n, \ngången innan \neller \nföre\n."
+    },
+    {
+      "id": 28200,
+      "published_question": "Vad är divis?",
+      "published_answer": "Divis \när en typografisk term för bindestreck. Ordet är lånat från tyskans \nDivis\n med samma betydelse. Motsvarigheten på franska heter \ndevise\n."
+    },
+    {
+      "id": 24534,
+      "published_question": "Ska man i svensk text återge andra språks specialbokstäver?",
+      "published_answer": "Ja, om man kan. Man bör alltså exempelvis skriva \nØyvind, São Paolo, Moçambique, Citroën, Utøya\n. \nDetta gäller i första hand hanteringen av egennamn. När det gäller geografiska namn finns det dock en hel del s.k. exonymer, namn som av hävd har en speciell svensk form som mer eller mindre avviker från den genuina formen, t.ex. \nKöpenhamn\n (i stället för \nKøbenhavn\n). I de fall det finns en etablerad svensk stavning bör man använda den. \nTangentkommandon för flertalet diakritiska tecken finns beskrivna i ”Svenska skrivregler”. Vet man inte hur ett visst tecken tas fram på tangentbordet, finns även andra metoder: 1) klistra in tecken t.ex. via Symbolmenyn i Word 2) ändra språkinställningar i ordbehandlingsprogrammet eller webbläsaren eller teckenuppsättning till annat språk (i Windows under Kontrollpanelen/Tangentbord) 3) använda tangentkommandon (exempel: alt + 0199 = Ç i Windows)."
+    },
+    {
+      "id": 28791,
+      "published_question": "Heter det \"välja mellan två och tre sovrum\" eller \"välja mellan två eller tre sovrum\"?",
+      "published_answer": "Det heter normalt \"välja mellan A \noch\n B\", alltså \"välja mellan två och tre sovrum\". Andra exempel: \"De fick välja mellan rött och vitt vin till maten.\" \n\nOm alternativen är utformade som längre fraser, används vanligen \neller\n: \"De fick välja mellan att ha rött \neller \n vitt vin till huvdrätten också.\" \n\n Om \nmellan \n utelämnas, används alltid \neller\n: \"De fick välja rött \neller \nvitt vin till maten.\" \n\n I följande fall, där det första alternativet redan innehåller ett \noch\n, måste det andra alternativet föregås av \neller \n: \"Du har då att välja mellan att skriva ut hela anförandet i förväg och ha med dig ett fullständigt manuskript eller att sätta upp ett antal huvudpunkter, stolpar, eventuellt kompletterade med sådana detaljfakta som kan vara svåra att hålla i huvudet. \""
+    },
+    {
+      "id": 22623,
+      "published_question": "Kan man ha kommatecken före och?",
+      "published_answer": "I en uppräkning sätter man komma mellan de uppräknade leden utom mellan det näst sista och det sista. Där sätter man ut ett \noch\n i stället. Ex.: \nHan kunde bara lova blod, svett och tårar.\n\nOm \noch\n står efter en parentetisk sats eller fras som markeras med komma är kombinationen komma + \noch \nkorrekt. Ex.: \nHär ser vi Daniel, 9 år, och Alexandra, 7 år, på väg till skolan.\n\nMan sätter också ut komma mellan två huvudsatser som förbinds med \noch\n. Ex.:\n\nDe tyska turisterna har varit flera i Danmark än i Norge, och Sverige har haft det lägsta antalet.\n\nI mycket korta sådana meningar kan komma utelämnas. Ex.: \nMänniskan spår och Gud rår."
+    },
+    {
+      "id": 22473,
+      "published_question": "Finns det någon betydelseskillnad mellan etik och moral?",
+      "published_answer": "I allmänspråket används \netik \noch \nmoral \nofta som synonymer, men i vetenskapligt språkbruk brukar man göra skillnad mellan dem.\n\nMed \nmoral \nbrukar man avse en individs eller en grupps praktiska handlande, d.v.s. vad individen eller gruppen gör och inte gör, samt de värderingar som ligger bakom handlandet. \n\nMed \netik \nbrukar man avse studiet av moraliska fenomen och föreställningar. Dessa studier innefattar då individens tankar om det berättigade i sitt handlande."
+    },
+    {
+      "id": 12288,
+      "published_question": "Finns det något svenskt uttryck för release party?",
+      "published_answer": "Ja, \nsläppfest\n eller \nlanseringsfest\n."
+    },
+    {
+      "id": 27015,
+      "published_question": "Hur böjer man mormor i bestämd form?",
+      "published_answer": "Mormor \nkan böjas \nmormorn\n. Det är dock vanligare att man byter till \nmormoder \ni bestämd form och plural, och skriver \nmormodern\n, \nmormödrar\n, \nmormödrarna\n. \n\nDetsamma gäller \nfarmor\n, men det enkla \nmor \n kan bara böjas \nmodern\n i bestämd form. Något \nmorn \nanvänds inte."
+    },
+    {
+      "id": 30642,
+      "published_question": "Hur skriver man förkortningen för Feministiskt initiativ?",
+      "published_answer": "Förkortningen för Feministiskt initiativ bör i första hand skrivas \nFi\n, eftersom de allra flesta utläser förkortningen som ett ord, /fi´/, och Feministiskt initiativ dessutom själva skriver så.\n\nI genitiv blir det \nFis\n. Tycker man i något sammanhang att förkortningen behöver förtydligas, kan man sätta ett kolon framför ändelsen: \nFi:s\n. Det är dock normalt onödigt. \n\nVissa utläser förkortningen bokstav för bokstav, /ef´ i´/. Gör man det är skrivningen \nFI\n (med \nFI:s\n i genitiv) också möjlig. Man bör då vara vaksam på sammanblandningsrisken med förkortningen \nFI\n för Finansinspektionen."
+    },
+    {
+      "id": 30627,
+      "published_question": "Hur används option?",
+      "published_answer": "Eftersom \noption\n är flertydigt bör det om möjligt preciseras: \nalternativ\n, \nmöjlighet\n osv.\n\nOption\n är ett ord som blivit populärt att använda i många sammanhang: ”Iran ... vill följa Nordkoreas exempel: först skaffa en kärnvapenoption”, ”Många krafter vill att Obama håller kvar den militära optionen mot Iran”. Men \noption\n är flertydigt och vagt, och för många är det svårbegripligt. \n\nI det första citatet (\nkärnvapenoption\n) skulle ett bättre ordval till exempel vara \nkärnvapenmöjlighet\n eller \nkärnvapenpotential\n. I det andra (\nden militära optionen\n) skulle ett bättre ordval till exempel vara \ndet militära alternativet\n."
+    },
+    {
+      "id": 30630,
+      "published_question": "Finns det ett svenskt ord för floorwalker?",
+      "published_answer": "Man kan använda \ngolvvärd\n, \nkundvärd\n, \nbesöksvärd\n och liknande, beroende på sammanhang.\n\nFloorwalker\n (och verksamheten \nfloorwalking\n) används alltmer som en beteckning för en anställd som går runt i lokalen och hjälper kunder till rätta. Uttrycket används inte bara av affärer utan även av svenska bibliotek, myndigheter och kommuner.\n\nI många sammanhang är detta en så naturlig företeelse att man antagligen inte behöver någon särskild benämning för det. Ofta kan det också räcka med vardagliga omskrivningar som \nvara ute på golvet\n, \ngå runt bland kunderna\n eller liknande.\n\nMen ibland finns det uppenbarligen behov av att beskriva detta som en formell funktion eller till och med som en särskild yrkestitel. Vad kan man då säga på svenska? Man får översätta från fall till fall och försöka beskriva vad personen ifråga faktiskt gör. Man kan tänka sig ord som \ngolvvärd\n, \nkundvärd\n, \nbesöksvärd\n och så vidare. Som verbuttryck kan \nkundmingla\n kanske fungera."
+    },
+    {
+      "id": 30633,
+      "published_question": "Hur används mission?",
+      "published_answer": "Mission\n är flertydigt. Använd därför gärna begripligare ord, beroende på innebörd: \nuppdrag\n, \nmål\n, \nsyfte\n, \npassion\n, \nuppgift\n etc.\n\nPräster kan som vi vet missionera, och man kan lite mer utvidgat ha en mission i livet, det vill säga ett särskilt viktigt uppdrag, en kallelse eller lidelse. \n\nMission\n kan också vara ett officiellt diplomatiskt uppdrag, använt även om militära insatser. \nMission\n i denna betydelse har blivit vanligare i medierapporteringen, i synnerhet när det handlar om FN-relaterade frågor: ”I gul tröja kvällens yngste deltagare, David Ögren, med en mission i Afghanistan.”\n\nI alltfler fall tycks ordvalet dessutom snarast vara ett lån från engelskans \nmission\n, med olika innebörd: ”Det är tydligt att SD har lyckats med sin mission om att ses som ett vanligt parti” (\nuppdrag\n, \nmål\n), ”Hans mission är nu att ta både regeringskansliet och riksdagen i besittning” (\nmål\n, \nambition\n). Inte minst inom näringslivet vill företag och personer i dag gärna ha som ”mission” att göra olika saker: ”Han har som mission att skapa fruktbärande samarbeten mellan arkitekter, konstruktörer och entreprenörer” (\nuppgift\n, \nuppdrag\n).\n\nErsätt gärna det flertydiga modeordet \nmission\n i dessa fall med begripligare och mer precisa ord, beroende på innebörd: \nuppdrag\n, \nmål\n, \nsyfte\n, \npassion\n, \nuppgift\n etc."
+    }
+  ]
+}

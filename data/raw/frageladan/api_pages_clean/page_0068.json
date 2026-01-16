@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 68,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 22851,
+      "published_question": "Skriver man förkortningen dvd med små eller stora bokstäver?",
+      "published_answer": "Vi \n rekommenderar \natt förkortningen skrivs med små bokstäver: \ndvd\n."
+    },
+    {
+      "id": 22803,
+      "published_question": "Ska man ha mellanslag före tre punkter (...)?",
+      "published_answer": "Ja, Vi \n rekommenderar \n att mellanslag används före de tre punkterna, utom då de visar att ett ord har blivit avbrutet. \n\nMan skriver alltså \nJag ska genast ... \nmen\n\nJag ska gen..."
+    },
+    {
+      "id": 22770,
+      "published_question": "Heter det \"drivkrafterna bakom användningen av internet\" eller \"drivkrafterna för användningen av internet\"?",
+      "published_answer": "Vi \n rekommenderar \natt \ndrivkraft \n konstrueras med \nbakom\n i den aktuella betydelsen av ordet."
+    },
+    {
+      "id": 22680,
+      "published_question": "Vad heter tecknet @?",
+      "published_answer": "Vi \n rekommenderar \natt det utläses \nsnabel-a\n. \n\nAndra benämningar förekommer, men \nsnabel-a\n är den absolut vanligaste, och står därför ensam i ordböckerna."
+    },
+    {
+      "id": 22668,
+      "published_question": "Vad är korrekt – sponsoring eller sponsring.",
+      "published_answer": "Vi \n rekommenderar \n \nsponsring\n. \n\nDet är klart vanligast och dessutom kortare än \nsponsoring\n."
+    },
+    {
+      "id": 22584,
+      "published_question": "Vilken beteckning rekommenderar ni för folkgruppen som är i majoritet i Azerbajdzjan? Och vad heter deras språk på svenska?",
+      "published_answer": "Vi \n rekommenderar \n att folkgruppen kallas \nazerier\n i både singular och plural, och att deras språk kallas \nazeriska\n. \n\nNär man syftar på medborgarskap, oavsett etnisk tillhörighet, rekommenderar vi \nen azerbajdzjanier\n, \nflera azerbajdzjanier\n eller \nen azerbajdzjan\n, \nflera azerbajdzjaner\n. Adjektivet blir \nazerbajdzjansk\n."
+    },
+    {
+      "id": 22395,
+      "published_question": "Hur ska jag skriva tur-och-retur-biljett?",
+      "published_answer": "Vi \n rekommenderar \n \ntur-och-retur-biljett\n, men man kan också tänka sig \ntur och retur-biljett\n. \n\nDe tre orden \ntur och retur\n utgör en fras som ska sättas samman med \nbiljett\n. Det kan man göra antingen genom att ha bindestreck mellan samtliga ord, eller bara mellan det sista ordet i frasen \ntur och retur \noch \nbiljett\n."
+    },
+    {
+      "id": 22353,
+      "published_question": "Hur förkortas även?",
+      "published_answer": "Även \nförkortas \näv.\n\nÄv.\n är en avbrytningsförkortning, där man har brutit av ordet efter de två första bokstäverna. Vi \n rekommenderar \n då att man sätter ut en punkt för att visa läsaren att ordet är avbrutet."
+    },
+    {
+      "id": 22347,
+      "published_question": "Hur bör man förkorta upplaga, utgåva och volym?",
+      "published_answer": "Upplaga \nförkortas \nuppl.\n, \nutgåva \nförkortas \nutg. \noch \nvolym \nförkortas \nvol.\n\nUppl.\n, \nutg. \noch \nvol.\n är alla avbrytningsförkortningar, där man har brutit av orden efter de första bokstäverna. Vi \n rekommenderar \ndå att man sätter ut en punkt för att visa läsaren att ordet är avbrutet."
+    },
+    {
+      "id": 22335,
+      "published_question": "Hur bör telefon förkortas?",
+      "published_answer": "Det finns två etablerade förkortningar för \ntelefon\n: \ntfn \noch \ntel.\n\nTfn \när en sammandragsförkortning, som består av den första bokstaven, en mittenbokstav och den sista bokstaven i ordet \ntelefon\n. Vid sammandragsförkortningar sätter man inte ut någon punkt, eftersom ordet inte är avbrutet.\n\nTel.\n är däremot en avbrytningsförkortning, där man har brutit av ordet efter de tre första bokstäverna. Vi \n rekommenderar \ndå att man sätter ut en punkt för att visa läsaren att ordet är avbrutet."
+    },
+    {
+      "id": 22326,
+      "published_question": "Hur förkortas tabell?",
+      "published_answer": "Tabell \nförkortas \ntab.\n\nTab.\n är en avbrytningsförkortning, där man har brutit av ordet efter de tre första bokstäverna. Vi \n rekommenderar \n då att man sätter ut en punkt för att visa läsaren att ordet är avbrutet."
+    },
+    {
+      "id": 22320,
+      "published_question": "Hur förkortas så kallad?",
+      "published_answer": "Så kallad\n, \nså kallat\n eller \nså kallade\n förkortas alla \ns.k.\n\nS.k.\n är en avbrytningsförkortning, där man har brutit av orden efter de första bokstäverna. Vi \n rekommenderar \n då att man sätter ut en punkt för att visa läsaren att orden är avbrutna."
+    },
+    {
+      "id": 22317,
+      "published_question": "Hur förkortas plural och singular?",
+      "published_answer": "Det finns två etablerade varianter för både \nplural \noch \nsingular\n. \n\nSingular \nförkortas antingen \nsg.\n eller \nsing.\n\nPlural \nförkortas antingen \npl. \neller \nplur.\n\nVi \n rekommenderar \n de kortare varianterna \nsg. \n och \npl.\n."
+    },
+    {
+      "id": 22314,
+      "published_question": "Hur förkortas respektive?",
+      "published_answer": "Respektive \nförkortas \nresp.\n\nResp.\n är en avbrytningsförkortning, där man har brutit av ordet efter de fyra första bokstäverna. Vi \n rekommenderar \n då att man sätter ut en punkt för att visa läsaren att ordet är avbrutet."
+    },
+    {
+      "id": 22248,
+      "published_question": "Hur förkortas moment?",
+      "published_answer": "Moment \nförkortas \nmom.\n\nMom.\n är en avbrytningsförkortning, där man har brutit av ordet efter de tre första bokstäverna. Vi \n rekommenderar \n då att man sätter ut en punkt för att visa läsaren att ordet är avbrutet."
+    },
+    {
+      "id": 22242,
+      "published_question": "Hur förkortas maximum och minimum?",
+      "published_answer": "Maximum förkortas \nmax.\n och minimum förkortas \nmin.\n\nMax.\n och \nmin. \när avbrytningsförkortningar, där man har brutit av orden efter de tre första bokstäverna. Vi \n rekommenderar \n då att man sätter ut en punkt för att visa läsaren att orden är avbrutna."
+    },
+    {
+      "id": 22236,
+      "published_question": "Kan man säga pierca på svenska? Vad heter då personen som utför piercningen?",
+      "published_answer": "Det går bra att säga \npierca\n på svenska, men det är tyvärr svårt att anpassa till svensk skrift. Vi accepterar det dock i brist på alternativ. \nHåltagning \nhar föreslagits, men det har en vidare betydelse. \n\nVi \n rekommenderar \natt man skriver substantivet \npiercning\n, även om \npiercing \nän så länge är vanligast. Den som utför piercningen kan då kallas \npiercningsexpert \neller \npiercningsspecialist\n. Det förstår man genast. \nPiercare\n är naturligtvis kortare, men ger en alltför svårtolkad ordbild i skrift."
+    },
+    {
+      "id": 22224,
+      "published_question": "Heter det oflexibel eller inflexibel?",
+      "published_answer": "Båda formerna är fullt möjliga, och båda förekommer också. Formen \noflexibel \när vanligare, och det är också den som vi \n rekommenderar \ni första hand, eftersom den är lite mer genomskinlig. (Prefixet \nin-\n kan stå för lite olika saker.)"
+    },
+    {
+      "id": 22209,
+      "published_question": "Hur förkortar man i stället för?",
+      "published_answer": "I stället för\n förkortas \ni st.f.\n\nI st.f.\n är en avbrytningsförkortning, där man har brutit av de två sista orden i frasen efter de första bokstäverna. Vi \n rekommenderar \ndå att man sätter ut punkter för att visa läsaren att orden är avbrutna."
+    },
+    {
+      "id": 22194,
+      "published_question": "Hur förkortas för övrigt?",
+      "published_answer": "För övrigt\n förkortas \nf.ö.\n\nF.ö.\n är en avbrytningsförkortning, där man har brutit av orden efter de tre första bokstäverna. Vi \n rekommenderar \n då att man sätter ut punkter för att visa läsaren att orden är avbrutna."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "num_docs": 2604,
+  "num_terms": 1464,
+  "min_df": 10,
+  "max_df_ratio": 0.6,
+  "ngram_max": 1,
+  "lower": true,
+  "svd_components": 350,
+  "source": "data/raw/frageladan/exports/qna_texts.jsonl"
+}

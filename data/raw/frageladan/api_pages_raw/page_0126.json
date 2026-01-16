@@ -1,0 +1,171 @@
+{
+  "frequently_asked_questions": [
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22305,
+      "information_set": 3,
+      "published_answer": "<I>Postgiro </I>förkortas <I>pg.</I> och <I>bankgiro </I>förkortas <I>bg.</I>",
+      "published_date": "2003-08-15T02:00:00+02:00",
+      "published_question": "Hur förkortas postgiro och bankgiro på ett korrekt sätt?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22572,
+      "information_set": 3,
+      "published_answer": "Förkortningen <I>u.p.a.</I> utläses <I>utan personligt ansvar</I>.",
+      "published_date": "2003-09-01T02:00:00+02:00",
+      "published_question": "Vad betyder förkortningen u.p.a. som ibland används i samband med  bostadsföreningars namn?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 23097,
+      "information_set": 3,
+      "published_answer": "<I>Torso </I>kan ibland användas om en levande kropp i betydelsen &#146;bål&#146;.",
+      "published_date": "2003-10-23T02:00:00+02:00",
+      "published_question": "Kan torso användas även om en levande kropp, eller  bara om skulpturer?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 23103,
+      "information_set": 3,
+      "published_answer": "Både <I>lägre risk </I>och <I>mindre risk </I>är korrekta, och ungefär lika vanliga.",
+      "published_date": "2003-10-23T02:00:00+02:00",
+      "published_question": "Ska man skriva lägre risk eller mindre risk?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22344,
+      "information_set": 3,
+      "published_answer": "<I>U.a.</I> står för <I>utan anmärkning</I>.",
+      "published_date": "2003-08-15T02:00:00+02:00",
+      "published_question": "Vad står förkortningen u.a. för?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22158,
+      "information_set": 3,
+      "published_answer": "<I>Förmiddagen </I>förkortas <I>fm.</I> och betyder ’före <nobr>kl. 12.00</nobr>’.\r\n\r\n<p><I>Eftermiddagen </I>förkortas <I>em.</I> och betyder ’efter <nobr>kl. 12.00</nobr>’.",
+      "published_date": "2003-08-07T02:00:00+02:00",
+      "published_question": "Hur förkortas förmiddagen och eftermiddagen? När blir den ena den andra?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22167,
+      "information_set": 3,
+      "published_answer": "<I>E.u.</I> utläses <I>enligt uppdrag</I>.",
+      "published_date": "2003-08-07T02:00:00+02:00",
+      "published_question": "Hur ska man uttyda förkortningen e.u.?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22179,
+      "information_set": 3,
+      "published_answer": "Förkortningen <I>f.n.</I> utläses<I> för närvarande</I>.",
+      "published_date": "2003-08-13T02:00:00+02:00",
+      "published_question": "Hur ska f.n. utläsas?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 20913,
+      "information_set": 3,
+      "published_answer": "Den förkortning som används av posten är <I>pl.</I> Om förkortningen står först på en rad, vilket är naturligt i adresser, får den i regel stor begynnelsebokstav: <I>Pl. </I>Man bör däremot inte skriva <I>PL</I>, eftersom det är landskoden för Polen.",
+      "published_date": "2003-03-26T01:00:00+01:00",
+      "published_question": "Vad är den korrekta förkortningen för postlåda?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22203,
+      "information_set": 3,
+      "published_answer": "<I>Herr </I>förkortas <I>hr</I>, utan punkt.\r\n\r\n<p><I>Hr </I>är en sammandragsförkortning, som består av den första och den sista bokstaven i ordet <I>herr</I>. Vid sammandragsförkortningar sätter man inte ut någon punkt, eftersom ordet inte är avbrutet.",
+      "published_date": "2003-08-15T02:00:00+02:00",
+      "published_question": "Ska herr förkortas med punkt: hr., eller utan punkt hr?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22206,
+      "information_set": 3,
+      "published_answer": "<I>I synnerhet</I> förkortas genom sammandragning: <nobr><I>i sht</I></nobr>.\r\n\r\n<p>Vid sammandragsförkortningar som <nobr><I>i sht </I></nobr> sätter man inte ut någon punkt, eftersom ordet inte är avbrutet.",
+      "published_date": "2003-08-15T02:00:00+02:00",
+      "published_question": "Hur förkortas i synnerhet?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 22251,
+      "information_set": 3,
+      "published_answer": "<I>Norr </I>eller <I>norra </I>förkortas vanligtvis <I>N</I> eller <I>n.</I>\r\nSöder eller södra förkortas <I>S</I> eller <I>s</I>.\r\nÖster eller östra förkortas <I>Ö </I>eller <I>ö.</I> och väster eller västra förkortas <I>V </I>eller <I>v.</I>",
+      "published_date": "2003-08-07T02:00:00+02:00",
+      "published_question": "Hur förkortas väderstrecken?"
+    },
+    {
+      "changed_date": "2003-10-16T02:00:00+02:00",
+      "id": 23022,
+      "information_set": 3,
+      "published_answer": "Japanska tecknade serier kallas <I>manga</I>. I Japan kallas all tecknad film för <I>anime </I>(av <I>animation</I>). I västvärlden blandas orden ihop. Detta är inte så konstigt, eftersom de tecknade filmerna ofta bygger på eller är starkt inspirerade av serietidningarna. Men det rimliga är att använda <I>manga </I>om serierna och <I>anime </I>om filmerna.\r\n<p>\r\nOrden böjs lämpligen <I>en manga, mangan, flera mangaserier</I> (eller <I>mangor</I>),  respektive <I>en anime, animen, flera animefilmer</I> (eller <I>animer</I>).",
+      "published_date": "2003-10-16T02:00:00+02:00",
+      "published_question": "Vad betecknar de japanska lånorden manga och anime  – serier eller filmer? Hur böjs dessa ord?"
+    },
+    {
+      "changed_date": "2003-10-15T02:00:00+02:00",
+      "id": 22992,
+      "information_set": 3,
+      "published_answer": "Ja. Ordet <I>egendom </I>lånades in i svenskan redan under medeltiden från lågtyskans <I>êgendom</I>. Lågtyska var den tyska som talas i de norra delarna av  Tyskland och som också var Hansans språk. \r\n<p>Ordet <I>egendomlig </I>lånade vi in  senare från högtyskans <I>eigentümlich</I>, både i betydelsen ’som utgör  någons egendom’ och betydelsen ’utmärkande’, ’karakteristisk’, ’egen’. Ur  den senare har sannolikt betydelsen ’märklig’, ’underlig’ uppstått.  Jämför med adjektivet <I>egen</I>: <I>Han är lite egen av  sig.</I>",
+      "published_date": "2003-10-15T02:00:00+02:00",
+      "published_question": "Har egendom och egendomlig någonting med varandra att göra?"
+    },
+    {
+      "changed_date": "2003-10-15T02:00:00+02:00",
+      "id": 23010,
+      "information_set": 3,
+      "published_answer": "Nej, man bör inte skriva <I>vedeldad pizza</I>; det skulle innebära att pizzan eldas, och det ger ett komiskt intryck. Däremot borde <I>vedugnspizza </I>kunna gå bra. Man talar ju sedan gammalt om <I>vedugnar </I>och <I>kolugnar</I>.",
+      "published_date": "2003-10-15T02:00:00+02:00",
+      "published_question": "Kan man skriva vedeldad pizza? Det borde väl heta vedeldsugnsbakad pizza men det blir ju så långt. Vad skulle ni rekommendera?"
+    },
+    {
+      "changed_date": "2003-10-09T02:00:00+02:00",
+      "id": 23076,
+      "information_set": 3,
+      "published_answer": "Traditionellt har <I>vilrum </I>betytt ’rum där levande vilar’, medan <I>vilorum </I>har betytt ’rum där döda vilar’, dvs. en grav. Så står det också i många ordböcker. \r\n\r\n<p>Nu använder dock så många <I>vilorum</I> i den första betydelsen att det är tveksamt om man kan hävda någon betydelseskillnad mellan de två formerna, även om vissa fortfarande kan bli förskräckta när de ser ett <I>vilorum </I>på sin arbetsplats.",
+      "published_date": "2003-10-15T02:00:00+02:00",
+      "published_question": "Heter det ett vilrum eller ett vilorum?"
+    },
+    {
+      "changed_date": "2003-10-09T02:00:00+02:00",
+      "id": 22932,
+      "information_set": 3,
+      "published_answer": "Det äldsta skriftliga belägget på ordet <I>tönt </I>i våra samlingar är från 1965, men det är inte alls säkert att det är det äldsta. Adjektivet <I>töntig </I>är enligt Nationalencyklopedins ordbok belagt i skrift redan 1951. \r\n<p>I talat språk kan ordet dessutom ha använts under en mycket längre tid, och kommer från ett dialektord.",
+      "published_date": "2003-10-09T02:00:00+02:00",
+      "published_question": "När dök ordet tönt upp i svenska språket?"
+    },
+    {
+      "changed_date": "2003-10-09T02:00:00+02:00",
+      "id": 22950,
+      "information_set": 3,
+      "published_answer": "Det heter <I>förhandla om något</I>, t.ex. &#148man förhandlade om hyrorna&#148. \r\n<p>Om man sätter till en partikel (<I>bort, fram, ned, upp</I>), blir det så här: &#148de förhandlade fram bättre villkor&#148 .",
+      "published_date": "2003-09-09T02:00:00+02:00",
+      "published_question": "Kan man förhandla något eller heter det alltid förhandla om något?"
+    },
+    {
+      "changed_date": "2003-10-09T02:00:00+02:00",
+      "id": 22962,
+      "information_set": 3,
+      "published_answer": "Ordet <I>slacker </I>är ett lånord från engelskan, där det närmast  betecknar en person som är ovillig till arbete och gör sitt bästa för att  komma undan arbete, militärtjänst o.d. Det är bildat till <I>slack</I>, som är besläktat med svenskan <I>slak</I>.",
+      "published_date": "2003-10-09T02:00:00+02:00",
+      "published_question": "Vad är en slacker?"
+    },
+    {
+      "changed_date": "2003-10-09T02:00:00+02:00",
+      "id": 22968,
+      "information_set": 3,
+      "published_answer": "<I>Många </I>används i betydelsen ’ett stort antal av’ och är det vanliga ordet vid räknebara substantiv, som t.ex. <I>mygga, människa</I>: <I>Det satt många myggor på myggfönstret. Många människor kom till museet.</I>\r\n<p><I>Mycket </I>har betydelsen ’som har stor mängd eller omfattning’, används ofta vid  kollektiva substantiv som <I>mygg, folk</I>: <I>Det var mycket  mygg där. Det var mycket folk på museet.</I> \r\n<p>Det är huvudprincipen, men det är också vanligt att man använder <I>mycket</I> vid räknebara substantiv: <I>Det är mycket studenter på stan</I>. Betydelsen blir då snarast  ’en stor mängd av företeelsen studenter’. På motsvarande sätt används <I>många </I>ibland om substantiv som normalt inte är räknebara: <I>Han drack jättemånga läsk i går</I>. Då blir betydelsen ’många glas/flaskor läsk’.",
+      "published_date": "2003-10-09T02:00:00+02:00",
+      "published_question": "När använder man många och när använder man mycket?"
+    }
+  ],
+  "information_set_id": 3,
+  "page": 126,
+  "page_size": 20,
+  "returned_faq_count": 20,
+  "search_string": null,
+  "total_faq_count": 2604,
+  "total_page_count": 131
+}

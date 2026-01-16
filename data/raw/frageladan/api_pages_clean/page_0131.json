@@ -1,0 +1,30 @@
+{
+  "information_set_id": 3,
+  "page": 131,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 4,
+  "frequently_asked_questions": [
+    {
+      "id": 12639,
+      "published_question": "Varför kallas Socialhögskolan i Stockholm för Sopis?",
+      "published_answer": "Sopis \när bildat till \nSocialpolitiska institutet, \n som var en föregångare till Socialhögskolan."
+    },
+    {
+      "id": 20667,
+      "published_question": "Bör man skriva prickig korv-macka eller prickigkorvmacka?",
+      "published_answer": "Det är mycket vanligt att man skriver ihop såväl \nprickigkorv \nsom \nprickigkorvmacka\n. Det är en bra lösning. Annars går det naturligtvis också bra att följa huvudregeln för sådana uttryck och skriva \nprickig korv-macka\n."
+    },
+    {
+      "id": 20931,
+      "published_question": "Hur ska man skriva ut förkortningen OSS?",
+      "published_answer": "Eftersom det är fråga om ett namn, bör man ha versal begynnelsebokstav på det första ordet: \nOberoende staters samvälde\n."
+    },
+    {
+      "id": 20862,
+      "published_question": "Heter det min egen syn på detta eller min egna syn på detta?",
+      "published_answer": "Normalt har man här \negen\n eller \neget\n om huvudordet står i singular. Det heter alltså: \nPeters egen hund\n och \nmitt eget hus.\n\nOrdet \negen\n uppför sig alltså inte här som adjektiv brukar göra efter genitiv eller possessivpronomen. De står då i bestämd form, jämför \nPeters stora hund, mitt stora hus\n. \n\nMen om man har ett annat adjektiv före \negen\n, då skall det vara \negna\n, alltså \nmin första egna bostad\n .\n\nOm man har ett annat adjektiv efter \negen\n kan man välja mellan \negen\noch \negna\n: \ndet är min egen lilla teori\n och \ndet är min egna lilla teori\n."
+    }
+  ]
+}

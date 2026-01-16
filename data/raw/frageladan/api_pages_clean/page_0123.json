@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 123,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 24681,
+      "published_question": "Vad betyder det att man håller sig på mattan?",
+      "published_answer": "Att hålla sig på mattan\n är känt sedan 1800-talet och innebär att behärska sig, uppföra sig städat. Uttrycket antas ha sitt ursprung i att stå kvar på tambur- eller dörrmattan och inte framfusigt tränga sig fram eller stiga för långt in."
+    },
+    {
+      "id": 24699,
+      "published_question": "Vad menas med änkestöt?",
+      "published_answer": "Det är en intensiv men snabbt övergående smärta som man kan känna om man stöter i armbågen.\n\nUpphovet till benämningen är troligen talesättet ”Änkemanssorg och armbågestöt går snart över”."
+    },
+    {
+      "id": 24702,
+      "published_question": "Jag söker ett svenskt ord för den souvenir man kan köpa som ”snöar” när man skakar om den.",
+      "published_answer": "Ordet \nsnökula \ntycks vara vanligt. Men det är inget ord som man hittar i ordböckerna. Egentligen är det väl inte en helt perfekt benämning. Ett sådant här föremål kan vara format som en kub, och om det är rundat så är mera som ett halvklot än som en kula. Dessutom kan det vara annat än snöflingar som dalar. Men hur som helst så verkar \nsnökula \nvara det ord som folk använder. Ett annat uttryck är \nsnökupa\n, som väl faktiskt är lite bättre med tanke på utseendet."
+    },
+    {
+      "id": 24672,
+      "published_question": "Kan man skriva info för information?",
+      "published_answer": "Ja, \ninfo\n i dag ett etablerat kortord, precis som \nkorr \nför \nkorrektur \noch \nex \nför \nexemplar\n. \n\nInfo\n har dock en vardagligare karaktär än \ninformation\n. Det passar därför inte i alla texttyper och sammanhang. \n\nInfo \nhar samma genus som \ninformation\n, d.v.s. n-genus: \ninfon, pressinfon\n."
+    },
+    {
+      "id": 14070,
+      "published_question": "Vilken stavning är korrekt: graffiti, graffitti eller grafitti?",
+      "published_answer": "Ordet stavas \ngraffiti\n. \n\nDet uttalas med betoning på andra stavelsen (-\nfi\n-) och med långt i. \n\n LYSSNA HÄR \n\nSvenskan har lånat ordet från engelskan, som i sin tur hämtat det från italienskan. Det är är plural av \ngraffito\n, som betyder ’ristning’."
+    },
+    {
+      "id": 24633,
+      "published_question": "Hur stavas ordet på de utslag man kan få på kroppen: eksem, exem eller exsem?",
+      "published_answer": "Ordet stavas \neksem\n.\n\nDet kommer av grek. \nekzema\n ’utslag’, till \nek \n’ut’ och \nzein\n ’koka’"
+    },
+    {
+      "id": 24600,
+      "published_question": "Vad betyder paramedicin?",
+      "published_answer": "Svenska Läkarsällskapet avråder från användning av uttrycket \nparamedicin \noch avledningar av det, t.ex. \nparamedicinare\n: \n\nBetydelsen hos uttrycket paramedicin är oklar, och det är dessutom är svårt att se att det skulle finnas ett behov av det. I stället bör man för att vinna i tydlighet kalla respektive yrkesgrupp för det de är – t.ex. sjukgymnast – i stället för att använda uttrycket \nparamedicinare\n. Om behov skulle finnas av att placera in yrkesgruppen sjukgymnaster i en större grupp är överbegreppet \nhälso- och sjukvårdspersonal \nden lämpliga benämningen."
+    },
+    {
+      "id": 24561,
+      "published_question": "Kan man använda ordet droppa i betydelsen ’överge, slopa’?",
+      "published_answer": "Verbet \ndroppa\n har sedan 1950-talet i vardagligt språk använts i betydelsen ’överge, lägga ner, slopa’."
+    },
+    {
+      "id": 24564,
+      "published_question": "Vad betyder ordet rookie?",
+      "published_answer": "Rookie \nbetyder ’nykomling, oerfaren person’ och används framför allt i sportsammanhang. Ordet är inlånat från engelskan och antas vara en förvrängning av \nrecruit\n, det vill säga \nnykomling\n, \nrekryt\n."
+    },
+    {
+      "id": 24507,
+      "published_question": "Vad betyder uttrycket glada vappen?",
+      "published_answer": "Uttrycket \nglada vappen\n är en vardaglig hälsningsfras som förekommer bland finlandssvenskar vid valborgsfirandet. Det kommer av finskans \nvappu\n, efter svenskans \nvalborg\n. Konstruktionen är som synes lite speciell – ingen skulle ju säga \ngoda julen\n eller \nglada påsken\n."
+    },
+    {
+      "id": 24465,
+      "published_question": "Heter det anmälan eller anmälning?",
+      "published_answer": "Båda formerna är helt korrekta, men de brukar användas lite olika.\n\nAnmälan \när klart vanligast när ordet står enskilt och i singular. Pluralen av \nanmälan \nblir \nanmälningar\n. \n\nAnmälning \när det ord som används i sammansättningar som \nanmälningsplikt\n, \nanmälningsavgift \noch \nanmälningsdag\n."
+    },
+    {
+      "id": 21027,
+      "published_question": "Hur kan det heta noll dagar och inte noll dag?",
+      "published_answer": "Det är bara så att \nnoll\n, det numerära uttrycket för ingenting, följs av ett substantiv i plural: \nnoll dagar\n, \nnoll grader\n, \nnoll kronor\n, \nnoll meddelanden\n. \nMan kan resonera som så att \nnoll \nbetecknar någonting som inte existerar, och om något inte existerar finns det ju egentligen varken i singular eller plural. Så singular vore lika ologiskt, och vi måste ju välja antingen singular eller plural för svenska substantiv."
+    },
+    {
+      "id": 24180,
+      "published_question": "Skriver man texmex eller tex-mex?",
+      "published_answer": "Det bästa är att skriva ihop det: \ntexmex\n. Då blir det enklare när man sätter ihop det med ett annat ord, t.ex. \ntexmexmeny, texmexstil\n\nOrdet är bildat till Texas och Mexiko. Det hänför sig till mat eller musik."
+    },
+    {
+      "id": 14901,
+      "published_question": "Finns det någon svensk motsvarighet till joint venture?",
+      "published_answer": "Ja, \nsamriskföretag\n."
+    },
+    {
+      "id": 24342,
+      "published_question": "Stavas det ansjovis, anchovis eller anjovis?",
+      "published_answer": "Det stavas \nansjovis\n.\n\nTroligen har vi fått ordet från engelskans \nanchovies\n, som i sin tur skulle komma av spanskans \nanchova\n. Men det är ett ord som finns i många europeiska språk, och som har förekommit med allehanda stavningar i svenskan. Nu har dock stavningen \nansjovis \nblivit helt etablerad."
+    },
+    {
+      "id": 24354,
+      "published_question": "Resumé skrivs väl med accent, men hur är det med verbet resumera?",
+      "published_answer": "Ja, \nresumé \nhar accent, men inte \nresumera\n."
+    },
+    {
+      "id": 24297,
+      "published_question": "Vad heter livsmedel i bestämd form?",
+      "published_answer": "Livsmedel \nblir \nlivsmedlet \ni bestämd form singular och \nlivsmedlen \ni bestämd form plural."
+    },
+    {
+      "id": 24315,
+      "published_question": "Heter det fylld till brädden eller fylld till bredden?",
+      "published_answer": "Det heter fylld till \nbrädden\n. \nBrädd \nbetyder ’kant, rand’, och uttrycket innebär ju att något är fyllt till kanten. \n\nBredd\n är ett annat ord, som betyder ’utsträckning på tvären’."
+    },
+    {
+      "id": 24252,
+      "published_question": "Varför kallas den 25 mars för våffeldagen?",
+      "published_answer": "Det är en missuppfattning av namnet \nvårfrudagen\n, som Marie bebådelsedag tidigare kunde kallas. Dagen kom att uppfattas som en dag då man äter våfflor.\n\nVår fru \nvar alltså en benämning på \njungfru Maria."
+    },
+    {
+      "id": 20799,
+      "published_question": "Hur böjs det första av de två adjektiven i uttryck av typen historisk-poetisk, politisk-social, kemisk-teknisk?",
+      "published_answer": "I sådana här adjektivpar med två likställda adjektiv brukar man lämna det första oböjt, alltså: \nden historisk-poetiska inriktningen, ett politisk-socialt skikt, den kemisk-tekniska industrin."
+    }
+  ]
+}

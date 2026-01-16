@@ -1,0 +1,171 @@
+{
+  "frequently_asked_questions": [
+    {
+      "changed_date": "2011-12-01T01:00:00+01:00",
+      "id": 18855,
+      "information_set": 3,
+      "published_answer": "Det svenska ordet, som sedan länge används för <I>whip lash injury</I>, är <I>pisksnärtsskada</I>.",
+      "published_date": "2004-04-22T02:00:00+02:00",
+      "published_question": "Finns det något svenskt ord för whip lash injury?"
+    },
+    {
+      "changed_date": "2011-12-01T01:00:00+01:00",
+      "id": 26334,
+      "information_set": 3,
+      "published_answer": "Skriv <I>e-recept</I> och <i>e-hälsa</I>, med bindestreck. E:et ska vara litet om det inte inleder en mening.\r\n\r\n<p>Eftersom <I>e</I>:t är en förkortning av <I>elektroniskt </I>bör man ha bindestreck, precis som i <I>e-post</I>.",
+      "published_date": "2005-09-05T02:00:00+02:00",
+      "published_question": "Ska man skriva e-recept eller erecept, e-hälsa eller ehälsa?"
+    },
+    {
+      "changed_date": "2011-11-30T01:00:00+01:00",
+      "id": 22683,
+      "information_set": 3,
+      "published_answer": "Det heter <I>Strindbergsforskning, Strindbergssällskap, Strindbergspjäs, Strindbergsåret </I>o.s.v.",
+      "published_date": "2003-11-04T01:00:00+01:00",
+      "published_question": "Heter det Strindbergsforskning eller Strindbergforskning?"
+    },
+    {
+      "changed_date": "2011-11-08T01:00:00+01:00",
+      "id": 22071,
+      "information_set": 3,
+      "published_answer": "Båda varianterna går bra.",
+      "published_date": "2003-08-11T02:00:00+02:00",
+      "published_question": "Ska jag skriva arbetsuppgifterna består i eller består av?"
+    },
+    {
+      "changed_date": "2011-11-01T01:00:00+01:00",
+      "id": 23553,
+      "information_set": 3,
+      "published_answer": "Nej, det finns inte någon anledning att ha understrykning av en webbadress eller en e-adress i tryckt text eller annat sammanhang där adressen inte är länkad till ett dokument, webbplats e.d.",
+      "published_date": "2003-11-28T01:00:00+01:00",
+      "published_question": "Ska det vara understrykning av webbadresser eller e-postadresser i löpande tryckt text, t.ex. en tidningstext ?"
+    },
+    {
+      "changed_date": "2011-11-01T01:00:00+01:00",
+      "id": 24093,
+      "information_set": 3,
+      "published_answer": "Det kan lika gärna heta <I>invånare</I> som <I>innevånare</I>. Det finns ingen betydelseskillnad mellan orden.  <I>Invånare </I>är dock betydligt vanligare i modernt språkbruk.\r\n<p>Vi har lånat in <I>invånare</I> från lågtyskan, jämför tyska <I>Einwohner</I> ’invånare’ och tyska <I>wohnen</I> ’bo’.",
+      "published_date": "2004-03-05T01:00:00+01:00",
+      "published_question": "Ska det heta invånare eller innevånare?"
+    },
+    {
+      "changed_date": "2011-10-26T02:00:00+02:00",
+      "id": 30132,
+      "information_set": 3,
+      "published_answer": "<i>Riviera</i> är ett substantiv som egentligen betyder 'strand'. När ordet står ensamt i bestämd form, <i>Rivieran</i>, används det normalt som ett egennamn för den sammanhängande italienska och franska rivieran, i synnerhet då den franska. Skriver man ut bestämningen <i>franska</i>  (eller <i>italienska</i>) får ordet genast substantivisk karaktär och ska då skrivas med liten bokstav. När det i andra sammanhang används överfört eller substantiviskt för 'strandsträcka' används alltid liten bokstav: <i>den bulgariska rivieran</I>, <i>franska rivieran</I>, <i>italienska rivieran</I> etc.\r\n\r\n<p>I bruket är det mycket vanligt med både <i>franska Rivieran</I>, <i>Franska Rivieran</I> och <i>Franska rivieran</I>. Vill man prompt se hela uttrycket som ett egennamn, är det den sista varianten, <i>Franska rivieran</I>, som är lämpligast.",
+      "published_date": "2011-05-02T02:00:00+02:00",
+      "published_question": "Ska man skriva Rivieran eller rivieran?"
+    },
+    {
+      "changed_date": "2011-10-04T02:00:00+02:00",
+      "id": 25653,
+      "information_set": 3,
+      "published_answer": "Man bör helst undvika att avstava e-postadresser och internetadresser. Det är bättre att försöka minska typsnittet, eller att ge adressen en helt egen rad. \r\n\r\n<p>Om man ändå måste avstava en e-postadress bör man tänka på följande:\r\n<li>låt bli att sätta ut bindestreck, eftersom läsaren kan tro att det ingår i adressen\r\n<li>avstava inte mitt i ett namn, utan efter @, http:// eller andra snedstreck eller punkter.",
+      "published_date": "2005-03-21T01:00:00+01:00",
+      "published_question": "Hur bör man avstava e-postadresser och internetadresser?"
+    },
+    {
+      "changed_date": "2011-10-04T02:00:00+02:00",
+      "id": 30399,
+      "information_set": 3,
+      "published_answer": "<i>I och för sig</I> skrivs just så, som fyra ord.",
+      "published_date": "2011-10-04T02:00:00+02:00",
+      "published_question": "Skrivs i och för sig så eller som ett ord?"
+    },
+    {
+      "changed_date": "2011-08-23T02:00:00+02:00",
+      "id": 30441,
+      "information_set": 3,
+      "published_answer": "Man bör vara försiktig med att kalla en katastrof för <i>humanitär</I>, eftersom det kan låta motsägande.\r\n\r\n<p>I ordböckerna definieras <i>humanitär</I> som något ”som betingas av respekt för människans värdighet och grundläggande rättigheter”. Den som har humanitära ideal tror gott om människan och står upp för mänskliga rättigheter. Och det är ju knappast något som kännetecknar katastrofer. \r\n\r\n<p>När tidningar ibland använder uttrycket <i>humanitär katastrof</I> är avsikten snarare att framställa situationen som en mänsklig katastrof, en tragisk händelse som slår hårt mot människorna i ett visst område. \r\n\r\n<p>Ordet humanitär har visserligen sitt upphov i latinets <i>humanus</I>, med betydelsen ’mänsklig’. Men sedan länge har både <i>human</I> och inte minst <i>humanitär</I> kommit att förknippas med en positiv människosyn. En humanitär handling är inte bara en mänsklig handling; det är en medmänsklig handling. Exempel på det visar den som bistår med humanitär hjälp till katastrofdrabbade områden.\r\n\r\n<p>Vi man undvika medmänskliga katastrofer bör man alltså se till att skilja mellan <i>mänsklig</I> och <i>humanitär</I>.",
+      "published_date": "2012-04-27T02:00:00+02:00",
+      "published_question": "Kan en katastrof vara humanitär?"
+    },
+    {
+      "changed_date": "2011-07-13T02:00:00+02:00",
+      "id": 30165,
+      "information_set": 3,
+      "published_answer": "Numera heter det <i>prao</I>.\r\n\r\n<p>Förkortningen <i>pryo</i> (praktisk yrkesorientering) har i dag ersatts av <i>prao</i> (praktisk arbetslivsorientering). Som verb lever dock <i>prya</i> kvar. Det beror nog mycket på att <i>praoa</i> är otympligt både att skriva och uttala. Men också på att begreppet och orden bakom förkortningarna är så närliggande. Båda verbformerna förekommer och måste accepteras, men <i>prya</i> är vanligare.",
+      "published_date": "2011-07-13T02:00:00+02:00",
+      "published_question": "Heter det prao eller pryo?"
+    },
+    {
+      "changed_date": "2011-07-13T02:00:00+02:00",
+      "id": 30426,
+      "information_set": 3,
+      "published_answer": "I ordböckerna definieras nykterist ungefär som ’person som av princip aldrig dricker alkohol och ibland ivrar för att andra ska bete sig på samma sätt’, medan absolutisten är en ’person som helt avhåller sig från alkoholförtäring, vanligen av princip’.\r\n\r\n<p><i>Nykterist</I> har kopplingar till nykterism och nykterhetsrörelsen, d.v.s. nykteristen tar i sitt avståndstagande normalt ställning mot alkoholism. <i>Absolutisten</I> avstår bara helt enkelt. \r\n\r\n<p>I praktiken är orden förstås mycket överlappande, men skillnaden är alltså att nykteristen avstår mer moraliskt, absolutisten mer fysiskt. Nykteristen kan därför dricka ett glas emellanåt, vilket absolutisten aldrig skulle göra. Den gradskillnaden avspeglas också hos <i>helnykteristen</I> – som avstår ännu mer än den som bara är nykterist.",
+      "published_date": "2011-07-13T02:00:00+02:00",
+      "published_question": "Bör jag skriva nykterist eller absolutist? Är det någon skillnad?"
+    },
+    {
+      "changed_date": "2011-07-11T02:00:00+02:00",
+      "id": 28833,
+      "information_set": 3,
+      "published_answer": "Ja, <I>be</I> kan användas i passiv form: <I>bes</I>, <I>bads</I>, <I>betts</I>. Den sammansatta formen <I>ombetts</I> förekommer förmodligen oftare. Konstruktioner med passiv form kan behövas ibland. Några exempelmeningar är ”Sedan bads de ta plats kring ett bord” och ”När han bads om konkreta exempel, kunde han inte komma på något”.",
+      "published_date": "2011-07-11T02:00:00+02:00",
+      "published_question": "Är bads en korrekt böjningsform av be?"
+    },
+    {
+      "changed_date": "2011-07-11T02:00:00+02:00",
+      "id": 29604,
+      "information_set": 3,
+      "published_answer": "<I>Fartlek</I> innebär en form av löpträning där löparen varierar farten. Ordet har huvudsakligen använts som fackterm inom idrotten, men eftersom löpning blivit en del av mångas vardag kan ordet ha blivit mer allmänt känt. Pluralformen bör vara <I>fartlekar</I>, men om den formen känns ovan kan man använda konstruktioner som <I>tre fartlekspass</I>.\r\n\r\n<p>Ordet <I>fartlek</I> används även i engelskan och är därmed ett svenskt exportord.",
+      "published_date": "2011-07-11T02:00:00+02:00",
+      "published_question": "Vad innebär ordet fartlek och hur spritt är det?"
+    },
+    {
+      "changed_date": "2011-07-11T02:00:00+02:00",
+      "id": 30123,
+      "information_set": 3,
+      "published_answer": "När man skriver om <i>Blu-ray</I> som varumärke ska man använda stor bokstav. Fokuserar man i stället på det som standard eller teknik, vilket är normalfallet, bör det vara liten bokstav: <i>blu-ray</i>. \r\n\r\n<p>Även översättningen <i>blåstråle</i> förekommer, och den är fullt möjlig att använda så länge läsaren förstår att det är blu-rayformatet som avses: <i>blåstråleskivor</i>, <i>blåstråleutgåva</i>, <i>blåstråle-dvd</i> etc.",
+      "published_date": "2011-07-11T02:00:00+02:00",
+      "published_question": "Skriver man Blu-ray, blueray eller blåstråle?"
+    },
+    {
+      "changed_date": "2011-07-08T02:00:00+02:00",
+      "id": 28869,
+      "information_set": 3,
+      "published_answer": "Man kan förkorta det  <I>m.a.o. </I>, men vanligen förkortas det inte. Den förkortade formen är mycket ovanlig i löpande text.",
+      "published_date": "2011-07-07T02:00:00+02:00",
+      "published_question": "Hur förkortar man uttrycket med andra ord?"
+    },
+    {
+      "changed_date": "2011-06-28T02:00:00+02:00",
+      "id": 30369,
+      "information_set": 3,
+      "published_answer": "Det betyder ’många, otaliga, i stort antal, oräkneliga’. Man kan t.ex. säga att <i>felen var legio</I>. \r\n\r\n<p>I vissa ordböcker ges också betydelsen 'vanlig': <i>Det var legio att plocka färska jordgubbar till frukostgröten</I>. Att ordet har gått från att betyda ’många’ till att också kunna betyda ’vanligt, frekvent’ är inte så konstigt – något som det finns mycket av är ofta ganska vanligt. Vi råder dock till försiktighet i användningen av betydelsen 'vanlig', eftersom den lätt missförstås. En vanlig missuppfattning är nämligen att <i>legio</I> betyder 'legitim'. Att något är frekvent betyder emellertid inte nödvändigtvis att det är lagligt.\r\n\r\n<p>Ordet kommer från latin, där grundbetydelsen är ’utvalt manskap’. Det var en benämning på en stor häravdelning i den romerska armén, alltså en <i>legion</I> på svenska. I äldre bibelöversättningar stod i Markus 5:9: \"Legio är mitt namn, ty vi äro många\". Det kom att uppfattas som en synonym till <i>många</I>, därav den svenska betydelsen.\r\n\r\n<p>I den nya bibelöversättningen (Bibel 2000) står det: ”Legion heter jag, för vi är många.”",
+      "published_date": "2011-07-11T02:00:00+02:00",
+      "published_question": "Vad betyder legio?"
+    },
+    {
+      "changed_date": "2011-06-27T02:00:00+02:00",
+      "id": 30393,
+      "information_set": 3,
+      "published_answer": "Det heter <i>passera revy</I>, t.ex. som här: <i> När han trodde att han skulle dö såg han hela sitt liv passera revy</I>. \r\n\r\n<p> Ordet <i> revy</I> kommer från franskans <i>revue</I>, d.v.s. ’återblick, översikt’. <i>Att passera revy</I> är ursprungligen ett uttryck från det militära; en kung eller en officer kunde samla sina trupper för en inspektion, för att bokstavligen få se dem passera revy. I betydelsen ’föreställning’, som kanske är den vanligaste i dag, är en revy en uppsättning med sång, musik och sketcher.",
+      "published_date": "2011-06-27T02:00:00+02:00",
+      "published_question": "Heter det passera revy eller passera i revy?"
+    },
+    {
+      "changed_date": "2011-06-22T02:00:00+02:00",
+      "id": 29844,
+      "information_set": 3,
+      "published_answer": "Man skriver <I>Systembolaget</I> med stor bokstav när det är företaget som sådant man menar:\r\n<br><I>I veckan visade siffror från\r\n<B>Systembolaget</B> att försäljningen av vin ökat med drygt fyra procent.</I>\r\n<p> \r\nÄven de mera vardagliga kortformerna <I>Systemet</I> och <I>Bolaget</I> skrivs med stor bokstav när de används som namn på företaget:\r\n<br><I>Svenskarna köpte mer alkohol på <B>Systemet</B> förra året.</I>  \r\n<p>\r\nNär benämningen har mindre karaktär av egennamn, och snarare anger en typ av inrättning, kan man använda liten bokstav:\r\n<br><I>Han gick först till <B>systemet</B> och sedan till affären.</I>\r\n<br><I>Utbudet med butiker, bio, <B>systembolag</B>, caféer, restauranger och offentlig service tillkommer successivt varefter torget färdigställs.</I>",
+      "published_date": "2009-01-20T01:00:00+01:00",
+      "published_question": "Skriver man systembolaget med liten bokstav eller Systembolaget  med stor bokstav?"
+    },
+    {
+      "changed_date": "2011-06-21T02:00:00+02:00",
+      "id": 30312,
+      "information_set": 3,
+      "published_answer": "Stavningen varierar; vanligast är <i>macaron</I> eller <i>makron</I>. Den senare stavningen är etablerad i svenskan åtminstone sedan 1700-talet. Använd gärna den. Första belägg enligt Svenska Akademiens ordbok är Cajsa Wargs ”Bihang till Hjelpreda i Hushållningen för unga fruentimber”. Kakan kan uttalas med /o/ eller /å/.\r\n<p>\r\nUrsprunget är detsamma som för det vanligare <i>makaron</I>, vars etymologi är omdiskuterad. Möjligen kommer det från italienskans maccare, ’knåda’, ’stöta’ eller från den moderna grekiskans makaria, ’födoämne tillverkat av korn’.\r\n<p>\r\nDet blir alltså <i>en makron</I>, <i>flera makroner</I>.",
+      "published_date": "2011-06-21T02:00:00+02:00",
+      "published_question": "Vad ska man kalla de biskviliknande, ofta pastellfärgade små mandelkakor som blivit så populära de senaste åren?"
+    }
+  ],
+  "information_set_id": 3,
+  "page": 96,
+  "page_size": 20,
+  "returned_faq_count": 20,
+  "search_string": null,
+  "total_faq_count": 2604,
+  "total_page_count": 131
+}

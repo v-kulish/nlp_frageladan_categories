@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 126,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 22305,
+      "published_question": "Hur förkortas postgiro och bankgiro på ett korrekt sätt?",
+      "published_answer": "Postgiro \nförkortas \npg.\n och \nbankgiro \nförkortas \nbg."
+    },
+    {
+      "id": 22572,
+      "published_question": "Vad betyder förkortningen u.p.a. som ibland används i samband med bostadsföreningars namn?",
+      "published_answer": "Förkortningen \nu.p.a.\n utläses \nutan personligt ansvar\n."
+    },
+    {
+      "id": 23097,
+      "published_question": "Kan torso användas även om en levande kropp, eller bara om skulpturer?",
+      "published_answer": "Torso \nkan ibland användas om en levande kropp i betydelsen ’bål’."
+    },
+    {
+      "id": 23103,
+      "published_question": "Ska man skriva lägre risk eller mindre risk?",
+      "published_answer": "Både \nlägre risk \noch \nmindre risk \när korrekta, och ungefär lika vanliga."
+    },
+    {
+      "id": 22344,
+      "published_question": "Vad står förkortningen u.a. för?",
+      "published_answer": "U.a.\n står för \nutan anmärkning\n."
+    },
+    {
+      "id": 22158,
+      "published_question": "Hur förkortas förmiddagen och eftermiddagen? När blir den ena den andra?",
+      "published_answer": "Förmiddagen \nförkortas \nfm.\n och betyder ’före \nkl. 12.00\n’.\n\nEftermiddagen \nförkortas \nem.\n och betyder ’efter \nkl. 12.00\n’."
+    },
+    {
+      "id": 22167,
+      "published_question": "Hur ska man uttyda förkortningen e.u.?",
+      "published_answer": "E.u.\n utläses \nenligt uppdrag\n."
+    },
+    {
+      "id": 22179,
+      "published_question": "Hur ska f.n. utläsas?",
+      "published_answer": "Förkortningen \nf.n.\n utläses\n för närvarande\n."
+    },
+    {
+      "id": 20913,
+      "published_question": "Vad är den korrekta förkortningen för postlåda?",
+      "published_answer": "Den förkortning som används av posten är \npl.\n Om förkortningen står först på en rad, vilket är naturligt i adresser, får den i regel stor begynnelsebokstav: \nPl. \nMan bör däremot inte skriva \nPL\n, eftersom det är landskoden för Polen."
+    },
+    {
+      "id": 22203,
+      "published_question": "Ska herr förkortas med punkt: hr., eller utan punkt hr?",
+      "published_answer": "Herr \nförkortas \nhr\n, utan punkt.\n\nHr \när en sammandragsförkortning, som består av den första och den sista bokstaven i ordet \nherr\n. Vid sammandragsförkortningar sätter man inte ut någon punkt, eftersom ordet inte är avbrutet."
+    },
+    {
+      "id": 22206,
+      "published_question": "Hur förkortas i synnerhet?",
+      "published_answer": "I synnerhet\n förkortas genom sammandragning: \ni sht\n.\n\nVid sammandragsförkortningar som \ni sht \n sätter man inte ut någon punkt, eftersom ordet inte är avbrutet."
+    },
+    {
+      "id": 22251,
+      "published_question": "Hur förkortas väderstrecken?",
+      "published_answer": "Norr \neller \nnorra \nförkortas vanligtvis \nN\n eller \nn.\n\nSöder eller södra förkortas \nS\n eller \ns\n.\nÖster eller östra förkortas \nÖ \neller \nö.\n och väster eller västra förkortas \nV \neller \nv."
+    },
+    {
+      "id": 23022,
+      "published_question": "Vad betecknar de japanska lånorden manga och anime – serier eller filmer? Hur böjs dessa ord?",
+      "published_answer": "Japanska tecknade serier kallas \nmanga\n. I Japan kallas all tecknad film för \nanime \n(av \nanimation\n). I västvärlden blandas orden ihop. Detta är inte så konstigt, eftersom de tecknade filmerna ofta bygger på eller är starkt inspirerade av serietidningarna. Men det rimliga är att använda \nmanga \nom serierna och \nanime \nom filmerna.\n\nOrden böjs lämpligen \nen manga, mangan, flera mangaserier\n (eller \nmangor\n), respektive \nen anime, animen, flera animefilmer\n (eller \nanimer\n)."
+    },
+    {
+      "id": 22992,
+      "published_question": "Har egendom och egendomlig någonting med varandra att göra?",
+      "published_answer": "Ja. Ordet \negendom \nlånades in i svenskan redan under medeltiden från lågtyskans \nêgendom\n. Lågtyska var den tyska som talas i de norra delarna av Tyskland och som också var Hansans språk. \n\nOrdet \negendomlig \nlånade vi in senare från högtyskans \neigentümlich\n, både i betydelsen ’som utgör någons egendom’ och betydelsen ’utmärkande’, ’karakteristisk’, ’egen’. Ur den senare har sannolikt betydelsen ’märklig’, ’underlig’ uppstått. Jämför med adjektivet \negen\n: \nHan är lite egen av sig."
+    },
+    {
+      "id": 23010,
+      "published_question": "Kan man skriva vedeldad pizza? Det borde väl heta vedeldsugnsbakad pizza men det blir ju så långt. Vad skulle ni rekommendera?",
+      "published_answer": "Nej, man bör inte skriva \nvedeldad pizza\n; det skulle innebära att pizzan eldas, och det ger ett komiskt intryck. Däremot borde \nvedugnspizza \nkunna gå bra. Man talar ju sedan gammalt om \nvedugnar \noch \nkolugnar\n."
+    },
+    {
+      "id": 23076,
+      "published_question": "Heter det ett vilrum eller ett vilorum?",
+      "published_answer": "Traditionellt har \nvilrum \nbetytt ’rum där levande vilar’, medan \nvilorum \nhar betytt ’rum där döda vilar’, dvs. en grav. Så står det också i många ordböcker. \n\nNu använder dock så många \nvilorum\n i den första betydelsen att det är tveksamt om man kan hävda någon betydelseskillnad mellan de två formerna, även om vissa fortfarande kan bli förskräckta när de ser ett \nvilorum \npå sin arbetsplats."
+    },
+    {
+      "id": 22932,
+      "published_question": "När dök ordet tönt upp i svenska språket?",
+      "published_answer": "Det äldsta skriftliga belägget på ordet \ntönt \ni våra samlingar är från 1965, men det är inte alls säkert att det är det äldsta. Adjektivet \ntöntig \när enligt Nationalencyklopedins ordbok belagt i skrift redan 1951. \n\nI talat språk kan ordet dessutom ha använts under en mycket längre tid, och kommer från ett dialektord."
+    },
+    {
+      "id": 22950,
+      "published_question": "Kan man förhandla något eller heter det alltid förhandla om något?",
+      "published_answer": "Det heter \nförhandla om något\n, t.ex. ”man förhandlade om hyrorna”. \n\nOm man sätter till en partikel (\nbort, fram, ned, upp\n), blir det så här: ”de förhandlade fram bättre villkor” ."
+    },
+    {
+      "id": 22962,
+      "published_question": "Vad är en slacker?",
+      "published_answer": "Ordet \nslacker \när ett lånord från engelskan, där det närmast betecknar en person som är ovillig till arbete och gör sitt bästa för att komma undan arbete, militärtjänst o.d. Det är bildat till \nslack\n, som är besläktat med svenskan \nslak\n."
+    },
+    {
+      "id": 22968,
+      "published_question": "När använder man många och när använder man mycket?",
+      "published_answer": "Många \nanvänds i betydelsen ’ett stort antal av’ och är det vanliga ordet vid räknebara substantiv, som t.ex. \nmygga, människa\n: \nDet satt många myggor på myggfönstret. Många människor kom till museet.\n\nMycket \nhar betydelsen ’som har stor mängd eller omfattning’, används ofta vid kollektiva substantiv som \nmygg, folk\n: \nDet var mycket mygg där. Det var mycket folk på museet.\n\nDet är huvudprincipen, men det är också vanligt att man använder \nmycket\n vid räknebara substantiv: \nDet är mycket studenter på stan\n. Betydelsen blir då snarast ’en stor mängd av företeelsen studenter’. På motsvarande sätt används \nmånga \nibland om substantiv som normalt inte är räknebara: \nHan drack jättemånga läsk i går\n. Då blir betydelsen ’många glas/flaskor läsk’."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 78,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 25425,
+      "published_question": "Skrivs Folkets hus och Folkets park med stor begynnelsebokstav? Ska det då också vara stor bokstav på hus och park?",
+      "published_answer": "De skrivs \nFolkets hus \noch \nFolkets park\n.\n\nFolkets hus \noch \nFolkets park \nskrivs med stor begynnelsebokstav eftersom de är namn på enskilda hus och parker. Men på det andra ordet i den här typen av flerordiga namn har man liten bokstav: \nhus \noch \npark\n. Jämför med \nEuropeiska kommissionen\n, \nStockholms central\n och \nInstitutet för språk och folkminnen\n."
+    },
+    {
+      "id": 25332,
+      "published_question": "Skriver man Västkusten med stor bokstav eller västkusten med liten?",
+      "published_answer": "Man kan ha både \nVästkusten\n och \nvästkusten\n, beroende på vilken betydelse som avses.\n\nBohusläns och Hallands kust uppfattas ofta som en enhet. Benämningen på den enheten ses vanligen som ett namn. Eftersom namn skrivs med stor bokstav, blir det \nVästkusten\n.\n\nOm man i stället för en viss region menar 'den västra kusten' är det frågan om ett vanligt ord. Då skrivs det med små bokstäver: \nvästkusten\n, på samma sätt som benämningen på Sveriges östra kust alltid skrivs med liten bokstav: \nostkusten\n."
+    },
+    {
+      "id": 25173,
+      "published_question": "Skrivs namn på konventioner med stor eller liten bokstav? Är det alltså klimatkonventionen eller Klimatkonventionen?",
+      "published_answer": "Benämningar på konventioner betraktas inte som egennamn. Skriv därför med liten bokstav: \nklimatkonventionen\n, \nFN:s barnkonvention\n, \nkonventionen för skyddet av Nordostatlanten.\n\nKonventioner som inleds med egennamn skrivs däremot med stor bokstav: \nGenèvekonventionen\n."
+    },
+    {
+      "id": 29148,
+      "published_question": "Skriver man Stilla havskusten eller Stillahavskusten?",
+      "published_answer": "Man skriver sammansättningen \nStillahavskusten \ni ett ord. Däremot skriver man det geografiska namnet \nStilla havet \ni två ord. \n\nSammansättningar med ett flerordigt geografiskt namn som förled skrivs i regel i ett ord."
+    },
+    {
+      "id": 22407,
+      "published_question": "Hur skrivs sammansättningar med euro?",
+      "published_answer": "Skriv med liten bokstav och utan bindestreck, t.ex. \neuroövergång\n.\n\nValutan \neuro \när inget egennamn och skrivs därför med liten bokstav. Sammansättningar skrivs vanligtvis utan bindestreck."
+    },
+    {
+      "id": 22566,
+      "published_question": "Ska det vara Sydpolen eller sydpolen, alltså med stor eller liten bokstav?",
+      "published_answer": "Sydpolen\n bör skrivas med stor bokstav när det används som geografiskt egennamn. \n\nDäremot ska det skrivas med liten bokstav när det används som ett vanligt substantiv, exempelvis: \njordklotets sydpol ligger där jordens rotationsaxel skär jordytan.\n\nSamma sak gäller naturligtvis \nNordpolen\n."
+    },
+    {
+      "id": 21384,
+      "published_question": "Skriver man namn på sjukdomar med stor eller liten bokstav?",
+      "published_answer": "Beteckningar för sjukdomar skrivs normalt med liten begynnelsebokstav, även om de härrör från latinska artbeteckningar: \ncancer\n, \nröda hund\n, \nmässling\n, \nbotulism\n och \ntuberkulos\n. Men om det ingår ett egennamn i beteckningen används ofta stor bokstav: \nAlzheimers sjukdom\n, \nParkinsons sjukdom\n.\n\nKortformerna \nalzheimer(s)\n och \nparkinson(s)\n skrivs med liten bokstav."
+    },
+    {
+      "id": 21321,
+      "published_question": "Ska man skriva Falun Gong, falun gong eller falungong?",
+      "published_answer": "Rekommendationen är att skriva \nfalungong\n. \nDetta är inte ett egennamn på en organisation utan en benämning på en sport eller motionslära, så därför bör det skrivas med gemen begynnelsebokstav.\nI modern transkription av kinesiska skriver man också vanligen ihop sammanhörande\nled i ett ord, jämför med \nqigong\n."
+    },
+    {
+      "id": 21009,
+      "published_question": "Ska jag skriva Telekomsektorn eller telekomsektorn?",
+      "published_answer": "Skriv \ntelekomsektorn\n. Det ska inte vara någon stor begynnelsebokstav eftersom det inte är ett egennamn utan ett vanligt substantiv."
+    },
+    {
+      "id": 20673,
+      "published_question": "Ska förkortningen av erytropoetin skrivas EPO, epo eller Epo?",
+      "published_answer": "Det bör skrivas med små bokstäver \nepo\n liksom det bakomliggande uttrycket \nerytropoetin\n eller \nepoetin\n, som den farmaceutiska benämningen lyder. \n\nDet är ett proteinhormon som stimulerar till ökad bildning av röda blodkroppar i benmärgen."
+    },
+    {
+      "id": 14817,
+      "published_question": "Ska man skriva västerlandet eller Västerlandet?",
+      "published_answer": "Skriv \nVästerlandet\n med stor bokstav eftersom det används som ett egennamn. Man kan jämföra med \nvästvärlden\n, som inte används som ett namn."
+    },
+    {
+      "id": 30423,
+      "published_question": "Hur böjer man vuvuzela?",
+      "published_answer": "Man böjer ordet \nen vuvuzela\n, \nden där vuvuzelan\n, \nflera vuvuzelor\n, \nde där vuvuzelorna\n."
+    },
+    {
+      "id": 30180,
+      "published_question": "När heter det frön och när heter det fröer?",
+      "published_answer": "Det beror på om man menar de enskilda fröna eller om man menar olika frösorter.\n\nI plural används \nfrön\n, bestämd form \nfröna\n, när man menar de enskilda kornen, växtämnena. I betydelsen frösorter heter det \nfröer\n, \nfröerna\n; det är då fråga om en s.k. artplural. \n\nI bestämd form singular heter det \nfröet\n, oavsett om man menar ett enskilt korn eller en frösort."
+    },
+    {
+      "id": 27294,
+      "published_question": "Kan man böja cerise?",
+      "published_answer": "Enligt ordböckerna är \ncerise \noböjligt, men i språkbruket händer det att man böjer det ändå.\n\nCerist \när den vanligaste \nt\n-formen: \nett cerist linne\n, medan \ncerisa \när den vanligaste pluralformen: \ncerisa overaller\n.\n\nVill man inte använda någon av de formerna kan man använda en \nsom\n-sats: \nett linne som är cerise\n, vilket gör problemet mindre uppseendeväckande. Eller så lägger man till ett böjbart efterled och skriver \nett cerisefärgat linne\n."
+    },
+    {
+      "id": 27165,
+      "published_question": "Stavas det klenätter eller klenäter?",
+      "published_answer": "Pluralen av \nklenät \nskrivs med ett \nt\n: \nklenäter\n."
+    },
+    {
+      "id": 27042,
+      "published_question": "Varför heter det kalsonger och byxor i plural, men tröja i singular? Kalsongerna och byxorna har visserligen två ben, men tröjan har ju två ärmar?",
+      "published_answer": "Kalsonger \noch \nbyxor \nhar ursprungligen bestått av två strumpliknande benkläder, medan \ntröja \nvarit ett enda plagg från början. \n\nKalsong \nkommer ytterst av latinets \ncalx\n, som betyder häl. På italienska blev det \ncalza\n, med betydelsen strumpa, som gav upphov till \ncalzoni\n. Via franskan och tyskan kom detta ord sedan till oss som \nkalsonger\n. \nByxor \nhärstammar ursprungligen från ett lågtyskt ord \nbuck-hose\n som betyder benkläder av bockskinn. Att dessa ord är plurala beror alltså på att det först var en sorts strumpor eller benkläder, som man hade två av. Överdelen som gör att benen hänger ihop utvecklades senare. \n\nTröja är ett gammalt fornsvenskt ord: \ntröia\n, av lågtyskans \ntroie \nkofta, jacka, och det har varit ett enda sammanhängande plagg från början."
+    },
+    {
+      "id": 27021,
+      "published_question": "Heter det Skåne län eller Skånes län?",
+      "published_answer": "Skriv \nSkåne län\n. Länsnamn fastställs av regeringen, och det officiella namnet är \nSkåne län\n. \n\nEn s-lös genitiv förekommer hos ortnamn som slutar på vokal när de ingår i uttryck med tydlig namnkaraktär, som \nLidingö kyrka \noch \nSolna centrum\n. \n\nI andra namn och uttryck vacklar bruket. Det heter \nSkånes djurpark\n men \nSkåne marin\n, \nSkånes innebandyförbund\n men \nSkåne nation\n. Då får man skriva som organisationen eller företaget bestämt."
+    },
+    {
+      "id": 26961,
+      "published_question": "Hur böjs bifalla?",
+      "published_answer": "Bifalla \nböjs som \nfalla\n: \nbiföll\n, \nbifallit\n."
+    },
+    {
+      "id": 26937,
+      "published_question": "Hur böjs entré?",
+      "published_answer": "Entré \nhar accent i grundform, och ska därför ha det i böjda former också: \nentrén\n, \nentréer\n, \nentréerna\n.\n\nÄven i sammansättningar behålls accenten: \nentrébiljett\n, \nentréavgift \noch \nentréplan\n."
+    },
+    {
+      "id": 26913,
+      "published_question": "Hur böjs amylas?",
+      "published_answer": "Amylas \nböjs \namylasen\n, \namylaser\n, \namylaserna\n.\n\nAmylas \när ett enzym."
+    }
+  ]
+}

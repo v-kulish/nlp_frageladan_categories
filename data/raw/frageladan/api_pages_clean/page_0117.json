@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 117,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 26358,
+      "published_question": "Skriver man streck-kod eller streckkod?",
+      "published_answer": "Skriv \nstreckkod\n.\n\nBindestreck i sammansättningar ska man bara använda om ordbilden blir konstig eller svårläst."
+    },
+    {
+      "id": 26295,
+      "published_question": "Varifrån kommer agenda och vad är den ursprungliga betydelsen?",
+      "published_answer": "Från början är agenda ett latinskt ord, som betyder ’det som bör göras’. Så lånades det in i svenskan under medeltiden i betydelsen ’gudstjänstordning, kyrkohandbok’.\n\nUnder 1800-talet kom agenda in i svenskan igen, i betydelsen ’resejournal, anteckningsbok’, och i dag används det i betydelsen ’dagordning, minneslista’, liksom i den överförda betydelsen ’handlingsprogram’."
+    },
+    {
+      "id": 26298,
+      "published_question": "Heter det parternas mellanhavanden är slutligt reglerade eller parternas mellanhavanden är slutligen reglerade?",
+      "published_answer": "Det kan heta på båda sätten, men det finns en betydelseskillnad.\n\nSlutligt \ni \nparternas mellanhavanden är slutligt reglerade\n innebär att regleringen är slutgiltig. Processen är alltså helt avslutad och kan inte återupptas.\n\nSlutligen \ni \nparternas mellanhavanden är slutligen reglerade\n betyder ungefär ’till slut’. Innebörden är att processen äntligen nått sitt slut."
+    },
+    {
+      "id": 26304,
+      "published_question": "Hur ska man skriva triple helix på svenska?",
+      "published_answer": "Skriv \ntrippelhelix\n.\n\nTrippelhelix \nkallas en samverkansform mellan näringsliv, offentlig sektor och universitet eller högskolor. \nTrippel-\n betyder ’trefaldig’ och \n-helix \när antik grekiska för ’spiral’. Tanken är alltså att tre parters samarbete ska skapa en positiv spiral."
+    },
+    {
+      "id": 20952,
+      "published_question": "Ska man skriva hög prestanda eller höga prestanda?",
+      "published_answer": "Båda böjningarna är fullt möjliga och fullt rimliga. \n\nFrån början är \nprestanda \nen pluralform till singularen \nprestandum\n. Liksom en mängd liknande ord med latinskt ursprung har \nprestanda \nalltmer utvecklats till en kollektiv beteckning, och nu oftare kommit att uppfattas som singular. Jämför med \nrekvisita\n, \nkontenta\n, \nspirituosa\n, \nnarkotika\n och \nkosmetika\n."
+    },
+    {
+      "id": 26247,
+      "published_question": "Heter det moset eller mosen?",
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det \nett mos\n och \nmoset\n, men i södra Sverige är det vanligt att man säger \nen mos \noch \nmosen\n."
+    },
+    {
+      "id": 26253,
+      "published_question": "Heter det strecken eller strecket?",
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det \nett streck \noch \nstrecket\n, men i södra Sverige säger man ofta \nen streck \noch \nstrecken\n."
+    },
+    {
+      "id": 26256,
+      "published_question": "Heter det tvålen eller tvålet?",
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det \nen tvål\n, \ntvålen\n, men i södra Sverige säger man ofta \nett tvål, tvålet\n."
+    },
+    {
+      "id": 26259,
+      "published_question": "Heter det ett gäng eller en gäng?",
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det \nett gäng\n, men i Västsverige, särskilt i Göteborgstrakten, säger man ofta \nen gäng\n."
+    },
+    {
+      "id": 26268,
+      "published_question": "Heter det spiken eller spiket?",
+      "published_answer": "I större delen av Sverige och i skriftspråk heter det \nspiken\n, men i Sydsverige säger man ofta \nspiket\n."
+    },
+    {
+      "id": 26274,
+      "published_question": "Kan man säga ett kanin?",
+      "published_answer": "På finlandssvenska säger många i Österbotten \nett kanin\n, men i Sverige förekommer bara \nen kanin\n. Det är också den enda form som tas upp i ordböckerna."
+    },
+    {
+      "id": 26286,
+      "published_question": "Kan man säga tre gisslan har släppts? Borde det inte vara tre personer ur gisslan?",
+      "published_answer": "Vi anser att \ntre gisslan \nbör accepteras.\n\nDet är ganska vanligt att man använder kollektivord även för medlemmar ur kollektivet: I \n\"25-åringen är inte känd av polisen sedan tidigare\"\n är betydelsen av \npolisen \nkollektiv, men i \n\"Vi har sett dem förut, den självsvåldige polisen och hans unge medhjälpare, en akademisk typ\"\n är den individuell. Samma skillnad finns mellan \n\"Organiserade parkeringsplatser är inhägnade med vakt i porten.\" \noch \n\"Då böjer sig Knopfler fram över scenkanten och slår en vakt i huvudet med en handduk.\"\n\nEtt kollektivord som \ngisslan \nborde kunna användas på samma sätt som \npolis \noch \nvakt\n."
+    },
+    {
+      "id": 26157,
+      "published_question": "Adjektivet till folkslaget esséer (folk tillhörande en speciell tro i Palestina under Jesu tid) blir det esséisk eller esseisk? Eller skrivs det med ett s?",
+      "published_answer": "Avledningar till ord med accent, som \neuropé, esséer, hebréer, idé, \nskrivs utan accent: \neuropeisk, esseisk, hebreisk, ideell.\n Detta kan ju tyckas märkligt, men så är det. \n\nOch \nessé \noch \nesseisk \nskrivs med två \ns,\n eftersom grundorder \nesséer \nhar det."
+    },
+    {
+      "id": 26193,
+      "published_question": "Varifrån kommer ordet halvmesyr? Ordet mesyr finns ju inte, så vad är då en halv sådan?",
+      "published_answer": "Numera finns det inget ord \nmesyr \ni svenskan, men det fanns det tidigare. Det betydde ’mått och steg, åtgärd’, och är lånat från franskans \nmesure\n. Det är bara i sammansättningen \nhalvmesyr \nsom ordet lever kvar i dag."
+    },
+    {
+      "id": 26226,
+      "published_question": "Varför säger vi att vi ska ha främmande då vi menar gäster som vi väl känner?",
+      "published_answer": "De som inte hör till familjen kan ses som främmande. Därför kan personer som bjuds hem som gäster kallas \nfrämmande\n, hur välkända de än är. Det heter på motsvarande sätt i de andra nordiska språken. \nOrdet \ngäst \nmotsvarar det latinska ordet \nhostis\n, och det i sin tur betydde både främmande och fiende. Alla som inte hörde till familjen eller släkten kunde vara potentiella fiender."
+    },
+    {
+      "id": 26175,
+      "published_question": "Varifrån kommer uttrycket kinesa?",
+      "published_answer": "Ursprunget till \nkinesa \ni betydelsen ’sova över, tillfälligt och utan att betala’ är oklart, men det finns två förslag.\n\nEn del menar att det kommer från studentslang, där det skulle vara bildat till \nkines\n. Betydelsen skulle då komma av att européerna uppfattade kinesernas sovplatser som provisoriska. Enligt en annan förklaring skulle det komma från romani, som har ord som \nkino \n eller \nkhino \n’trött’, \nkhinna \n’utmattad’ och \nkhingervava-\n ’vila, rasta’."
+    },
+    {
+      "id": 26178,
+      "published_question": "Varför heter det till havs och till bords med s på slutet?",
+      "published_answer": "Till havs \noch \ntill bords \när spår av fornsvenskans kasussystem. \n\nI fornsvenskan fanns fyra kasus, och prepositioner som styrde dem, precis som i dagens tyska. \nTill \nstyrde genitiv, vilket innebar att alla substantiv böjdes i genitiv efter \ntill\n. \nS\n:et är alltså ett genitiv-\ns\n. Några uttryck har sedan stelnat i genitivform, så att det än i dag heter \ntill havs\n, \ntill bords\n, \ntill sängs\n, \ntill sjöss\n och \ntill väders\n."
+    },
+    {
+      "id": 26181,
+      "published_question": "Heter det en parasolleller ett parasoll?",
+      "published_answer": "Det kan heta på båda sätten, och därför böjs \nparasoll \nockså olika.\n\nOm man väljer \nett parasoll \nböjs det: \nparasollet, flera parasoll, de där parasollen\n.\n\nOm man väljer \nen parasoll \nböjs det: \nparasollen, flera parasoller, de där parasollerna\n."
+    },
+    {
+      "id": 26184,
+      "published_question": "Heter det ett etage eller en etage?",
+      "published_answer": "Det kan heta på båda sätten, och böjs olika beroende på om man behandlar det som ett \nt\n- eller \nn\n-ord. Men betydelsen är densamma.\n\nEtt etage \nböjs \netaget\n, \nflera etage\n, \nde där etagen\n.\n\nEn etage \nböjs \netagen\n, \nflera etager\n, \nde där etagerna\n."
+    },
+    {
+      "id": 26187,
+      "published_question": "Heter det ett paket eller en paket?",
+      "published_answer": "I standardsvenskan heter det \nett paket\n, och det är den enda form som står i ordböckerna. Men i södra och västra Sverige säger man ofta \nen paket\n."
+    }
+  ]
+}

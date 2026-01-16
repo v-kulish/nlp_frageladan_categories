@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 81,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 20583,
+      "published_question": "Vad kommer uttrycket att gå igenom ekluten ifrån?",
+      "published_answer": "Eklut\n är ett extrakt av ekbark som förr användes vid garvning av läder. Lädret garvades för att förhindra förruttnelse och öka dess motståndskraft mot värme och väta. \nGår man igenom ekluten\n innebär det att man utsätts för stora påfrestningar, så att man blir härdad och garvad. Uttrycket har använts sedan slutet av 1600-talet."
+    },
+    {
+      "id": 21852,
+      "published_question": "Är detta rätt: caffelatte? Och hur bör man stava till cappuccino på svenska?",
+      "published_answer": "Ja, \ncaffelatte\n är det bästa sättet att skriva. \n\nI italienskan förekommer även andra skrivsätt: \ncaffe latte\n och \ncaffellatte\n. Men de är svårare att hantera. \n\nCappuccino \nbrukar vi skriva så, helt på italienskt sätt. Det går ju också bra att böja i bestämd form enligt svenskt mönster: \ncappuccinon\n."
+    },
+    {
+      "id": 21252,
+      "published_question": "När används prova och när används pröva?",
+      "published_answer": "Verbet \nprova\n används i fråga om kläder, skor och liknande, då man vill avgöra om de passar: \njag provade kostymen; han köpte alltid skor utan att prova\n.\n\nNär objektet är abstrakt och betydelsen ungefär 'undersöka kvaliteten för att avgöra om den duger' används \npröva\n: \npröva någons kunskaper, pröva lyckan, pröva effekten av något. \n\nDessutom används \npröva\n ofta i betydelsen 'försöka använda': \nHur får jag bort fläcken? - Pröva med citron.\n\nDet är i betydelsen 'använda på prov' som båda verben kan förekomma. Man kan både \nprova\n och \npröva \nt.ex. maskiner och redskap. \n\nFrågan \nHar du provat skridskorna\n? kan besvaras antingen med a) \nJa, men de passar inte. De är för små \neller med b) \nJa, men de fungerar inte, skenorna är för korta och felslipade\n. \n\nFrågan \nHar du prövat skridskorna?\n kan besvaras antingen med b) ovan eller med c) \nJa, men isen är för knagglig. Jag tar sparken i stället.\n\nDet verkar som om verbet \nprova\n dels har fått ökad användning på det gemensamma området, dels fått vidgat bruk.\n\nSubstantivet till \nprova \när \nprovning \noch till \npröva \när det \nprövning\n."
+    },
+    {
+      "id": 21423,
+      "published_question": "Hur använder man citattecken för att markera ironi?",
+      "published_answer": "Man kan markera ironi genom att sätta ett ord inom citattecken och därigenom visa att det ska förstås som exempelvis en underdrift eller en överdrift, som i det här exemplet: \nUppsägningarna vid den amerikanska biljätten General Motors kommer nästa år att beröra \"bara\" \nca 3 000\n personer.\n\nMen just eftersom citattecken kring helt etablerade ord kan uppfattas som att ordet ska förstås ironiskt kan det vara olämpligt att använda citattecken för att markera att man hade kunnat välja ett annat ord. Här följer två exempel på mindre lyckade användningar av citattecken:\n\n1) \nHans tal var kvällens \"höjdpunkt\" och alla applåderade uppskattande\n. Sammanhanget gör troligt att \nhöjdpunkt \nhär har sin vanliga användning och inte ska uppfattas ironiskt. Om man tolkar höjdpunkt ironiskt p.g.a. citattecknen får meningen en helt annan betydelse än den avsedda.\n\n2) \nJohan är som vilken kille som helst. Han gillar att spela fotboll och \"meka\" med moppen.\n Visserligen är ordet \nmeka \nvardagligt, men de flesta förstår vad det betyder och det passar in i sammanhanget. Då finns det ingen anledning att sätta citattecken runt."
+    },
+    {
+      "id": 28854,
+      "published_question": "Vad ska man kalla vanliga brev och vanlig post i jämförelse med e-brev och e-post?",
+      "published_answer": "I regel kallar man det helt enkelt \nbrev \noch \npost\n. Det framgår nämligen nästan alltid av sammanhanget vilken typ av meddelande och distributionsform som avses, t.ex. genom att en adress anges eller genom något slags precisering: \"skicka brevet med posten\", \"lägg brevet på postlådan\", \"skicka post till den här adressen\" etc.\n\nSpeciella uttryck för traditionell post behövs bara i de undantagsfall där det är tvetydigt vad som avses. Då kan uttryck som \npappersbrev \nfungera för att ange typ av meddelande och \npapperspost \nför att ange distributionsform. \nVanlig post \nkan också fungera, men är mindre entydigt. Som vardagligt uttryck är \nsnigelpost \nvanligt."
+    },
+    {
+      "id": 30339,
+      "published_question": "Vad är en app och hur böjer man det?",
+      "published_answer": "App\n är en förkortning av \napplikation\n, som i sammanhanget betyder ungefär 'litet datorprogram'. Det används ofta om program till mobiltelefoner och till surfplattor. Numera kallas även program för vanliga datorer ibland för applikationer.\n\nApp\n böjs \nen app, appen, flera appar, de apparna\n.\n\nOrdet förekommer ofta i sammansättningar som \nmobilapp\n, \nbetalapp\n och \nappbutik\n."
+    },
+    {
+      "id": 24060,
+      "published_question": "Vilken stavning är rätt parantes eller parentes?",
+      "published_answer": "Det stavas \nparentes\n, trots att det ofta uttalas /parantes/. Uttalet beror på att ordet från början lånats in från franskan."
+    },
+    {
+      "id": 29292,
+      "published_question": "Kan man säga \"Vilken är svenska språkets vanligaste mening - talad som skriven\"? Måste det inte vara \"Vilken är svenska språkets vanligaste mening - såväl talad som skriven\" ?",
+      "published_answer": "Visst säger och skriver man i allmänhet \"såväl som\", men ibland blir det bara \"som\", t.ex. \"först som sist\", \"det gäller kvinnor som män\". Det är inget nytt."
+    },
+    {
+      "id": 27756,
+      "published_question": "Vad kallas slash, alltså /, på svenska?",
+      "published_answer": "Det svenska ordet för engelskans \nslash \när \nsnedstreck."
+    },
+    {
+      "id": 20811,
+      "published_question": "När använder man tillbaka respektive tillbaks?",
+      "published_answer": "Tillbaka \när den form som används i normal sakprosa. Formen \ntillbaks\n uppfattas av många som vardagligare. Därför är den betydligt ovanligare i skriftspråk. \n\nSom förled i sammansättningar används alltid \ntillbaka-\n: \ntillbakabildad, tillbakadragen\n, såväl i tal som i skrift. \nBåda formerna är bildade av \ntill \n+ \nbak \ni betydelsen 'rygg'. Ordet \ntill \nstyrde förr genitiv: \nbaka \när äldre plural genitiv och \nbaks\n är singular genitiv."
+    },
+    {
+      "id": 21930,
+      "published_question": "Är emellertid neutralt eller formellt?",
+      "published_answer": "Emellertid \när visserligen något mer formellt än \nmen\n, \ntrots det \noch \nändå\n, men går precis som synonymerna \ndock\n och \nlikväl \nalldeles utmärkt att använda i de allra flesta texter."
+    },
+    {
+      "id": 28044,
+      "published_question": "Ska man säga plural eller pluralis?",
+      "published_answer": "Man kan säga både \nplural \noch \npluralis\n, men \nplural \när enklare och dessutom lättare att böja, välj därför gärna det. Termen \npluralis \när oböjlig medan \nplural \nhar en regelbunden böjning \nplural, pluralen, pluraler, pluralerna\n.\n\nPluralis \när latin med samma betydelse och är bildat till latinets \nplus\n, som betyder 'mer', 'fler'. \nPlural \när en kortform av pluralis."
+    },
+    {
+      "id": 29091,
+      "published_question": "Heter det att man gör något i en process eller under en process?",
+      "published_answer": "Vill man säga \nvar \nnågot görs, bör man använda \ni\n: \nDet görs i processen\n. Vill man däremot peka på \nnär \nnågot görs, finns båda möjligheterna. Prepositionen \nunder \nbetonar att det rör sig om en utsträckning i tiden: \nDet görs (någon gång) under processen\n. Prepositionen \ni \nvisar vid vilken ungefärlig punkt i tiden något sker utan att säga något om utsträckningen. Jämför \nDet hände i helgen\n med \nDet hände under helgen\n."
+    },
+    {
+      "id": 12636,
+      "published_question": "Hur ska det skrivas: HIV-smittad, hiv-smittad eller hivsmittad?",
+      "published_answer": "Skriv helst \nhivsmittad\n. \n\nHiv \när ursprungligen en initialförkortning av \nhumant immunbristvirus\n. Från början skrevs det som initialförkortningar vanligen skrivs, nämligen \nHIV\n. I dag skrivs det \nhiv\n, av följande skäl: a) Det är en väldigt etablerad och frekvent förkortning, och sådana skrivs normalt gement. b) Det utläses ofta som ett ord (inte bokstav för bokstav), och sådana initialförkortningar skrivs gement. c) Det behandlas i dag som ett eget ord snarare än som en förkortning.\n\nSammansättningar med initialförkortningar skrivs vanligen utan bindestreck. Följaktligen är det i dag betydligt vanligare att man skriver \nhivsmittad \nän \nHIV-smittad\n."
+    },
+    {
+      "id": 24321,
+      "published_question": "Ska man ha punkt efter internetadresser eller mejladresser som avslutar en mening?",
+      "published_answer": "Tidigare misstolkades det ofta så att en del trodde att punkten ingick i internetadressen, men i dag kan man utgå från att så gott som alla människor vet att webb- och e-postadresser inte ska avslutas med punkt, och därför går det bra att sätta ut punkt efter en sådan meningsavslutande adress. Av tydlighetsskäl bör man dock försöka att i första hand placera adressen på annan plats i meningen.\n\nI stället för att skriva \n\nMin e-adress är Emil.Emilsson@bolaget.se.\n\nkan man skriva \n\nEmil.Emilsson@bolaget.se är min e-adress. \n\nNär adressen tydligare behöver urskiljas i en omgivande textmassa, kan man också lägga den mellan vinkelparenteser med meningens punkt efter parentesen:\n\nMin e-adress är < Emil.Emilsson@bolaget.se >\n."
+    },
+    {
+      "id": 21936,
+      "published_question": "Vad kallas det när en person får ge namn åt en företeelse?",
+      "published_answer": "Eponymer \nkallas ord som är bildade till personnamn, t.ex. \nröntgen \ntill den tyske fysikern Adolphe Röntgen och \nsaxofon\n till den belgiske instrumentmakaren Wilhelm Conrad Sax och det grekiska \nphon \nsom betyder 'ljud'."
+    },
+    {
+      "id": 29409,
+      "published_question": "Heter det å ena sidan, å andra sidan eller på ena sidan, på andra sidan?",
+      "published_answer": "Det heter \nå ena sidan\n, \nå andra sidan\n. \n\nUrsprungligen hette prepositionen \nå\n. Formen \npå\n uppstod genom att man missförstod var gränsen gick mellan förled och efterled i \nuppå\n. Detta skedde i medeltida svenska. I dag heter prepositionen \npå \nutom i vissa stelnade uttryck som t.ex. \nå ena sidan\n."
+    },
+    {
+      "id": 29334,
+      "published_question": "Gps avser ju ett system, global positioning system. Kan man då använda det om en apparat?",
+      "published_answer": "Ja. Det är inte så ovanligt att man använder en del av ett ord, i det här fallet förleden, i stället för det hela. Därför säger många \ngps \nom mottagaren och då kan ordet också böjas: \nen gps, gps:en, gps:er\n. \nMan kan jämföra med \ntv\n (television). Det avser egentligen själva tekniken, men kan också fungera som kortord för \n tv-apparat \n(televisionsapparat). \n\nGps kan alltså användas både om tekniken (\nen mobil med gps\n) och om en mottagare (\nen gps för bilen\n)."
+    },
+    {
+      "id": 25662,
+      "published_question": "Egennamn skrivs med stor bokstav, men hur vet man vad som är ett egennamn?",
+      "published_answer": "I många fall är det svårt att veta om något ska betraktas som ett egennamn eller som ett beskrivande substantiv. Ofta uppstår tveksamheten på grund av att samma ord kan användas på båda sätten. \nApoteket \när ett egennamn då det används om bolaget Apoteket AB, t.ex. i meningen \nApoteket håller presskonferens\n. Däremot är det ett beskrivande substantiv då det används för att beteckna den sorts butiker som Apoteket AB och andra apoteksbolag driver: \nVänd dig till närmaste apotek\n. Detta gäller för många institutioner, som har kontor eller butiker på många ställen.\n\nMen det finns många fler svåra fall än vad som kan tas upp här. I \nSvenska skrivregler \n(utgiven av Språkrådet) beskrivs många olika kategorier av egennamn och ord som liknar egennamn, och där ges mer detaljerade anvisningar om stor eller liten bokstav. Även \nMyndigheternas skrivregler \noch \nSkrivregler för svenska och engelska från TNC \nger god vägledning."
+    },
+    {
+      "id": 23232,
+      "published_question": "Varför säger vi ofta Det här var gott och inte Det här är gott?",
+      "published_answer": "Sådan här användning av preteritum (dåtid) kallas i Svenska Akademiens grammatik för modifierande preteritum. Det förekommer mest i talspråk.\n\nPreteritum uppfattas alltså som ett mer försiktigt och hövligt tempus än presens, som skulle kunna göra ett alltför rättframt intryck: \nDet var väldigt vad du var fin i håret\n, \nFanns det möjligen en enkrona?\n, \nDet var en sak jag måste tala med dig om\n, \nDet var värst \netc. Samma språkbruk med förmildrande preteritum finns i många andra språk.\n\nIbland är preteritum uttryck för ett slags psykologiska tidsperspektiv. Man tänker sig tillbaka i tiden något, som om det som kommenteras (delvis) redan inträffat eller åtminstone om ett ögonblick kommer att vara en del av dåtiden. \nDet här var gott\n, \nVem stod på tur?\n, \nJag hade glömt hur roligt det var att simma\n."
+    }
+  ]
+}

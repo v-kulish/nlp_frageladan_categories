@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 60,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 24867,
+      "published_question": "Finns det någon svensk motsvarighet till ordet airbag? Hur skriver man airbag i plural?",
+      "published_answer": "På svenska kallas den kuddliknande säck som ingår i säkerhetssystem på bilar för \nkrockkudde\n. Men även den engelska termen \nairbag\n används, och finns med i Svenska Akademiens ordlista.\n\nS-plural\n, \nairbags\n, är den klart vanligaste böjningsformen, men även \nairbagar\n förekommer."
+    },
+    {
+      "id": 26172,
+      "published_question": "Varför heter det dagsljus och dagskassa med s, men dagmamma och dagbok utan s?",
+      "published_answer": "Vissa ord får alltid ett \nfoge-\ns \nnär de blir förled i en sammansättning, vissa får det aldrig. \nDag \när ett av de många ord som ibland får foge-\ns\n, ibland inte.\n\nUtan foge-\ns \när \ndagcentral\n, \ndagarvode\n, \ndagdrivare\n, \ndagdröm \noch \nvårdagjämning\n. Foge-\ns \nhar däremot \ndagsböter\n, \ndagspress\n, \ndagsranson \noch \ndagstemperatur\n. Det finns inga regler för när \ndag\n får foge-\ns\n, så om man blir osäker på ett ord måste man alltid slå upp det i en ordlista."
+    },
+    {
+      "id": 28995,
+      "published_question": "Hur förkortar man kilobyte och megabyte?",
+      "published_answer": "Prefixen \nkilo\n- 'tusen' och \nmega\n- 'miljon' har de internationellt fastställda beteckningarna k respektive M. Observera skillnaden i stor och liten bokstav.\n\nMegabyte och kilobyte förkortas i regel \nMB\n och \nkB\n. Eftersom \nB\n ibland också får stå för bit, rekommenderar vi att alltid skriva ut \nbit\n: \nMbit, Gbit\n etc. Är det i sammanhanget otydligt vilken enhetsbeteckning som avses, är det tydligast att skriva ut hela uttrycket – \nkilobyte, megabyte, gigabit\n – eller använda kortformerna \nkbyte, Mbyte\n respektive \nGbit\n.\n\nLäs mer på \n Svenska datatermgruppens webbplats\n."
+    },
+    {
+      "id": 29118,
+      "published_question": "Kan man säga arbetskollega? Eller bör det vara antingen kollega eller arbetskamrat?",
+      "published_answer": "Visst kan man använda \narbetskollega\n om en person som man arbetar tillsammans med. Ordet står numera med i Svenska Akademiens ordlista, precis som \nkollega\n och \narbetskamrat\n. En del reagerar på att det låter tautologiskt eller vardagligt, medan andra föredrar det eftersom de tycker att \narbetskamrat\n låter lite gammeldags eller till och med för intimt.\n\nOrdet \nkollega\n har tidigare oftast använts om yrken som kräver högre utbildning. I dag när allt flera har högre utbildning, används \nkollega\n flitigare i alla möjliga sammanhang, medan \narbetskamrat\n används mindre. Det finns också en betydelseskillnad: En \nkollega\n arbetar med samma uppgifter men behöver inte arbeta på samma arbetsplats. En \narbetskamrat\n eller \narbetskollega\n behöver inte arbeta med samma uppgifter men arbetar på samma arbetsplats.\n\nEn vardagligare variant till \narbetskamrat\n och \narbetskollega\n är \njobbarkompis\n."
+    },
+    {
+      "id": 20769,
+      "published_question": "Vad gäller för användande av formerna anhöriga och anhörige?",
+      "published_answer": "Adjektivet \nanhörig\n används nästan alltid substantiverat, alltså utan efterföljande substantiv. Det kan stå i obestämd form: \nen nära anhörig\n. Det kan också stå i bestämd form.\n\nMan säger \nden anhörige \n1) när det syftar på en man men också 2) när det inte har någon bestämd syftning.\n\nMan säger \nden anhöriga\n när det syftar på en kvinna.\n\nI plural heter det \n(de) anhöriga\n."
+    },
+    {
+      "id": 31077,
+      "published_question": "Kan påkommen användas som synonym till ertappad?",
+      "published_answer": "Ja, det går bra. Det är participformen till ’komma på’ som används. Exempel: ”Han blev \npåkommen\n med att stjäla ur handkassan.”"
+    },
+    {
+      "id": 29886,
+      "published_question": "Varför heter det nötkött?",
+      "published_answer": "Ordet \nnöt\n (böjt \nett nöt\n, bestämd form: \nnötet\n) är besläktat med verben \nnjuta \n och \nnyttja \noch substantivet \nnytta\n. Det kom att användas om djur som man kan ha nytta av eller djur som är någons egendom, mer specifikt om tama oxdjur som t.ex. kor.\n\nNöt, nötkreatur\n eller \nnötdjur\n betyder alltså tamt oxdjur, och \nnötkött \när kött från sådant djur. Uttrycket \nDitt nöt! \nkommer av att en människa liknas med nötboskap.\n\nDetta ord är helt obesläktat med det ord som böjs \nen nöt, nöten, flera nötter\n."
+    },
+    {
+      "id": 17307,
+      "published_question": "Hur böjer man dimmer i plural?",
+      "published_answer": "Vi rekommenderar\n \ndimmer, den där dimmern, flera dimrar, de där dimrarna\n.\n\nVi rekommenderar ofta en svensk pluralform för engelska lånord för att underlätta användningen i formellare texter. Ord på -\ner\n får om möjligt plural på \n-ar\n. Då försvinner grundformens \ne\n, som i t.ex. \nserver, den där servern, flera servrar, de där servrarna.\n Jämför med \nåker, den där åkern, flera åkrar, de där åkrarna\n. Det mönstret är etablerat i andra lånord som \nrevolvrar, reportrar \noch \ncontainrar\n."
+    },
+    {
+      "id": 31089,
+      "published_question": "Hur böjer man timer i plural?",
+      "published_answer": "Det vanligastte är att man böjer timer enligt engelskt mönster med \ns-plural\n: tim\ner, den där timern, flera timers. \nDå får man problem i bestämd form plural. Heter det \ntimersna\n?\n\nVi rekommenderar ofta en svensk pluralform för engelska lånord för att underlätta användningen i formellare texter. Ord på -\ner f\når om möjligt plural på -ar. Då försvinner grundformens e, som i t.ex. \nserver, servern, servrar, servrarna\n. Jämför med \nåker, åkern, åkrar, åkrarna.\n Det mönstret är etablerat i andra lånord som \nrevolvrar, reportrar\n och \ncontainrar\n.\n\nOm en sådan böjning inte fungerar på grund av uttalet eller stavningen, som i det här fallet,  kan oböjd pluralform användas, såsom i \nmusiker, musikern, flera musiker, de där musikerna\n eller \ncopywriter, copywritern, flera copywriter, de där copywriterna\n. Den böjningen rekommenderar vi även för ord som \ndesigner\n och \npartner\n och den är möjlig, men inte vanlig, för \ntimer\n."
+    },
+    {
+      "id": 28365,
+      "published_question": "Finns det något svenskt ord för timer?",
+      "published_answer": "Tidur\n är ett överordnat ord för alla de apparater av den här typen som kan ställas in så att de ger signal efter viss tid. Ett tidur som används vid matlagning kan kallas \näggklocka\n."
+    },
+    {
+      "id": 22311,
+      "published_question": "Hur uttyds förkortningen pl.?",
+      "published_answer": "Pl.\n kan uttydas på minst tre olika sätt, beroende på sammanhang:\n\n1) plansch\n\n2) plural\n\n3) postlåda."
+    },
+    {
+      "id": 31059,
+      "published_question": "Heter det svarta lådan eller färdskrivare på flyg?",
+      "published_answer": "Vi rekommenderar \nfärdskrivare.\n Det är ett etablerat och begripligt uttryck.\n\nFärdskrivare\n används i fler verksamheter än flyg, men sammanhanget avgör ofta vad det är för slags \nfärdskrivare.\n Behöver man någon gång precisera det, kan man tala om \nflygfärdskrivare.\n\nInom flyget handlar det normalt om en box i mindre plan och två i större plan. Boxen, som traditionellt har kallats \nsvarta lådan\n, och ska vara oförstörbar, ger information om vad som hänt vid en olycka.\n\nMen boxen är i stort sett alltid orange, så varför \nsvarta lådan\n? Uttrycket går tillbaka på en mer allmän term inom teknik och vetenskap med den ungefärliga innebörden ’metod att bortse från de interna mekanismerna eller från strukturen i ett system och bara undersöka och beskriva sambandet mellan indata och utdata’."
+    },
+    {
+      "id": 30363,
+      "published_question": "Heter det gödseln eller gödslet?",
+      "published_answer": "Enligt ordböckerna har \ngödsel\n n-genus: en näringsrik \ngödsel,\n den där \ngödseln,\n men även t-genus förekommer: det där \ngödslet. Gödsel\n är ett av de substantiv som har så kallat \nvacklande genus\n."
+    },
+    {
+      "id": 31056,
+      "published_question": "Vad hater drama i plural?",
+      "published_answer": "Den vanligaste böjningen för ett \ndrama\n är det där \ndramat,\n flera \ndramer,\n de där \ndramerna.\n Det är också den böjningen som Svenska Akademiens ordlista anger.\n\nPluralformen draman förekommer också, i synnerhet när man använder \ndrama\n i överförd betydelse, alltså som en upprörande händelse utanför scenen."
+    },
+    {
+      "id": 30774,
+      "published_question": "Finns det något svenskt ord som motsvarar engelskans NGO?",
+      "published_answer": "NGO\n är en engelsk förkortning för \nnon-governmental organisation\n.\n\nSvenska uttryck för den här typen av organisationer är, beroende på vad som passar i sammanhanget, exempelvis \nfrivilligorganisation, icke-statlig organisation, icke-regeringsanknuten organisation, ideell organisation, fristående organisation\n. Ibland översätts det bara med \norganisation\n.\n\nOm man vill använda den engelska förkortningen böjs den \nen NGO, den NGO:n, flera NGO:er, de där NGO:erna\n."
+    },
+    {
+      "id": 30537,
+      "published_question": "Finns det något samband mellan ordet kid ’rådjursunge’ och kids ’barn; ungdomar’?",
+      "published_answer": "Ja, det finns ett historiskt samband. I svenskan finns sedan länge ordet \nkid \nsom beteckning för rådjurets unge. Tidigare kallades även getens unge, alltså det vi nu kallar \nkilling\n, för \nkid\n. Uttalet är med \ntj\n-ljud och långt \ni\n. Det heter \nett kid\n, \nkidet\n, \nflera kid\n, \n de där kiden\n.\n\nOrdet lånades in i engelskan, där det också kom att användas som vardagligt ord för barn, i synnerhet i amerikansk engelska. \n\nSedan har vi i svenskan lånat in det ord vi en gång lånade ut; \nkid \n som en slangbeteckning för barn och ungdomar. Till skillnad från det äldre kid uttalas detta nyare kid med \nk\n-ljud och kort \ni\n."
+    },
+    {
+      "id": 21816,
+      "published_question": "Ska det vara 1600- och 1700-talet eller 1600- och 1700-talen?",
+      "published_answer": "Det kan heta på båda sätten.\n\nVissa tycker att \n1600- och 1700-talen\n avser de båda seklen som en enhet, och \n1600- och 1700-talet\n de båda seklen var för sig. \n\nI praktiken är dubbeltydigheten sällan ett problem, och ofta framgår betydelsen av sammanhanget. Vill man vara tydlig på den här punkten får man använda några fler ord, och skriva t.ex. \nsåväl på 1600-talet som på 1700-talet\n."
+    },
+    {
+      "id": 31008,
+      "published_question": "Är fysioterapi samma sak som sjukgymnastik, och fysioterapeut detsamma som sjukgymnast? Vilken titel ska man använda?",
+      "published_answer": "Den officiella yrkestiteln är numera \nfysioterapeut\n, men titeln \nsjukgymnast\n lever kvar. Den som ansöker om yrkeslegitimation får titeln \nfysioterapeut\n, men den som redan är\n legitimerad sjukgymnast\n kan antingen behålla titeln eller ansöka om att byta. Båda titlarna är alltså korrekta.\n\nFör själva verksamheten är den mer fackspråkliga benämningen \nfysioterapi\n den officiella termen i dag, men \nsjukgymnastik\n lever kvar som en mer beskrivande och ibland mer begriplig benämning. Vill man använda \nfysioterapi\n i exempelvis information till allmänheten, kan det vara lämpligt att förklara ordet första gången det förekommer i texten."
+    },
+    {
+      "id": 25164,
+      "published_question": "Vad heter det föremål som man placerar på bandet i kassan, för att markera gränsen mellan olika kunders varor?",
+      "published_answer": "Det finns flera benämningar, till exempel \nkundpinne\n, \nkundkloss\n och \nkassapinne\n. Ordet \nkundpinne\n finns sedan 2015 med i Svenska Akademiens ordlista (SAOL).\n\nAndra ord som används är \nvaruavskiljare\n (eller bara \navskiljare\n), \navdelare\n och \nvaruavgränsare\n. Nackdelen med dem är att de också skulle kunna avse den flyttbara bommen som separerar kundernas betalda varor."
+    },
+    {
+      "id": 28659,
+      "published_question": "Vilken pluralform ska jag använda till suona, som är ett kinesiskt rörbladsinstrument?",
+      "published_answer": "Eftersom ordet har n-genus (en \nsuona\n) och slutar på obetonat a, bör pluralen vara \nflera suonor\n. Jämför \nhyena\n - \nhyenor\n."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 99,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 23784,
+      "published_question": "Vad är den svenska stavningen av växten Catha edulis, som används som narkotika – khat eller kat ?",
+      "published_answer": "I svenska texter har såväl \nkat, khat\n som \nqat\n förekommit. Av dessa representerar \nkhat\n ett äldre sätt att återge arabiska ord med ett visst k-ljud. Det är därför olämpligt i dag. I vetenskaplig text i dag återges detta k-ljud med \nq\n, medan det i ord som tagits upp i svenskan oftast stavas \nk\n, som i \nkaffe, Koranen\n och \nkadi\n. Eftersom stavningen \nkat \n\nhar etablerat sig i svenskt mediespråk, finns det ingen anledning att byta ut den mot \nqat\n.\n\nOrdet bör uttalas stavningsenligt med långt a-ljud, rimmande på \nmat\n, inte på \nmatt\n."
+    },
+    {
+      "id": 22008,
+      "published_question": "Kan ni ge ett förslag till svensk term att använda i stället för collective action?",
+      "published_answer": "Vi föreslår \nkollektivt agerande\n eller \nkollektivt handlande\n."
+    },
+    {
+      "id": 29901,
+      "published_question": "Vad heter en invånare på Nya Zeeland? Och vad blir adjektivet?",
+      "published_answer": "En invånare heter \nnyzeeländare \noch adjektivet blir \nnyzeeländsk\n."
+    },
+    {
+      "id": 13200,
+      "published_question": "Är det rätt att säga att exempelvis 5 000 kronor är ett tresiffrigt belopp?",
+      "published_answer": "Nej, egentligen inte. Talet 5 000 består av fyra siffror, en femma plus tre nollor. När man kallar ett sådant belopp för \ntresiffrigt \n tänker man på antalet nollor. Men ett tresiffrigt tal är egentligen ett tal med tre siffror, alltså med ett värde mellan 100 och 999."
+    },
+    {
+      "id": 26667,
+      "published_question": "Vilket ord bör man använda uppstartsmöte eller upptaktsmöte?",
+      "published_answer": "Man kan ta vilket som helst av dem. Både \nuppstart \noch \nupptakt \nanvänds om första början av något, en inledningsfas. \n\nMöjligen kan man uppfatta \nupptaktsmöte\n ännu mera ”preliminärt” än \nuppstartsmöte\n, på så sätt att man kunde tänka sig att man har ett upptaktsmöte innan allt är riktigt klart att sätta i gång."
+    },
+    {
+      "id": 24267,
+      "published_question": "Hur böjer man campus i plural?",
+      "published_answer": "Campus \n beskrivs som oböjligt i ordböckerna, men i praktiken böjs det ofta som ordet \nhus\n: \nett campus\n, \ncampuset\n, \nflera campus\n, \ncampusen\n. \n\nOm det tar emot att använda former som \ncampuset \noch \ncampusen \nkan man antingen undvika att böja ordet, eller byta till \nuniversitetsområde\n."
+    },
+    {
+      "id": 29487,
+      "published_question": "Är urskillning och urskiljning samma sak?",
+      "published_answer": "Ja och nej. Ordböcker anger en betydelseskillnad mellan ett mer konkret \nurskiljning\n 'avskiljande' och ett mer \nabstrakt \nurskillning \n '(gott) omdöme, förstånd'.\n\nI anslutning till det heter det enligt ordböckerna också \nurskillningsförmåga\n och \nurskillningslös\n.\n\nI språkbruket blandas dock orden lätt ihop. Detta är begripligt. Båda formerna går tillbaka på verbet \nskilja\n. Betydelseskillnaden är liten. Båda formerna borde erkännas som korrekta."
+    },
+    {
+      "id": 23721,
+      "published_question": "Betyder flytta fram ett möte att man senarelägger eller tidigarelägger mötet?",
+      "published_answer": "Tyvärr råder det inte enighet i bruket av \nflytta fram \nnär det gäller en tidpunkt. En del menar ’senarelägga’ medan andra menar ’tidigarelägga’. Därför bör man vara försiktig med detta uttryck. Helst bör man komplettera med att ange tidpunkten eller annars får man välja ett annat uttryck."
+    },
+    {
+      "id": 29745,
+      "published_question": "Hur skriver man förkortningen för momsregistreringsnummer?",
+      "published_answer": "Momsreg.nr\n är den etablerade förkortningen för \nmomsregistreringsnummer.\n\nMomsreg.\n är en avbrytningsförkortning, som bör avslutas med punkt för att tydligt visa att ordet är avbrutet. Därefter skriver man \nnr\n utan punkt, eftersom det är en sammandragsförkortning som inte har blivit avbruten. Mellan \nmomsreg.\n och \nnr \nhar man inget mellanslag, eftersom de är delar av ett och samma ord. Inte heller sätter man ut bindestreck i sammansättningar där båda leden är förkortningar.\n\n I internationella sammanhang kallas ofta momsregistreringsnummer för \nVAT-nummer.\n \nMervärdeskatt \n(moms) heter på engelska \nValue Added Tax.\n \nVAT \när en intitialförkortning och om det ingår i en sammansättning måste man sätta ut bindestreck."
+    },
+    {
+      "id": 29754,
+      "published_question": "Skrivs iaktta med ett eller två t:n?",
+      "published_answer": "Ordet skrivs \niaktta\n, alltså med två \nt\n:n.\n\nIaktta\n är sammansatt av \niakt + ta\n,\nsom ju innehåller två \nt\n:n."
+    },
+    {
+      "id": 29757,
+      "published_question": "Vad betyder uttrycket ha ett gott öga till?",
+      "published_answer": "Uttrycket \nha ett gott öga till\n betyder att man har en postiv inställning till någon eller något. Det kan vara en person som man är välvillig till som i ”han har alltid haft ett gott öga till sin brorsdotter”. Det kan också vara en sak som man gärna vill ha som ”hon har ett gott öga till det gröna huset”."
+    },
+    {
+      "id": 29760,
+      "published_question": "Kan man säga förifylld om uppgift på en blankett?",
+      "published_answer": "Ja, \nförifylld \när ett helt rimligt ord. Det blir allt vanligare med blanketter med en del redan ifyllda uppgifter. De har alltså fyllts i förväg. Jämför \nförinspelad \n(inspelad i förväg)."
+    },
+    {
+      "id": 24006,
+      "published_question": "Är det korrekt att säga ensa regelverken?",
+      "published_answer": "Ja. det är helt korrekt. Ordet \nensa\n betyder \n’få att stämma överens’. Andra synonyma uttryck är ’samordna, göra likartad, göra enhetlig(are), förenhetliga’. Det hänger ihop med sjötermerna \nenslinje \noch \nligga ens med\n. Det avser förhållandet att när två eller flera sjömärken ligger mitt för varandra, så bildas för en betraktare en linje och med hjälp av den linjen kan man orientera sig.\n\nSubstantivformen till verbet \nensa \när \nensning\n som t.ex. i frasen ”ensning av rutiner”."
+    },
+    {
+      "id": 29751,
+      "published_question": "Vad det är för skillnad på en våning och en lägenhet?",
+      "published_answer": "Det finns ingen exakt definition av \nvåning\n i betydelsen ’lägenhet’, men normalt används det bara om större bostadslägenheter. Med tanke på att den betydelsen av \nvåning\n hänger ihop med den vanliga innebörden av ordet, ’våningsplan i ett hus’, är ju det begripligt."
+    },
+    {
+      "id": 29601,
+      "published_question": "Vad heter försäkran i plural?",
+      "published_answer": "Man använder samma pluralform som till \nförsäkring\n, alltså \nförsäkringar\n.\n\nSå gör man även med \nansökan: flera ansökningar\n."
+    },
+    {
+      "id": 29664,
+      "published_question": "Stavas ordet för toalettväska necessär, nesessär eller necessair?",
+      "published_answer": "Det stavas \nnecessär\n med \nc\n och med \nä\n.\n\nOrdet kommer från franskans \nnécessaire\n, ’nödvändig’."
+    },
+    {
+      "id": 29670,
+      "published_question": "Hur förkortar man ställföreträdande?",
+      "published_answer": "Om \nställföreträdande \nbehöver förkortas skriver man \nstf.\n med punkt och med små bokstäver."
+    },
+    {
+      "id": 29682,
+      "published_question": "Hur stavas böjningsformerna av döma och bedöma?",
+      "published_answer": "Det är alltid bara ett m i \ndöma \noch \nbedöma\n, oavsett form: \ndömer, dömde, dömd, dömt, döms, dömdes, dömts, dömande \n och \nbedömer, bedömde, bedömd, bedömt, bedöms, bedömdes, bedömts, bedömande.\n\nDet samma gäller ordbildningar till något av dessa ord: \nbedömare, bedömning."
+    },
+    {
+      "id": 29697,
+      "published_question": "Vad är en barista?",
+      "published_answer": "Det är en person som är specialist på att tillreda espresso, caffelatte och andra kaffedrycker. Det kunde även kallas \nkaffebartender\n.\n\nOrdet \nbarista\n uttalas med betoning på i och böjs \nen barista, baristan, flera baristor\n.\n\nDet kommer från italienskan och betyder ursrpungligen 'person i baren'. Det har spritt sig i den nya betydelsen i många språk med den nya kafékultur som vuxit fram sedan 1990-talet."
+    },
+    {
+      "id": 29688,
+      "published_question": "Hur heter var och en i genitiv?",
+      "published_answer": "Var och en\n kan i genitiv heta både \nvars och ens\n och \nvar och ens\n. Det går lika bra att skriva t.ex. ”undervisningen anpassas efter vars och ens behov” som ”... efter var och ens behov”.\n\nMed formen \nvars och ens\n lyfts de enskilda leden fram var för sig. Med \nvar och ens\n uppfattas frasen som ett fast uttryck där man inte fokuserar på de enskilda orden utan på frasen som helhet.\n\nI skriven text är formen \nvars och ens\n vanligare än \nvar och ens\n, vilket inte betyder att formen \nvar och ens\n är ovanlig."
+    }
+  ]
+}

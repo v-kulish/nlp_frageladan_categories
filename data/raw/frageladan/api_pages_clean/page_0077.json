@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 77,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 23742,
+      "published_question": "Finns det någon betydelseskillnad mellan diplom och certifikat?",
+      "published_answer": "Det finns i grunden ingen skillnad mellan \ndiplom\n och \ncertifikat\n. \n\nCertifikat\n betyder skriftligt intyg om viss uppnådd ställning eller kompetens spec. sådan som ger rätt att utöva viss verksamhet.\n\nDiplom \nbetyder intyg som utgör bevis på viss genomgången utbildning eller viss värdighet, ofta med något slags dekorativ utformning och med karaktär av informellare belöning\n\nDet kan ändå vara så att det i praktiken uppstår en skillnad. Man kan tänka sig följande scenario. En utbildning på högskolenivå väljer \ncertifierad \nsom benämning på sin examen. Då anser en annan utbildningsinstitution, som inte är på högskolenivå men som ändå menar att den ger en relevant och god utbildning, att de måste markera sin examen med något epitet och väljer då \ndiplomerad\n. Detta är förstås opraktiskt, eftersom det för utomstående inte är så lätt att förstå vari skillnaden ligger."
+    },
+    {
+      "id": 18984,
+      "published_question": "Vad betyder maximera egentligen?",
+      "published_answer": "Det kan faktiskt betyda två saker: \n\n1) 'göra så stor som möjligt', t.ex. i \nmaximera vinsten\n\n2) 'sätta en övre gräns för', t.ex. i \nmaximera hastigheten\n.\n\nAtt det finns två betydelser gör att det skulle kunna uppstå oklarheter för läsaren. Det är alltså viktigt att det framgår av sammanhanget vilken betydelse som avses."
+    },
+    {
+      "id": 24660,
+      "published_question": "Vad betyder ordet återtåg?",
+      "published_answer": "Ordet \nåtertåg \nbetyder reträtt, förflyttning bakåt. \n\nNumera händer det att ordet används i den motsatta betydelsen återkomst. Det är inte helt ovanligt att en betydelseutveckling sker som leder till att ett och samma ord kan ha två helt motstridiga betydelser. I sådana fall är det viktigt att den betydelse som avses tydligt framgår av sammanhanget."
+    },
+    {
+      "id": 25890,
+      "published_question": "Är det bra svenska att säga att något är väldigt unikt?",
+      "published_answer": "Det drar ned omdömet \nunik \natt lägga till förstärkningsordet \nväldigt\n. Däremot går det bra att säga \nhelt unikt\n, även om förstärkningsordet \nhelt \ninte behövs. \n\nOrdet \nunik \nkan betyda ensam i sitt slag, enastående. \n\nSådana ord borde man i princip inte behöva gradera och därför inte heller komparera, men det förekommer ändå ibland utan att det behöver uppfattas som fel. Man kan t.ex. säga: Alla arter är unika. Människan är inte unikare än någon annan art."
+    },
+    {
+      "id": 27489,
+      "published_question": "Vad menar man egentligen när man säger pilutta dig?",
+      "published_answer": "Uttrycket \npilutta dig \när spritt genom Astrid Lindgrens böcker om Madicken. Enligt uppgift sa barn så i Vimmerby i författarens barndom. Det är oklart varifrån det kommer. \n\nDet betyder detsamma som \nha, ha där fick du allt så du teg\n eller \ndumma dig\n."
+    },
+    {
+      "id": 25230,
+      "published_question": "Är insider ett vedertaget ord i svenskan?",
+      "published_answer": "Jo, man får nog säga att \ninsider \när etablerat i svenskan. \n\nSå här förklaras det i Nationalencyklopedins ordbok: 'person som har stor kännedom om en företeelse p.g.a. sitt yrke, sin kunskap om en plats e.d. och som ibland utnyttjar sin kunskap i otillåtet syfte; särsk. i ekon. sammanhang: insiderbrott; insideraffär'."
+    },
+    {
+      "id": 25017,
+      "published_question": "Vad betyder uttrycket lidnersk knäpp?",
+      "published_answer": "Uttrycket \nlidnersk knäpp\n används numera i betydelsen plötslig ökning av en individs fattningsförmåga, plötslig insikt. \n\nUttrycket går tillbaka på den svenska förromantikens främste lyriker Bengt Lidner. Om honom berättas det att han under sin tidiga skoltid var trög och obegåvad tills den dag då det plötsligt knäppte till i huvudet på honom. Därefter visade han sig synnerligen begåvad, intelligent och minnesgod."
+    },
+    {
+      "id": 22947,
+      "published_question": "Ska megabit, terabit, gigahertz skrivas med små begynnelsebokstäver om man skriver ut dem i en text? Och hur blir det om man förkortar dem?",
+      "published_answer": "Uttrycken \nmegabit\n, \nterabit\n, \ngigahertz \n och liknande skrivs med små begynnelsebokstäver. \n\nNär man däremot förkortar prefixen \nG \n(giga), \nM \n(mega) och \nT \n(tera) skrivs de med versaler, och \nhertz \nskrivs \nHz\n Förkortningarna blir följaktligen \nMbit\n, \nTbit \noch \nGHz\n."
+    },
+    {
+      "id": 30663,
+      "published_question": "Skriver man namn på tävlingar med stor eller liten bokstav?",
+      "published_answer": "Namn på tävlingar skrivs som regel med stor bokstav: \nVasaloppet\n, \nVansbrosimningen\n. Också formvarianter skrivs med stor bokstav, om det är just de aktuella tävlingarna som avses: \nflera Vasalopp\n, \nVansbrosimmet \netc.\n\nMan kan dock förstå att många tvekar inför konstruktioner med inte minst Vasaloppet, eftersom detta lopp blivit en sådan institution att det nästan uppfattas som en typ av tävling eller rentav som en svensk samhällsinrättning. Det ser man bland annat i exempel som \nbarnens vasalopp\n, som anordnas av många skolor. Namnet används också ofta överfört: Att skriva boken var ett riktigt vasalopp i författande. När det används i överförd betydelse skriver man med liten bokstav."
+    },
+    {
+      "id": 30411,
+      "published_question": "Fungerar å, ä, ö på nätet?",
+      "published_answer": "I dag finns en mycket utbredd, men felaktig, föreställning om att \nå\n, \nä\n, \nö \när tecken som inte fungerar i it-sammanhang. Att man bara kan använda a-z utan diakritiska tecken, till exempel i webbadresser och underadresser, i lösenord eller namn på trådlösa nätverk.\n\nÅ\n, \nä\n, \nö \noch många andra tecken (\né\n, \nü\n, ~ etc.) fungerar i själva verket i stort sett alltid att använda. Såvida det inte i en tjänst eller produkt uttryckligen framgår att man endast kan använda a-z.\n\nSedan 2003 har man kunnat ha \nå\n, \nä\n, \nö \ni svenska domänadresser under se-domänen, och dagens webbläsare har heller inga som helst problem med att hantera sådana så kallade idn-adresser, inte heller för underadresser som språkrådet.se/språkhjälp. Nu börjar det också bli möjligt med icke-latinska tecken i webbadresser - till och med i toppdomäner - till exempel kyrilliska, arabiska och kinesiska."
+    },
+    {
+      "id": 29796,
+      "published_question": "Bör man skriva USA eller Usa?",
+      "published_answer": "Man bör skriva \nUSA\n, med stora bokstäver.\n\nPrincipen för sådana initialförkortningar som uttalas bokstav för bokstav är att de skrivs med stora bokstäver om det gäller namn: \n\nUSA\n (\nUnited States of America\n),\n\nSVT\n (\nSveriges Television\n) och \nGP\n (\nGöteborgs-Posten\n)."
+    },
+    {
+      "id": 27117,
+      "published_question": "Bör tv-kanalen skrivas al-Jazira eller al-Jazeera på svenska?",
+      "published_answer": "Skriv \nal-Jazira\n på svenska.\n\nFormen \nal-Jazeera \när transkriberad för att passa engelskan."
+    },
+    {
+      "id": 24051,
+      "published_question": "Skrivs elitserien, allsvenskan, superettan osv. med stor begynnelsebokstav eller inte?",
+      "published_answer": "Elitserien\n, \nallsvenskan \noch \nsuperettan \nbetraktas vanligen som substantiv och skrivs därför med liten begynnelsebokstav."
+    },
+    {
+      "id": 25335,
+      "published_question": "Heter det ett tusendels kilo eller en tusendels kilo?",
+      "published_answer": "Det heter \nett \ntusendels kilo\n. Det heter också \nett \ntredjedels, \nett \ntiondels kilo, \nett \nhundradels kilo\n.\n\nDet heter visserligen \nen tredjedel, en tiondel, en hundradel, en tusendel.\n Men när dessa ord står i genitivform är det genus hos det efterföljande ordet som avgör om det ska vara \nen \neller \nett\n. Det heter alltså: \nett tusendels kilo\n, \nett tredjedels lamm \nmen \nen tusendels meter, en tredjedels gris\n."
+    },
+    {
+      "id": 27120,
+      "published_question": "Hur böjer man satsuma?",
+      "published_answer": "Satsuma \nböjs \nden satsuman\n, \nflera satsumor\n, \nde där satsumorna\n."
+    },
+    {
+      "id": 23418,
+      "published_question": "Hur böjer man deadline? Finns det något svenskt ord?",
+      "published_answer": "Det heter \nen deadline\n, \nden deadlinen\n, \nflera deadliner\n, \nde där deadlinerna\n. Man kan också tänka sig \nflera deadlinedatum\n, \nflera deadlinetider\n.\n\nOfta kan man välja ett svenskt uttryck, t.ex. \nsista lämningsdag, manusstopp\n, \nstoppdatum\n, \ntidsfrist\n. Ibland ser man svenska direktöversatta varianter: \ndöd linje\n, \ndödslinje \noch \ndödsstreck\n. De är emellertid inte är så etablerade att betydelsen blir självklar för de allra flesta. Direktöversättningarna används dessutom vanligen för humoristisk effekt."
+    },
+    {
+      "id": 30336,
+      "published_question": "Ska man skriva Arbetsförmedlingen med stor eller liten bokstav?",
+      "published_answer": "Arbetsförmedlingen\n skrivs med stor bokstav när det handlar om myndigheten, eftersom det är ett egennamn: \nRegeringen har gett Arbetsförmedlingen i uppdrag att ta fram ett förslag\n.\n\nHandlar det däremot inte om organisationen utan om ett lokalt kontor, använder man liten bokstav: \nHon gick till arbetsförmedlingen på väg hem\n."
+    },
+    {
+      "id": 26688,
+      "published_question": "Skrivs Bordeaux eller bordeaux med stor eller liten bokstav?",
+      "published_answer": "Det beror på om det används som ett namn eller inte. Man skriver \nett vin från Bordeaux\n, men \nen god bordeaux\n.\n\nNär det används som namn på ett geografiskt område använder man stor bokstav: \n\"Nu har 1700-talsfasaderna i Bordeaux putsats och fram träder en \nskönhet som på många sätt kan mäta sig med Paris.\"\n\nNär det används som ett vanligt substantiv, som beteckning på ett vin, skrivs det med liten bokstav: \n\"Det är ett klassiskt viltvin med en smakprofil som lånar drag av både bordeaux och bourgogne.\""
+    },
+    {
+      "id": 26040,
+      "published_question": "Skrivs namn på trädslag med stor eller liten bokstav?",
+      "published_answer": "Namn på trädslag skrivs med liten bokstav. Det blir alltså \nbjörk\n, \nek \n, \ngran\n och \neukalyptus\n."
+    },
+    {
+      "id": 25524,
+      "published_question": "Skrivs nationaldagen med stor eller liten bokstav?",
+      "published_answer": "Den skrivs med liten bokstav: \nnationaldagen\n.\n\nKalenderdagar som inte innehåller egennamn skrivs med liten bokstav på svenska: \njulafton\n, \nmors dag,\n \nfars dag \noch \ntrettondagsafton\n."
+    }
+  ]
+}

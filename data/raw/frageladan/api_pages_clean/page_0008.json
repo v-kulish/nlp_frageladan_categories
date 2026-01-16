@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 8,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 28263,
+      "published_question": "Är lagrena, barna, molnena och så vidare riktiga böjningsformer?",
+      "published_answer": "Lagrena, \nbarnena \n(eller \nbarna\n) och \nmolnena \när exempel på böjningsformer som används i talat språk, men inte i skriftspråket. I skrift används här -en för bestämd form plural: \nlagren\n, \nbarnen \noch \nmolnen\n."
+    },
+    {
+      "id": 23127,
+      "published_question": "Är det korrekt att utelämna har eller hade i bisatser, t.ex. i Vilma säger att hon köpt en ny bil?",
+      "published_answer": "Det betraktas som helt korrekt att utelämna \nhar\n eller \nhade\n (av hjälpverbet ha) i bisatser. Det är vanligt i alla sorters texter och stillägen.\n\nDäremot kan inte \nhar\n och \nhade\n utelämnas i huvudsatser. Det går alltså bra att skriva eller säga \nVilma säger att hon köpt en ny bil\n, men inte \nVilma köpt en ny bil\n.\n\nIbland kan också infinitivformen \nha\n utelämnas. Det gäller dock bara när ett annat hjälpverb kommer före \nha\n: \nHan kunde (ha) blivit lurad\n, \nDet borde (ha) skett för länge sedan\n, \nHon sa att du skulle (ha) varit här\n."
+    },
+    {
+      "id": 20997,
+      "published_question": "Skriver man kommittén är försenade eller kommittén är försenad?",
+      "published_answer": "Det går bra att skriva på båda sätten: \nkommittén är försenade\n eller \nkommittén är försenad\n.\n\nVissa ord är till formen singular men till betydelsen plurala. \nKommittén\n är grammatiskt sett singular bestämd form. Om man böjer adjektivet \nförsenad\n efter den grammatiska formen (singular) heter det \nkommittén är försenad\n. Men betydelsemässigt består en kommitté alltid av mer än en person och kan därför ändå uppfattas som en sorts plural. Därför kan man också böja \nförsenad\n efter betydelsen, alltså i plural: \nkommittén är försenade\n.\n\nNär adjektivet står före substantivet följer det däremot alltid den grammatiska singularformen: \nen försenad kommitté\n men inte \nen försenade\n \nkommitté\n. Detta kallas kongruens.\n\nValmöjligheten mellan singular och plural brukar uppstår när adjektivet står efter verben \nbli\n eller \nvara\n (alltså när det fungerar som predikativ). Typiska exempel på sådana konstruktioner är just \nkommittén är försenad/försenade\n eller \nlaget blev överraskat/överraskade\n, \nfamiljen blev besviken/besvikna\n. Samma mönster gäller vid många ord som betecknar grupper eller kollektiv: \nlag, styrelse, par, företag, familj, utskott\n med flera.\n\nTraditionellt har språkvårdare hävdat att det är den grammatiska formen som ska styra. Många språkbrukare föredrar dock att böja efter betydelsen och numera betraktas det som helt korrekt. \nLaget blev överraskat av den oväntade segern\n reagerar många på, och skriver hellre \nLaget blev överraskade av den oväntade segern\n. När det gäller \nfolk\n finns inget annat alternativ än att böja adjektivet efter betydelsen, alltså i plural: \nFolk är upprörda.\n\nOm inget alternativ känns riktigt bra kan man överväga att formulera om eller välja ett annat ord: \nkommitténs arbete är försenat, spelarna blev överraskade av segern, alla i familjen blev besvikna."
+    },
+    {
+      "id": 23574,
+      "published_question": "Kan man skriva om ifall och om huruvida?",
+      "published_answer": "I de flesta fall \nrekommenderar\n vi att man väljer ett av orden. Det är alltså bättre att skriva \nHan frågade om han fick byta plats med henne\n eller \nHan frågade ifall han fick byta plats med henne\n, än att skriva \nHan frågade om ifall han fick byta plats med henne\n.\n\nEnstaka gånger är \nom ifall\n motiverat, som när \nom\n är en betonad verbpartikel: \nJobbet måste göras om ifall datorn stängs av\n. Här hör \nom\n ihop med verbet \ngöra\n, och \nifall\n används för att undvika två \nom\n efter varandra.\n\nPå samma vis kan man ofta stryka antingen \nom\n eller \nhuruvida\n när de två orden kommer efter varandra. Det är bättre att skriva \nHan frågade om han fick byta plats med henne\n eller \nHan frågade huruvida han fick byta plats med henne\n än \nHan frågade om huruvida han fick byta plats med henne\n.\n\nMen även här finns det situationer när det är befogat att skriva \nom huruvida\n. Det gäller framför allt när man vill undvika att prepositionen \nom\n och bisatsinledaren \nom\n står efter varandra: \nVi har begärt in ett yttrande från domstolen om om bolagets ensamrätt är förenlig med lagen\n. Här är det bättre att skriva: \nVi har begärt in ett yttrande från domstolen om huruvida bolagets ensamrätt är förenlig med lagen\n.\n\nEtt alternativ i detta fall kan vara att behålla \nom\n som bisatsinledare, och välja en annan preposition i stället för \nom\n: \nVi har begärt in ett yttrande från domstolen gällande om bolagets ensamrätt är förenlig med lagen\n."
+    },
+    {
+      "id": 29400,
+      "published_question": "Vad betyder ordet talko?",
+      "published_answer": "Talko \neller \ntalkoarbete \när ett finlandssvenskt ord som betyder ungefär frivilligt, oavlönat lagarbete, som görs för att bistå grannar, vänner eller släktingar. Som ersättning brukar värden bjuda på något ät- och drickbart.\n\nOrdet \ntalko\n används allmänt i finlandssvenskan men är egentligen ett lånord från finskan. På finska heter det \ntalkoot \neller \ntalkoo\n. I finlandssvenskan kan det böjas både med n-genus och t-genus: \nen talko, talkon, flera talkor \neller \nett talko, talkot, flera talkon\n. Vi \n rekommenderar \n t-genus i första hand eftersom det i dag tycks ha blivit den dominerande formen både i finlandssvenskan och i rikssvenskan.\n\nLäs även: \nHur böjer man lånord i svenska?"
+    },
+    {
+      "id": 23091,
+      "published_question": "När ska man använda från och när ska man använda ifrån?",
+      "published_answer": "Ofta är valet fritt mellan \nfrån\n och \nifrån\n. Det finns ingen stilskillnad mellan dem, men \nfrån\n är vanligast.\n\nI några fall väljer man mellan \nfrån\n och \nifrån\n:\n\nDen längre formen \nifrån\n används\n\nsom betonad verbpartikel, t.ex. \ngå ifrån\n, \nslå ifrån\n \nsig\n, \nsäga ifrån\n, \nta ifrån\n\nsom efterled i sammansättningar, t.ex. \nbortifrån\n, \ndärifrån\n, \nhemifrån\n, \nnerifrån\n, \nnorrifrån\n, \nutifrån\n, \nvarifrån\n.\n\nDen kortare formen \nfrån\n används\n\nsom förled i sammansättningar, t.ex. \nfrångå\n, \nfrånhända\n, \nfrånsida\n, \nfrånskild\n, \nfrånsprungen\n, \nfrånvaro\n, \nfrånåkt\n.\n\nLäs även: \nNär ska man använda \nmot \noch när ska man använda \nemot\n?"
+    },
+    {
+      "id": 27138,
+      "published_question": "Skriver man femhundra eller fem hundra?",
+      "published_answer": "I regel skrivs avrundade hundratal och tusental ihop: \nfemhundra\n, \ntiotusen\n. Det gäller särskilt vanligt förekommande tal.\n\nMen hundratal och tusental kan även skrivas i två ord, om man tycker att det blir tydligare att utläsa: \nfemhundra\n eller \nfem hundra\n, \nniotusen\n eller \nnio tusen\n, \ntrehundranittiofemtusen\n eller \ntrehundranittiofem tusen\n.\n\nVid sammansättningar måste man alltid skriva ihop: \nfemhundralapp\n, \nfemhundraårsjubileum\n.\n\nÖvriga tal skrivs ihop: \ntjugofem, femtusentrettio.\n\nVerkligt stora tal, över en miljon, skrivs så att orden \nmiljon, miljard \nosv. alltid står för sig: \ntjugosex miljarder femhundraåttiosju miljoner\n."
+    },
+    {
+      "id": 25038,
+      "published_question": "Hur förkortas meter över havet?",
+      "published_answer": "I formella och fackspråkliga sammanhang skrivs det i regel \nm ö.h.\n, men i andra sammanhang går det även bra att skriva \nmöh\n hopskrivet och utan punkter.\n\nFörkortningen för uttrycket \nmeter över havet\n är besvärlig eftersom den består av dels den internationella måttbeteckningen \nm\n för \nmeter\n (som skrivs utan punkt), dels avbrytningsförkortningarna \nö.\n för \növer\n och och \nh.\n för \nhavet\n (som i princip skrivs med punkt). Ofta ser man därför \nm ö.h.\n som förkortningsform, inte minst i fackspråkliga sammanhang, vilket förstås är helt korrekt.\n\nMen precis som det kan vara motiverat att skriva avbrytningsförkortningarna \ntim\n för \ntimme\n och \nsek\n för \nsekund\n utan punkt i konsekvens med internationella måttbeteckningar, kan även \nmöh\n skrivas så. Det gör skrivsättet enklare."
+    },
+    {
+      "id": 20835,
+      "published_question": "När brukar man använda tecknet &?",
+      "published_answer": "Tecknet \n&\n (\noch\n-tecken) används ibland i stället för \noch\n i firmanamn, som i \nAndersson & Pettersson AB\n, och mellan författare i litteraturuppgifter, som i \nAli & Mäkinen, 2019\n.\n\nVi rekommenderar inte att tecknet används i andra sammanhang, som i vanlig löptext eller i rubriker, eftersom det kan göra texten svårare att läsa."
+    },
+    {
+      "id": 30534,
+      "published_question": "Heter det att ett kafé öppnar i ny regi eller i ny regim?",
+      "published_answer": "Tidigare kunde man bara säga \nkaféet har öppnat i ny regim\n. Men eftersom de båda ordens betydelser är så snarlika har användningarna kommit att glida in i varandra, och \nöppnar i ny regi \nhar efter hand kommit att bli en fast fras. Den är i dag vanligare än \nöppnar i ny regim\n.\n\nDetta gäller alltså när det handlar om verksamheter och affärsrörelser. Är det däremot länder och politiska ledningar som förnyas fungerar bara \nregim\n.\n\nBetydelsen hos orden \nregi \noch \nregim \nligger mycket nära varandra:\n\nRegi \nbetyder 'samordning och ledning av verksamhet'. Några typiska exempel med \nregi \när: \nen film i regi av Vilgot Sjöman\n; \nverksamheten har övergått i privat regi\n; \ni egen regi\n.\n\nRegim \nbetyder 'styrelsesätt, ledning; livsföring'. Några typiska exempel med \nregim \när: \ndär råder ingen demokratisk regim\n; \nleva under en sträng träningsregim\n, \nlandet har fått en ny regim\n."
+    },
+    {
+      "id": 21303,
+      "published_question": "Ska man skriva hedersmord, upprättelsemord eller dottermord?",
+      "published_answer": "Vi \nrekommenderar\n \nhedersmord\n för den kategori av mord där föreställningar om heder ingår i motivet. Det ger en koppling till lagens skrivning om \nhedersrelaterad brottslighet\n.\n\nOrdet \nhedersmord\n har kritiserats utifrån tanken att ordet skulle signalera sympati med förövarna och deras motiv. ”Det finns inget hedervärt med dessa mord”, är invändningen.\n\nFörledet i sammansättningar med -\nmord\n kan uttrycka olika saker: i \nfadersmord\n betecknar det offret, i \nseriemord\n betecknar det omständigheter. Sammansättningar där förledet anger motivet, som i \nbarmhärtighetsmord\n och \nhedersmord\n, förekommer också. Begreppet uttrycks på likartat sätt i andra språk, till exempel engelskans \nhonour killing\n och franskans \ncrime d´honneur\n.\n\nSom alternativ till \nhedersmord\n har föreslagits till exempel \nupprättelsemord\n, \näreräddningsmord\n, \nhustrumord\n, \nkvinnomord\n och \ndottermord\n. De två första är dock vidhäftade med samma problem som \nhedersmord\n. De tre följande preciserar släktrelationen mellan förövare och offer men täcker inte in hela fenomenet. Det är svårt att konstruera ett ord som uttrycker förövarnas motiv och samtidigt undviker deras perspektiv, och \nhedersmord\n är nu etablerat i mediespråket. I rättsliga sammanhang används också \nheder\n om ett motiv till brott som man ser särskilt allvarligt på.\n\nLäs även: \nHur hanterar man laddade ordval?"
+    },
+    {
+      "id": 22368,
+      "published_question": "Rekommenderar ni material eller materiel? Är det skillnad?",
+      "published_answer": "Båda orden är korrekta. I allmänspråket \nrekommenderar\n vi att man genomgående använder \nmaterial\n.\n\nI fackspråk, särskilt i det militära fackspråket, upprätthålls ibland en betydelseskillnad mellan dessa ord, som i grunden härstammar från samma latinska ord, \nmateria,\n som fått olika form i svenskan. Då är \nmaterial \n ’råämne för bearbetning, substans’, medan grundbetydelsen av \nmateriel \n är ’hjälpmedel, redskap’. \n\nMaterial \n har också bibetydelsen ’hjälpmedel, redskap’, och i praktiken kan det vara svårt att avgöra om något är \nmaterial \neller \nmateriel. \nI allmänspråket används mestadels \nmaterial\n."
+    },
+    {
+      "id": 26013,
+      "published_question": "När ett geografiskt namn består av flera ord, ska alla ord eller bara första ha stor bokstav då? Skriver man alltså Stora alvaret eller Stora Alvaret?",
+      "published_answer": "På svenska har man bara stor bokstav på första ordet i flerordiga geografiska namn.\n\nMan skriver alltså \nHöga kusten\n, \nGöta kanal\n, \nGamla stan\n och \nStilla havet\n, liksom \nStora alvaret \noch \nLilla alvaret\n.\n\nMen om andra namn ingår i namnet så får även dessa stor bokstav: \nFrämre Orienten, Hertig Karls backe, Grev Turegatan\n."
+    },
+    {
+      "id": 30444,
+      "published_question": "Skriver man hbtqi eller HBTQI – och är det den förkortningen man bör använda?",
+      "published_answer": "Vi \nrekommenderar\n i första hand det nyare \nhbtqi\n, i andra hand \nhbtq\n. Vi rekommenderar också att förkortningen skrivs med små bokstäver. Skälet är att \nhbtqi\n är en förkortning som förekommer frekvent i allmänspråkliga sammanhang och dessutom mer än det oförkortade uttrycket. I sådana fall är det vanligare att initialförkortningar skrivs med små bokstäver än med stora.\n\nNär man gör sammansättningar med förkortningar som läses ut bokstav för bokstav har man bindestreck mellan förkortningen och det andra ordet: \nhbtqi-person, hbtqi-rörelsen\n.\n\nHbtqi\n är en initialförkortning av \nhomosexuella, bisexuella, transpersoner\n, \nqueerpersoner \noch\n intersexpersoner\n.\n\nFormen \nhbtqi+\n förekommer också, med syftet att också inkludera personer som inte identifierar sig med någon av de sexuella läggningar som finns med i \nhbtqi\n, men inte heller definierar sig som heterosexuella. I många sammanhang uppfattas dock \nhbtqi\n som ett tillräckligt inkluderande paraplybegrepp för andra sexualiteter än heterosexualitet. En nackdel med \nhbtq+\n är att det är lite krångligt med sammansättningar – \nhbtq+-person\n – det är inte uppenbart att plustecknet ska utläsas men inte bindestrecket (som också hade kunnat vara ett minustecken). En annan variant som förekommer är \nhbtqia\n, där \ni\n står för \nintersexuell\n och \na\n för \nasexuell\n. Den varianten har dock än så länge begränsad spridning.\n\nFram till en bit in på 2010-talet var varianten \nhbt\n vanlig, men den beteckningen ersattes nästan helt med \nhbtq,\n som nu har vidgats ytterligare till \nhbtqi\n.\n\nLäs även:\n \nHur kan man hantera laddade ord för grupper av människor?"
+    },
+    {
+      "id": 21078,
+      "published_question": "Varifrån kommer orden brittsommar och indiansommar?",
+      "published_answer": "Brittsommar \nbetecknar en period av soliga och varma dagar i början av hösten. Det syftar ursprungligen på dagarna kring \nbrittmäss\n, heliga Birgittas dag den 7 oktober, då det enligt folktron ofta varit fint och varmt väder.\n\nIndiansommar \när ett lån från engelskans \nIndian summer\n, som i USA och Kanada betecknar en period av milt och soligt väder på senhösten eller under tidig vinter. Uttrycket kan i engelskan också beteckna en lugn, trevlig eller framgångsrik tid i slutet av en period, t.ex. i slutet av en människas liv.\n\nLäs även: \nÄr ordet \nindian\n olämpligt?"
+    },
+    {
+      "id": 24738,
+      "published_question": "Håller talträngd på att ändra betydelse från ’pratsam’ till ’tystlåten’?",
+      "published_answer": "Uppfattningen att \ntalträngd\n betyder ’tystlåten, fåordig’ verkar bli vanligare, i synnerhet bland yngre generationer. Ordets etablerade betydelse ’pratsam; pratsjuk’ dominerar dock fortfarande. \nDet är vanligt att ords betydelser omtolkas och förändras. Ibland kan det dock orsaka störningar i kommunikationen, inte minst när samma ord samtidigt kan ha motsatta betydelser, som i fallet med \ntalträngd\n. Om man vill vara helt säker på att mottagaren tolkar ordet på det sätt som man själv avser, kan man välja ett annat uttryck, om inte sammanhanget räcker för att klargöra vilken tolkning som avses."
+    },
+    {
+      "id": 30360,
+      "published_question": "Hur ska man använda resort på svenska?",
+      "published_answer": "På engelska kan \nresort\n betyda både den semesterort som är målet med resan och själva anläggningen eller hotellet man bor på. På svenska är det dock lätt att man tolkar \nresort\n som en sammansättning av \nresa\n och \nort\n. Eftersom det kan vara svårt att veta vad som avses kan det vara bättre att använda \nanläggning\n eller \nhotell\n respektive \nort \neller \nsemesterort\n.\n\nVill man använda \nresort\n böjs det \nen resort, den resorten, flera resorter, de resorterna\n.\n\nLäs även:\n \nHur böjer man lånord i svenska?"
+    },
+    {
+      "id": 26346,
+      "published_question": "Hur böjer man inuit? På grönländska är ju inuk singularformen och inuit plural.",
+      "published_answer": "På svenska böjs det \nen inuit, inuiten, flera inuiter, inuiterna\n.\n\nNär ord tas in i svenskan från andra språk anpassar vi dem oftast till vårt böjningssystem för att det ska bli smidigt att använda dem.\n\nLäs även: \nHur böjer man lånord i svenska?"
+    },
+    {
+      "id": 30198,
+      "published_question": "Finns det ett svenskare ord för pluginhybrid?",
+      "published_answer": "På svenska kallas denna biltyp oftast \nladdhybrid(bil)\n, men även \nelhybrid \noch \npluginhybrid \nförekommer. \nDet är fråga om en bil där man kan ladda elmotorns batteri från ett vanligt vägguttag. Under korta körsträckor fungerar den som en elbil. Vid längre sträckor kopplas förbränningsmotorn automatiskt på när den lagrade elen förbrukats."
+    },
+    {
+      "id": 22701,
+      "published_question": "Ska man använda stroke eller slaganfall? Hur böjer man stroke?",
+      "published_answer": "Vi \nrekommenderar\n \nstroke\n. Tidigare har vi rekommenderat \nslag\n eller \nslaganfall\n, men idag är \nstroke\n vanligare, även i sjukvårdens kontakt med patienter. \nStroke\n har n-genus och böjs \nen stroke\n, \nden stroken\n, \nflera strokar\n, \nde där strokarna\n.\n\nStroke\n används av vederhäftiga källor som sjukvårdsrådgivngen 1177, det svenska strokeregistret Riksstroke och Socialstyrelsens nationella riktlinjer om diagnosen.\n\nVill man uttrycka sig extra tydligt kan den äldre termen \nslaganfall\n användas som förklaring på \nstroke\n. På Hjärt- och lungfondens webbplats står det exempelvis:\n\nStroke\n, eller \nslaganfall\n som det ibland kallades förr, är en av våra folksjukdomar.\n\nDet är ett bra exempel på hur man i skrift kan hantera att flera uttryck kan finnas i omlopp."
+    }
+  ]
+}

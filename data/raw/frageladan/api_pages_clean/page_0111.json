@@ -1,0 +1,110 @@
+{
+  "information_set_id": 3,
+  "page": 111,
+  "page_size": 20,
+  "total_faq_count": 2604,
+  "total_page_count": 131,
+  "returned_faq_count": 20,
+  "frequently_asked_questions": [
+    {
+      "id": 27717,
+      "published_question": "Är det fel att använda ordet egenskapad i betydelsen 'som jag har skapat'?",
+      "published_answer": "Nej, det är inte fel på ordet \negenskapad \n, även om man än så länge inte hittar det i ordböcker. Men det används faktiskt en hel del, och fungerar bra. Ordbildningsmässigt är det också helt i sin ordning. Jämför \negen tillverkning:egentillverkad, egen skapelse:egenskapad."
+    },
+    {
+      "id": 27660,
+      "published_question": "Vad kan man säga för nanny på svenska?",
+      "published_answer": "I engelskan används \nnanny\n, som egentligen är en smekform av Ann, för barnsköterska. Det kan vi naturligtvis också göra i svenskan, men det blir svårt att böja det i plural. Bättre då att ta \nnanna\n."
+    },
+    {
+      "id": 27663,
+      "published_question": "Vad menas med teknonymi?",
+      "published_answer": "Termen \nteknonymi \nanvänds om bruket att benämna en person efter vilka barn han är far till, och \nteknonym \nstår för själva benämningen (\"far till den och den\"). \n\nOrdet är bildat till grek. \ntéknon\n, som betyder 'barn', och \nónyma\n,'namn'. Det är ett svårbegripligt ord, eftersom ord som börjar på \ntekno-\n brukar ha med \nteknik\n att göra (\nteknologi, teknokrati \nm.fl.). Det vanligaste grekiska ordet för 'barn' är nog \npais\n. Det är detta som utgör grunden för t.ex. \npedagog\n."
+    },
+    {
+      "id": 27675,
+      "published_question": "Vad är en encyklopedi?",
+      "published_answer": "Det är en uppslagsbok. Det kommer från grekiskan, Det betydet 'kunskaper som bildar en krets'. \n\nOrdet kan uttalas /ensyklope 'di/, och böjs \nencyklopedin, encyklopedier\n."
+    },
+    {
+      "id": 27684,
+      "published_question": "Vad blir tunn i neutrum?",
+      "published_answer": "Det blir \ntunt\n. Man dubbeltecknar inte \nn \nframför d och t: \nkänna: känd, känt ; grann:grant, tunn:tunt."
+    },
+    {
+      "id": 27648,
+      "published_question": "Vad är en metafor?",
+      "published_answer": "Det är en språklig bild eller liknelse. När man talar om \nhjässan \noch \nfoten \npå ett berg använder man ord som hör till kroppen hos en levande varelse. Man använder då orden \nhjässa \noch \nfot \nmetaforiskt."
+    },
+    {
+      "id": 24330,
+      "published_question": "Hur kommer det sig att ordet koncept används i fall som ”Vi arbetar efter ett nytt koncept”, ”ett vinnande koncept”? \nKoncept \nbetyder ju ’utkast’.",
+      "published_answer": "Faktum är att denna nya betydelse ’bärande (affärs)idé’ måste kallas nygammal. Den fanns tidigare i svenskan, fast då lite mer allmänt som ’grundidé, tanke’, och den har alltså nu återkommit efter motsvarande användning av engelska \nconcept\n. Men den har levt kvar i svenskan i frasen \ntappa koncepterna \n ’tappa fattningen’. \n\nBakom det hela ligger latinet \nconceptum \ntill \nconcipere \n(sv. \nkoncipiera\n) ’uppfånga, uppta; bli havande’."
+    },
+    {
+      "id": 27552,
+      "published_question": "Varför skriver man haft men levt?",
+      "published_answer": "I och med stavningsreformen 1906 kom v-ljudet att genomgående stavas \nv\n. Då blev \nlif\n till \nliv\n och \nlefva \ntill \nleva\n. För att hålla ihop olika former av samma ord skulle \nv\n behållas i skrift även om uttalet ändrades till /f / framför \ns\n och \nt,\n som i \nlivs\n och \nlevt\n. Ett undantag gjordes dock för \nhaft\n. Anledningen var att det är ett mycket frekvent ord. Dessutom var det oregelbundet böjt; v-ljudet fanns inte alls i preteritum (\nhade\n) och bara alternativt i infinitiv (\nha/hafva\n) och presens (har/hafver). \n\nMen i neutrumformen av perfekt particip skriver man \nv.\n Det gäller mest sammansatta verb: \nett inneha\nv\nt bidrag, medha\nv\nt pollen."
+    },
+    {
+      "id": 27606,
+      "published_question": "I vissa yrken säger man varg om sådant som går fel. Hur kommer det sig?",
+      "published_answer": "Inom olika hantverkaryrken verkar man ha använt \nvarg\n för fel, ofta då om ett arbetsstycke som blivit så misslyckat att det är helt förstört. Varför man säger \nvarg \när lite osäkert. Kanske beror det på vargens dåliga rykte. \n\nI stockholmskt slangspråk har \nvarg \nblivit till \nvaj \nmed varianten \nvajsing\n. Man kan ha \nvaj (vajsing) på jackena \neller det kan vara \nvaj (vajsing) på kistan\n, alltså fel på ögonen respektive magen. \n\nYtterligare en variant är \nvajkaj\n. Där är \nkaj\n förmodligen taget från \nkajko\n, som också betyder 'fel'. Det kan i sin tur skämtsamt snyggas upp till \nvajkalle\n."
+    },
+    {
+      "id": 27624,
+      "published_question": "Används någonsin formerna månt, labra och labert av adjektiev mån och laber? Och förekommer egal? Heter det inte alltid egalt?",
+      "published_answer": "Dessa former är ovanliga. Men de förkommer.\n\nDet heter t.ex. \n\na) \nUSA är månt om att visa sin goda vilja.\n\nb) \nden labra brisen, labra vindar, det är labert\n\nc) \nupplösningen av deckargåtan är egal."
+    },
+    {
+      "id": 27585,
+      "published_question": "Kan akademin betyda universiteten och högskolorna?",
+      "published_answer": "Det förekommer, men är inte bra. Det blir så förvirrande. \nInom akademin går åsikterna isär.\n\nDet är oklart om det en specifik akademi eller den akademiska världen eller högskolan."
+    },
+    {
+      "id": 27588,
+      "published_question": "Vad ska man kalla en person som sminkar och gör i ordning lik för begravningen? Liksminkare?",
+      "published_answer": "Det ovanligt att man sminkar lik i Sverige, eftersom man sällan har begravning med öppen kista här. \n\nMan kan tänka sig \nliksminkare\n, om man vill ange exakt vad denna person gör. Vi har också de äldre benämningarna \nliksvepare\n och \nliksveperska\n. Om det inte är så noga med att ange att sysslan innefattar sminkning, kan man säga \nbegravningsentreprenör\n."
+    },
+    {
+      "id": 27591,
+      "published_question": "Undrar över ordet jackpott. Ska det stavas så, med två t, på svenska? Eller är det jackpot?",
+      "published_answer": "Det ska vara \njackpott\n.\nDet finns två goda skäl till stavning med två \nt\n: efterleden \npot \ni det eng. \njackpot\n är samma ord som svenskans \npott\n, och två \nt\n blir också naturligare i böjda former: \njackpotten, jackpottar\n."
+    },
+    {
+      "id": 27522,
+      "published_question": "Kan man bara använda retrospektiv som adjektiv?",
+      "published_answer": "Ordet \nretrospektiv \nfinns också som substantiv. Det förekommer med växlande genus, men vi anser att t-genus är bäst efter mönster av \nperspektiv\n."
+    },
+    {
+      "id": 15615,
+      "published_question": "Varför säger man lathund?",
+      "published_answer": "I dag menar man med \nlathund\n ’hjälpreda, lättillgängligt hjälpmedel’. \n\nDen äldsta betydelsen, belagd 1632, var ’lätting’. Den nuvarande betydelsen, som är belagd på 1800-talet, är en bildlig utveckling av denna."
+    },
+    {
+      "id": 27474,
+      "published_question": "Heter det förberett eller förberedit?",
+      "published_answer": "Det heter \nförberett\n. \n\nFörbereda \nböjs som \nbereda\n: (\nför)beredde, (för)berett\n."
+    },
+    {
+      "id": 27480,
+      "published_question": "Varför heter det passepartout?",
+      "published_answer": "En \npassepartout \n kan vara olika saker. Vanligen menar man en pappskiva med ett utskuret hål som bildar en ram kring ett konstverk. \n\nDet kan också vara en nyckel som passar överallt.\n\nOrdet kommer från franskan och betyder ’passerar överallt’.\n\nDet uttalas med betoning på sista stavelsen /paspar 'to:/. \n LYSSNA HÄR \n. Och böjs \npassepartouten\n, flera \npassepartouter \n."
+    },
+    {
+      "id": 27444,
+      "published_question": "Vad menas med oxveckorna?",
+      "published_answer": "Oxveckorna \nkallade man i det gamla bondesamhället den arbetsperiod som vidtar efter en längre ledighet, t.ex. jul, och när det är långt till nästa ledighet. Det var typiskt tiden efter julledigheten. Det var en tid då man fick slita som en oxe."
+    },
+    {
+      "id": 26649,
+      "published_question": "Vad betyder gresa?",
+      "published_answer": "Rietz dialektlexikon tar upp \ngresa \n(i lite olika former) i betydelsen ’skreva’, d.v.s. ’föra benen åt var sin sida’."
+    },
+    {
+      "id": 26907,
+      "published_question": "Vi funderar på kryogen eller kryogenisk. Vilket är mest korrekt?",
+      "published_answer": "Det bör heta \nkryogen\n. Ändelsen -\ngen \när här adjektivbildande och den behöver alltså inte själv förses med någon ytterligare ändelse. Jämför ord som \narytmogen, autogen, biogen, cancerogen, endogen, exogen, karcinogen, onkogen\n. Att det ibland finns ett substantiv som har samma form, t.ex. \nonkogen\n, är i de flesta fall inte störande"
+    }
+  ]
+}

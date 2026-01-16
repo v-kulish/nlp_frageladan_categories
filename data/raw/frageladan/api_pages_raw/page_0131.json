@@ -1,0 +1,43 @@
+{
+  "frequently_asked_questions": [
+    {
+      "changed_date": "2003-05-22T02:00:00+02:00",
+      "id": 12639,
+      "information_set": 3,
+      "published_answer": "<I>Sopis </I>är bildat  till <I>Socialpolitiska institutet, </I> som var en  föregångare  till Socialhögskolan.",
+      "published_date": "2003-02-27T01:00:00+01:00",
+      "published_question": "Varför kallas Socialhögskolan i Stockholm för Sopis?"
+    },
+    {
+      "changed_date": "2003-05-22T02:00:00+02:00",
+      "id": 20667,
+      "information_set": 3,
+      "published_answer": "Det är mycket vanligt att man skriver ihop såväl  <I>prickigkorv </I>som <I>prickigkorvmacka</I>. Det är en bra lösning.  Annars går det naturligtvis också bra att följa huvudregeln för sådana uttryck och skriva <I>prickig korv-macka</I>.",
+      "published_date": "2003-02-27T01:00:00+01:00",
+      "published_question": "Bör man skriva prickig korv-macka  eller prickigkorvmacka?"
+    },
+    {
+      "changed_date": "2003-05-22T02:00:00+02:00",
+      "id": 20931,
+      "information_set": 3,
+      "published_answer": "Eftersom det är fråga om ett namn, bör man ha versal begynnelsebokstav på det första ordet: <I>Oberoende staters samvälde</I>.",
+      "published_date": "2003-03-26T01:00:00+01:00",
+      "published_question": "Hur ska man skriva ut förkortningen OSS?"
+    },
+    {
+      "changed_date": "2003-03-20T01:00:00+01:00",
+      "id": 20862,
+      "information_set": 3,
+      "published_answer": "Normalt har man här <I>egen</I> eller <I>eget</I> om huvudordet står i singular. Det heter alltså: <I>Peters egen hund</I> och <I>mitt eget hus.</I>\r\n<p>\r\nOrdet <I>egen</I> uppför sig alltså inte här som adjektiv brukar göra efter genitiv eller possessivpronomen. De står då i bestämd form, jämför <I>Peters stora hund, mitt stora hus</I>. \r\n<p>\r\nMen om man har ett annat adjektiv före <I>egen</I>, då skall det vara <I>egna</I>, alltså <I>min första egna bostad</I> .\r\n<p>\r\nOm man har ett annat adjektiv efter <I>egen</I> kan man välja mellan <I>egen</I>och <I>egna</I>: <I>det är min egen lilla teori</I> och <I>det är min egna lilla teori</I>.",
+      "published_date": null,
+      "published_question": "Heter det min egen syn på detta eller min egna syn på detta?"
+    }
+  ],
+  "information_set_id": 3,
+  "page": 131,
+  "page_size": 20,
+  "returned_faq_count": 4,
+  "search_string": null,
+  "total_faq_count": 2604,
+  "total_page_count": 131
+}
